@@ -4,7 +4,7 @@ rank: 29
 duration: 7
 categories: "africa south/east"
 description: "Rough, and a bit depressing and grey, but it boasts Muslim hospitality and endless desert. I passed it on my way south (DEC, 2005; 7 days; budget=10&euro;/day). Most places were off limits, and the visa was expensive. At the time, the country was not split up yet between the north and (off limits) south Sudan. "
-image: "_input_flags/Sudan.PNG"
+image: "../input_flags/Sudan.PNG"
 format:
   html:
     body-classes: no-title-block

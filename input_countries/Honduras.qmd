@@ -4,7 +4,7 @@ rank: 50
 duration: 16
 categories: "america north/central"
 description: "In transit the first time, for diving and giving it a second chance the second time (FEB, 2010; 3 days; budget=10&euro;/day, NOV, 2017, 13 days). It is known to party people and for cheap diving and gang violence. It appeared maybe a bit boring. I did not visit the capital Tegucigalpa."
-image: "_input_flags/Honduras.PNG"
+image: "../input_flags/Honduras.PNG"
 format:
   html:
     body-classes: no-title-block

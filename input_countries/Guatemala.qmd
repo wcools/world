@@ -4,7 +4,7 @@ rank: 49
 duration: 18
 categories: "america north/central"
 description: "Guatemala is deservedly on the tourist radar (JAN, 2010; 14 days; budget=10&euro;/day), for partying, hikes up volcanoes and in the mountains, cultural history and diversity with indigenous people around. Moving around can be fun in the chicken buses, and contact with people in general is good despite the many tourists. I flew in again, and out (NVO, 2017; 4 days)"
-image: "_input_flags/Guatemala.PNG"
+image: "../input_flags/Guatemala.PNG"
 format:
   html:
     body-classes: no-title-block

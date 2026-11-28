@@ -4,7 +4,7 @@ rank: 115
 duration: 27
 categories: "oceania"
 description: "A beautiful country shouting to have a road trip in it, with diverse scenery, mountains, lush and barren, beach and cloud forest, geothermic activity, and more. (FEB, 2026, 27 days, 50&euro;/day)"
-image: "_input_flags/New_Zealand.PNG"
+image: "../input_flags/New_Zealand.PNG"
 format:
   html:
     body-classes: no-title-block

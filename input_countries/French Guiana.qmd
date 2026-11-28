@@ -4,7 +4,7 @@ rank: 117
 duration: 8
 categories: "america south & caribbean"
 description: "Part of France, expensive, but easy to hitchhike through. (OCT, 2026, 8 days, 25&euro;/day)"
-image: "_input_flags/French_Guiana.PNG"
+image: "../input_flags/French_Guiana.PNG"
 format:
   html:
     body-classes: no-title-block

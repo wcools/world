@@ -4,7 +4,7 @@ rank: 7
 duration: 3
 categories: "europe north/west"
 description: "Known to us because it had cheap cigarettes and petrol, this tiny country offers a few short hikes."
-image: "_input_flags/Luxembourg.PNG"
+image: "../input_flags/Luxembourg.PNG"
 format:
   html:
     body-classes: no-title-block

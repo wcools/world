@@ -4,7 +4,7 @@ rank: 23
 duration: 7
 categories: "asia south/central"
 description: "If you want to go where tourists do not, go here, I did (NOV, 2002; 7 days; budget=4&euro;/day). Traveling in this country without guidebook or other information proved to be very difficult. You will be a curiosity and you will have no privacy, it is dirty and overcrowded in the capital but also beautifully green in rural areas, with friendly and helpful people."
-image: "_input_flags/Bangladesh.PNG"
+image: "../input_flags/Bangladesh.PNG"
 format:
   html:
     body-classes: no-title-block

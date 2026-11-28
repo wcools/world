@@ -4,7 +4,7 @@ rank: 8
 duration: 20
 categories: "europe north/west"
 description: "The other side of the canal and yet far away, not geographically but culturally. Diverse and cosmopolitan London (3 + 4 days) filled with ex-pats is clearly an exception. Scotland boasts some really nice scenery, especially in the far north and Skye (MAY 2016; 6 days) but also Wales and the Lake District have nice hikes on offer (JUNE 2017; 7 days)."
-image: "_input_flags/United_Kingdom.PNG"
+image: "../input_flags/United_Kingdom.PNG"
 format:
   html:
     body-classes: no-title-block

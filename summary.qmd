@@ -77,7 +77,7 @@ go_return <-go_return |> mutate(go=as.Date(go),return=as.Date(return))
 
 ```{r}
 #| label: extract_total
-.tot <- ctr_un |> pull(duration) |> sum(na.rm=TRUE) + 19 # london 3, lille 3, monschau 3, luxembourg 3, amsterdam 3 + 2, paris 2
+.tot <- ctr_un |> pull(duration) |> sum(na.rm=TRUE) + 19 # london 3, lille 3, monschau 3, amsterdam 3 + 2 + 1, paris 4
 .prd <- as.period(interval(as.Date('2000-01-01'), as.Date('2000-01-01')+.tot))
 .prd <- (tot_duration <- sprintf("%d years, %d months and %d days", year(.prd), month(.prd), day(.prd)))
 
@@ -86,7 +86,7 @@ go_return <-go_return |> mutate(go=as.Date(go),return=as.Date(return))
 .prd2 <- (tot_duration <- sprintf("%d years, %d months and %d days", year(.prd2), month(.prd2), day(.prd2)))
 ```
 
-Number of UN countries (including Kosovo): `r nrow(ctr_un)`.  
+Number of UN countries (including Kosovo and counting French Guiana): `r nrow(ctr_un)`.  
 Total duration (excluding home country Belgium): `r .tot` days (`r .prd`). 
 
 <!-- Counting from flying out to flying in this is `r .tot2` days (`r .prd2`). something is wrong here or in the manual count -->

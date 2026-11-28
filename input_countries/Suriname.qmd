@@ -4,7 +4,7 @@ rank: 118
 duration: 7
 categories: "america south & caribbean"
 description: "Drawing few tourists, not so much to do on a budget but nevertheless fun to pass through. (OCT, 2026, 7 days, 27&euro;/day)"
-image: "_input_flags/Suriname.PNG"
+image: "../input_flags/Suriname.PNG"
 format:
   html:
     body-classes: no-title-block

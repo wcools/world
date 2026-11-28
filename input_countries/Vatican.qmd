@@ -4,7 +4,7 @@ rank: NA
 duration: 1
 categories: "europe south/east"
 description: "Is it a country, is it just a part of Rome ?"
-image: "_input_flags/Vatican.PNG"
+image: "../input_flags/Vatican.PNG"
 format:
   html:
     body-classes: no-title-block

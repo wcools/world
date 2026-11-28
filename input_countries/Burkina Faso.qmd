@@ -4,7 +4,7 @@ rank: 38
 duration: 7
 categories: "africa north/west/central"
 description: "Most people enjoy the friendly attitude of the Burkinabee while struggling to survive (JAN, 2008; 7 days; budget=12&euro;/day). Do not go there for its tourist attractions. There are some places of interest though, if you have the time and a bit of extra cash."
-image: "_input_flags/Burkina_Faso.PNG"
+image: "../input_flags/Burkina_Faso.PNG"
 format:
   html:
     body-classes: no-title-block

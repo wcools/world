@@ -4,7 +4,7 @@ rank: 53
 duration: 12
 categories: "america north/central"
 description: "Costa Rica offers a lot for such a small country, especially beaches, jungle, but also tourists of the wrong and most annoying kind, unfortunately (FEB, 2010; 5 days; budget=14&euro;/day, NOV, 2017; 7 days). I loved the Corcovada national park."
-image: "_input_flags/Costa_Rica.PNG"
+image: "../input_flags/Costa_Rica.PNG"
 format:
   html:
     body-classes: no-title-block

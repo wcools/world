@@ -65,7 +65,11 @@ ctr_time_paste <- ifelse(
   "I live",
   paste0(ctr_smry$duration, " days were spent")
 )
-flag_src <- paste0("../_input_flags/", gsub(' ', '_', ctr_smry$country), ".PNG")
+flag_src <- paste0(
+  "../input_flags/",
+  gsub(' ', '_', ctr_smry$country),
+  ".PNG"
+)
 prev_href <- gsub(" ", "%20", paste0(ctr_label_prev, ".html"))
 next_href <- gsub(" ", "%20", paste0(ctr_label_next, ".html"))
 

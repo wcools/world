@@ -4,7 +4,7 @@ rank: 97
 duration: 8
 categories: "africa north/west/central"
 description: "This small country probably has the best national park in West Africa, for the rest it is about voodoo and nice interaction with locals (MAR, 2015, 8 days)."
-image: "_input_flags/Benin.PNG"
+image: "../input_flags/Benin.PNG"
 format:
   html:
     body-classes: no-title-block

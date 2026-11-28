@@ -4,7 +4,7 @@ rank: 59
 duration: 6
 categories: "europe south/east"
 description: "Slovakia can be quickly traveled through (JUN, 2010; 6 days; budget=16&euro;/day). You could hike in the Tatras, visit a few castles but especially just hang out and have a beer or two."
-image: "_input_flags/Slovakia.PNG"
+image: "../input_flags/Slovakia.PNG"
 format:
   html:
     body-classes: no-title-block

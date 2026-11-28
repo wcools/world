@@ -4,7 +4,7 @@ rank: 9
 duration: 1
 categories: "europe north/west"
 description: "Is it a country ? This city state is easily visited as a day trip when you are near (AUG 1993; 1 day), well, a half day trip would do."
-image: "_input_flags/Monaco.PNG"
+image: "../input_flags/Monaco.PNG"
 format:
   html:
     body-classes: no-title-block

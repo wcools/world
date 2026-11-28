@@ -4,7 +4,7 @@ rank: 73
 duration: 20
 categories: "europe south/east"
 description: "Filling in the gaps in Europe brought me here twice (JUN, 2012; 7 days; budget=20&euro;/day, AUG-SEP, 2024; 13 days; budget=17&euro;/day), there are a few nice places, beautiful ones, but nothing too interesting, although the hikes were quite nice."
-image: "_input_flags/Romania.PNG"
+image: "../input_flags/Romania.PNG"
 format:
   html:
     body-classes: no-title-block

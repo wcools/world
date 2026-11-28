@@ -4,7 +4,7 @@ rank: 44
 duration: 13
 categories: "europe south/east"
 description: "While there is not so much in terms of tourist attractions also Bulgaria was OK for a visit (OCT, 2008; 7 days; budget=20&euro;/day) and I enjoyed a second visit to do some hiking  (SEP, 2022; 6 days; budget=22&euro;/day)."
-image: "_input_flags/Bulgaria.PNG"
+image: "../input_flags/Bulgaria.PNG"
 format:
   html:
     body-classes: no-title-block

@@ -4,7 +4,7 @@ rank: 18
 duration: 10
 categories: "asia (south) east"
 description: "The coolest place to be according to lonely planet (DEC, 2001; 10 days; budget=8&euro;/day), with tourism starting up gradually in the post Khmer Rouge era. The temples of Angkor Wat are simply amazing. It was the right place at the right time, I loved it. At the time, large parts of the country in the east were still off limits."
-image: "_input_flags/Cambodia.PNG"
+image: "../input_flags/Cambodia.PNG"
 format:
   html:
     body-classes: no-title-block

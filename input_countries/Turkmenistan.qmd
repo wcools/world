@@ -4,7 +4,7 @@ rank: 75
 duration: 5
 categories: "asia south/central"
 description: "Undoubtedly a bit of an odd country (AUG, 2012; 5 days; rock bottom=10&euro;/day), run by a dictator, with boring Russian style cities in the dessert, with a marble and empty capital city. Independently it can now be visited for 5 days in transit. There is almost nothing here, but that is the reason to come."
-image: "_input_flags/Turkmenistan.PNG"
+image: "../input_flags/Turkmenistan.PNG"
 format:
   html:
     body-classes: no-title-block

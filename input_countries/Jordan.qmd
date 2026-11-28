@@ -4,7 +4,7 @@ rank: 27
 duration: 18
 categories: "asia west"
 description: "A few but very very interesting places to visit (SEP, 2004; 7 days; budget=8&euro;/day). Jordanians that are not part of that tourist industry are very nice, if you meet them. Wadi Rum is surely a beautiful desert, so it was good to end up there after my Saudi trip with some diving in the gulf of Aqaba (NOV, 2023; 5 days; budget=10&euro;/day)There is a good hike from Dana to Petra, but avoid the summer (AUG, 2022; 6 days; budget=10&euro;/day)"
-image: "_input_flags/Jordan.PNG"
+image: "../input_flags/Jordan.PNG"
 format:
   html:
     body-classes: no-title-block

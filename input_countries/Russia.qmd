@@ -4,7 +4,7 @@ rank: 74
 duration: 6
 categories: "europe south/east"
 description: "A 3 day transit through Moscow resulted in an interesting city trip (OCT, 2012; 3 days). Luckily I could stay for free in this expensive city. Note that now the Crimea is practically part of Russia, my visit is included in the Ukraine section though."
-image: "_input_flags/Russia.PNG"
+image: "../input_flags/Russia.PNG"
 format:
   html:
     body-classes: no-title-block

@@ -4,7 +4,7 @@ rank: 51
 duration: 11
 categories: "america north/central"
 description: "Lacking tourist attractions, you might end up here for friendly interaction with locals and super friendly tourist information officers (FEB, 2010; 7 days; budget=14&euro;/day, NOV, 2017; 4 days). For surfers it might be good here too, not for swimming."
-image: "_input_flags/El_Salvador.PNG"
+image: "../input_flags/El_Salvador.PNG"
 format:
   html:
     body-classes: no-title-block

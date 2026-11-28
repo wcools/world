@@ -4,7 +4,7 @@ rank: 110
 duration: 7
 categories: "asia west"
 description: "OK for just having a break, a short road trip with the split up since the 74 war being the most remarkable (NOV, 2022, 7 days, budget=25&euro;/day)"
-image: "_input_flags/Cyprus.PNG"
+image: "../input_flags/Cyprus.PNG"
 format:
   html:
     body-classes: no-title-block

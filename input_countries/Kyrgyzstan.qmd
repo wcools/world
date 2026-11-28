@@ -4,7 +4,7 @@ rank: 78
 duration: 22
 categories: "asia south/central"
 description: "The mountains are beautiful and offer excellent hiking, and horses are everywhere (SEP, 2012; 17 days; budget=9&euro;/day and SEP, 2017; 5 days; budget=15&euro;/day). "
-image: "_input_flags/Kyrgyzstan.PNG"
+image: "../input_flags/Kyrgyzstan.PNG"
 format:
   html:
     body-classes: no-title-block

@@ -4,7 +4,7 @@ rank: 114
 duration: 15
 categories: "asia (south) east"
 description: "There would be a great hike, a good enough reason to cross it (AUG, 2025, 15 days, 15&euro;/day)."
-image: "_input_flags/Mongolia.PNG"
+image: "../input_flags/Mongolia.PNG"
 format:
   html:
     body-classes: no-title-block

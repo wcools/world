@@ -4,7 +4,7 @@ rank: 24
 duration: 28
 categories: "asia (south) east"
 description: "At the time of my visit (DEC, 2002; 28 days; budget=5&euro;/day) the budget tourist industry was still limited and very rewarding because of its enchanting little villages, the friendliest of people and the amazing nature around. Some places started to be touristed though. Traveling was slow and many places were off limits. "
-image: "_input_flags/Myanmar.PNG"
+image: "../input_flags/Myanmar.PNG"
 format:
   html:
     body-classes: no-title-block

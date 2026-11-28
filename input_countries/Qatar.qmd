@@ -4,7 +4,7 @@ rank: 88
 duration: 3
 categories: "asia west"
 description: "Not for independent budget travelers, there is nothing unless you get lucky with couchsurfing and get a bit of real life, interesting (MAR, 2014; 3 days; rock bottom=6&euro;/day)."
-image: "_input_flags/Qatar.PNG"
+image: "../input_flags/Qatar.PNG"
 format:
   html:
     body-classes: no-title-block

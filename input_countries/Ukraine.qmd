@@ -4,7 +4,7 @@ rank: 57
 duration: 14
 categories: "europe south/east"
 description: "I liked Ukraine a lot, with a visit to the western part (MAY, 2010; 7 days; budget=17&euro;/day) and a visit to the Crimea for most (JUN, 2012; 7 days; budget=18&euro;/day). The overnight train rides in platzkartny were lots of fun. In general it is interesting as it is really the split between Europe and Russia. Today the Crimea is in all practicality part of Russia."
-image: "_input_flags/Ukraine.PNG"
+image: "../input_flags/Ukraine.PNG"
 format:
   html:
     body-classes: no-title-block

@@ -4,7 +4,7 @@ rank: 28
 duration: 9
 categories: "asia west"
 description: "Part of the axis of evil, dixit Bush, hosts very friendly, helpful and hospitable people, I loved it (SEP, 2004; 9 days; budget=6&euro;/day). It did have a few interesting museums and historical sites but the war messed up everything. "
-image: "_input_flags/Syria.PNG"
+image: "../input_flags/Syria.PNG"
 format:
   html:
     body-classes: no-title-block

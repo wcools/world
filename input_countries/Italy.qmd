@@ -4,7 +4,7 @@ rank: 95
 duration: 21
 categories: "europe south/east"
 description: "All roads lead to Rome, and the Vatican is right there too... and maybe visit Tuscany/Umbria, and for those who like hiking be sure to go north to visit the Dolomites. Last trip combined Napels and Amalfi with Puglia. (FEB, 2015; 4 days & JUL, 2015; 5 days & OCT, 2023; 5 days & APR, 2025; 7 days)."
-image: "_input_flags/Italy.PNG"
+image: "../input_flags/Italy.PNG"
 format:
   html:
     body-classes: no-title-block

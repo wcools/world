@@ -4,7 +4,7 @@ rank: 108
 duration: 16
 categories: "america north/central"
 description: "Another road trip, through the Rockies, combined with somewhat similar US, means spectacular mountains all over and a lot of hiking and lakes. (JUN, 2022, 9 days, road trip budget=70&euro;/day). The second time around, it was time for a visit to the east, a few cities and a glimpse of the national parks. (JUN, 2023, 6 days)"
-image: "_input_flags/Canada.PNG"
+image: "../input_flags/Canada.PNG"
 format:
   html:
     body-classes: no-title-block

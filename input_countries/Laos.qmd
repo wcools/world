@@ -4,7 +4,7 @@ rank: 16
 duration: 21
 categories: "asia (south) east"
 description: "Beautiful country, superb for relaxing with a flavor of adventure as it boasts not only diverse and beautiful scenery but also cheap family run guesthouses, fairly unspoiled minority people, readily available marijuana and opium and lots of boat travel. For me it was maybe just a bit too relaxed with not so many things to do (NOV, 2001; 21 days; budget=6&euro/day)."
-image: "_input_flags/Laos.PNG"
+image: "../input_flags/Laos.PNG"
 format:
   html:
     body-classes: no-title-block

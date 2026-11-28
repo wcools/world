@@ -4,7 +4,7 @@ rank: 52
 duration: 19
 categories: "america north/central"
 description: "I liked it, for the volcano hikes, boat travel, and maybe just the atmosphere (FEB, 2010; 14 days; budget=14&euro;/day, NOV, 2017; 5 days). Tourist tracks are only too deep in specific cities, but improving roads might change that."
-image: "_input_flags/Nicaragua.PNG"
+image: "../input_flags/Nicaragua.PNG"
 format:
   html:
     body-classes: no-title-block

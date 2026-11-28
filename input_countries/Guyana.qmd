@@ -4,7 +4,7 @@ rank: 119
 duration: 7
 categories: "america south & caribbean"
 description: "Drawing almost no tourists, not so much to do on a budget but nevertheless fun to pass through. (OCT, 2026, 7 days, 30&euro;/day)"
-image: "_input_flags/Guyana.PNG"
+image: "../input_flags/Guyana.PNG"
 format:
   html:
     body-classes: no-title-block

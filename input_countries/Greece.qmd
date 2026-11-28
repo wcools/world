@@ -4,7 +4,7 @@ rank: 10
 duration: 25
 categories: "europe south/east"
 description: "The cheap nearby country to visit when I was young, so I did a long time ago when I visited mainly the Peloponessos (SEP, 1995; 21 days; budget 20&euro;/day) with its historical sites and OK beaches. During another trip I ended up in the north (JUN, 2014; 4 days; budget 30&euro;/day)."
-image: "_input_flags/Greece.PNG"
+image: "../input_flags/Greece.PNG"
 format:
   html:
     body-classes: no-title-block

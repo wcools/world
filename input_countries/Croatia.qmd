@@ -4,7 +4,7 @@ rank: 89
 duration: 6
 categories: "europe south/east"
 description: "A bit more upmarket compared to countries east and south and overrun by tourists a bit, but it was OK for a brief visit (JUN, 2014; 6 days; rock bottom=10&euro;/day). "
-image: "_input_flags/Croatia.PNG"
+image: "../input_flags/Croatia.PNG"
 format:
   html:
     body-classes: no-title-block

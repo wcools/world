@@ -4,7 +4,7 @@ rank: 1
 duration: NA
 categories: "europe north/west"
 description: "I like my home country Belgium where I have been living all of my life. From small Flemish town Tessenderlo, I moved to Leuven university town, and eventually further to Brussels for working. For tourists I would probably recommend Ghent. Try Duvel, Karmeliet and La Chouffe."
-image: "_input_flags/Belgium.PNG"
+image: "../input_flags/Belgium.PNG"
 format:
   html:
     body-classes: no-title-block

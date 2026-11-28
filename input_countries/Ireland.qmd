@@ -4,7 +4,7 @@ rank: 107
 duration: 8
 categories: "europe north/west"
 description: "A road trip going through the green, and the rocky coast, an easy mini trip with a nice capital to start from, with fun pub-life (SEP, 2019, 6 days)."
-image: "_input_flags/Ireland.PNG"
+image: "../input_flags/Ireland.PNG"
 format:
   html:
     body-classes: no-title-block

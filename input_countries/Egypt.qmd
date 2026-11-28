@@ -4,7 +4,7 @@ rank: 26
 duration: 13
 categories: "africa north/west/central"
 description: "Step back 5 millenniums in Egypt, with the pyramids, temples and tombs, brilliant. The tourist track is deep and annoying, unfortunately, but some sites are worth it nevertheless. I visited the country a first time (SEP, 2004; 8 days and DEC, 2005; 5 days; budget=10&euro;/day). Once of the tourist track people are lovely."
-image: "_input_flags/Egypt.PNG"
+image: "../input_flags/Egypt.PNG"
 format:
   html:
     body-classes: no-title-block
