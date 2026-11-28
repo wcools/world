@@ -4433,7 +4433,7 @@
       "checksum": "49b23a276edf8677e7bb779525d2be7d"
     },
     "_freeze/summary/execute-results/html.json": {
-      "checksum": "848936cd053487acc0768825c4570379"
+      "checksum": "1400d2c023c3b95ec9e7b309080b0e7e"
     },
     "_freeze/summary/figure-html/show_gantt-1.png": {
       "checksum": "a6d6a77302379d995334057dc963fc89"
@@ -4496,7 +4496,7 @@
       "checksum": "1533b3cc4252f2a233aa39c6452248ca"
     },
     "_generate_trip_qmds.qmd": {
-      "checksum": "f407370ad57b90c17ea123092e7280bd"
+      "checksum": "4e319fa54be1c3059eb7102e59150b91"
     },
     "_generate_trip_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css": {
       "checksum": "9e3ffae467580fdb927a41352e75a2e0"
@@ -4676,67 +4676,67 @@
       "checksum": "ff2f490814b3963307b401b0c3da27fd"
     },
     "_site/country.html": {
-      "checksum": "ace9e2b907b170f256cef04f0bee9df2"
+      "checksum": "948497142bcd33d733185e20eb3d71c2"
     },
     "_site/index.html": {
-      "checksum": "45f5566bec58ad5161e9cec63a1f8541"
+      "checksum": "525a09a67c9e4eff28e473b0dcd1444b"
     },
     "_site/input_countries/Albania.html": {
-      "checksum": "3218de720fc4aab114156c63f5ad3d93"
+      "checksum": "d15ae6d8caf1480c201f29844424edb4"
     },
     "_site/input_countries/Albania_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "da6925f692415f95e3946f2e75309401"
     },
     "_site/input_countries/Argentina.html": {
-      "checksum": "604867cfd8b306eb13b08544fc2cdb32"
+      "checksum": "5fafa8be31cf1fdd1894283e343c65ff"
     },
     "_site/input_countries/Argentina_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "d65498eafecefe8b0a9ee9f72f67bd81"
     },
     "_site/input_countries/Australia.html": {
-      "checksum": "469af3a285f3efe4fc995cd305d3ecd5"
+      "checksum": "4ec56592eac64567d86a5787633e5baa"
     },
     "_site/input_countries/Australia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "da24fcd8f840d8f733675e3f2ab3cbf7"
     },
     "_site/input_countries/Austria.html": {
-      "checksum": "fd20a4e9179a5bcca3baa8cadcca30f0"
+      "checksum": "7e6d1aa164512beeb25663378c158426"
     },
     "_site/input_countries/Austria_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "067b406be7f7c1df4ccf482e9cdfc5e4"
     },
     "_site/input_countries/Bangladesh.html": {
-      "checksum": "bd1646cf7c35c8cbd6eade6fffc9568f"
+      "checksum": "28c3bab341ef9e89b620c36900665b8e"
     },
     "_site/input_countries/Bangladesh_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "eb5edd4616e75924cc1122dec605e252"
     },
     "_site/input_countries/Belarus.html": {
-      "checksum": "c2aececfd0c2c3de922fe9c070d3be7d"
+      "checksum": "55b654ac9be35fd07fe0de3009db83d2"
     },
     "_site/input_countries/Belarus_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "9e83b521769a6350e2f2a13f81c246ef"
     },
     "_site/input_countries/Belgium.html": {
-      "checksum": "9cd23990cf94130933a257483b46ec27"
+      "checksum": "a8370e0bd811409acb229d86654c871a"
     },
     "_site/input_countries/Belgium_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "d9c9aaed21d6ce603db118ba170ac3fb"
     },
     "_site/input_countries/Belize.html": {
-      "checksum": "021861da7db1705036c8a54f23838df9"
+      "checksum": "c89878df646da42ab20d013e8dcce3d3"
     },
     "_site/input_countries/Belize_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "00931af209401478f2199934d529b53e"
     },
     "_site/input_countries/Benin.html": {
-      "checksum": "d69d017064138f2fee3df219fb912441"
+      "checksum": "ab02272ebc20acfd820dbd7973462b48"
     },
     "_site/input_countries/Benin_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "d83916e881658ba5c82b4d5e4fd17d77"
     },
     "_site/input_countries/Bolivia.html": {
-      "checksum": "19aa09f9e79bc2ed115afe02af843800"
+      "checksum": "b535e5f7cabb8cf1f37241c5417920db"
     },
     "_site/input_countries/Bolivia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "b8be9a96057b0f3d82908e64cfbabbe3"
@@ -4745,22 +4745,22 @@
       "checksum": "d985995dbad4237df5f2db9bd6e90488"
     },
     "_site/input_countries/Bosnia and Herzegovina.html": {
-      "checksum": "ca260d8a91e9649acc8a57392baf8035"
+      "checksum": "ab5a8fe846046764f14c82cfeca32f06"
     },
     "_site/input_countries/Brazil.html": {
-      "checksum": "e1b689bc4a4137a5e9bf9f11dcbb0ef5"
+      "checksum": "d14ad01191e19be9dab033c7d7d5bef9"
     },
     "_site/input_countries/Brazil_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "811127ebdb9702158e76c19596ee7e9e"
     },
     "_site/input_countries/Brunei.html": {
-      "checksum": "52f60e1f40a96f35afb3b72b0e7ee644"
+      "checksum": "677ffec558ef13e9a44c564654d07cfe"
     },
     "_site/input_countries/Brunei_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "f7d9acf4a64851e87c8eb3c7ad7d9e7e"
     },
     "_site/input_countries/Bulgaria.html": {
-      "checksum": "ccc3c98fc0db94a61ebb18f4b1a39fbe"
+      "checksum": "2046dd675fa022f2700e7b2ff8267cd4"
     },
     "_site/input_countries/Bulgaria_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "6cb7c70f19d6126c71211c750466d8da"
@@ -4769,34 +4769,34 @@
       "checksum": "716017109919d36c5594285b9003ab90"
     },
     "_site/input_countries/Burkina Faso.html": {
-      "checksum": "549bb648604e35a6a0c05d44f66291ed"
+      "checksum": "077fa1e5ba0a0d1aad9387a3ea9b7bea"
     },
     "_site/input_countries/Cambodia.html": {
-      "checksum": "f4a10337745c9356fb71bce2220dd640"
+      "checksum": "400db9ffd6e25cbf75b575cb355722f1"
     },
     "_site/input_countries/Cambodia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "da3bfd493da67354ec61f1bbf993af8a"
     },
     "_site/input_countries/Canada.html": {
-      "checksum": "b8f616237f9a47c8a347790a070c9184"
+      "checksum": "f26f688b805a98700e29bc3d03af3341"
     },
     "_site/input_countries/Canada_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "f2fbd7469d1a22df5dfeb898b4d96d76"
     },
     "_site/input_countries/Chile.html": {
-      "checksum": "c9f227f02591583183ae6fb3f2094b97"
+      "checksum": "c7d99fd2ed6dc1bfb225580d3d0fdd2b"
     },
     "_site/input_countries/Chile_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "2d6346700ca3066cd3269a579f03be5f"
     },
     "_site/input_countries/China.html": {
-      "checksum": "0302d9dd705ca02648c61029444ea1f8"
+      "checksum": "9df65cce51363be039c113d77b331658"
     },
     "_site/input_countries/China_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "38b320f40dd1538a4c00ab07d9c5e26b"
     },
     "_site/input_countries/Colombia.html": {
-      "checksum": "c6f476c97f613e186e452dca79a55bc9"
+      "checksum": "d85b0edfec93345b8c1589bd3d1f0239"
     },
     "_site/input_countries/Colombia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "2b27d244a9fed29ed7b23da6980a6789"
@@ -4805,22 +4805,22 @@
       "checksum": "7810a9d1ddee83c6e948deddb5b655e1"
     },
     "_site/input_countries/Costa Rica.html": {
-      "checksum": "96fc14329d3e974b0a735d379066912b"
+      "checksum": "1b1f1a4d55e85a077f8cce86381a85bd"
     },
     "_site/input_countries/Croatia.html": {
-      "checksum": "ee7c56e9c583757433a02c355b12ab06"
+      "checksum": "5c9ee6eec6de1ca0701bbea4dfbbd03c"
     },
     "_site/input_countries/Croatia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "5d29471f47d21ba4ca419373f28e7e32"
     },
     "_site/input_countries/Cuba.html": {
-      "checksum": "38ff12de6b916bfd0c123f9a5c7e37b0"
+      "checksum": "de3ce18ed5d7bfe67c453cb2961ded95"
     },
     "_site/input_countries/Cuba_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "b5985f56cd8cd98b5ffb0ce773ba242a"
     },
     "_site/input_countries/Cyprus.html": {
-      "checksum": "e70952bb13bfe8213bfd8cbe00cc18c0"
+      "checksum": "cfc3679142c577489f576a2dffe50e4b"
     },
     "_site/input_countries/Cyprus_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "e4c3f4b6b88b8b38d7174d4e328886bc"
@@ -4829,22 +4829,22 @@
       "checksum": "8628dfda0d630e5174463cc83de870f5"
     },
     "_site/input_countries/Czech Republic.html": {
-      "checksum": "3ecdf35f3b2f1f854722c129f72673f6"
+      "checksum": "b045fa245ef5bbadb64e66be895884cb"
     },
     "_site/input_countries/Denmark.html": {
-      "checksum": "da4a66bb4dc253253d8bf13c20b875f4"
+      "checksum": "926e2aafd24a930530f7663461283e98"
     },
     "_site/input_countries/Denmark_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "62640b44b4d78c67a93a6bbc4fdc3952"
     },
     "_site/input_countries/Ecuador.html": {
-      "checksum": "99af3f66ecc205607fd05a0f1a584320"
+      "checksum": "ff850a1aedfe24e8001432ae5c17650e"
     },
     "_site/input_countries/Ecuador_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "00b9fe8e2ee5cae0064b15e890787da3"
     },
     "_site/input_countries/Egypt.html": {
-      "checksum": "d98bc8bd12d37a9fefa48f1209a1d8ca"
+      "checksum": "6e67a39dc1d974752606fb46379a5ce5"
     },
     "_site/input_countries/Egypt_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "8147228d5b7d051cce11f4958d5067e0"
@@ -4853,16 +4853,16 @@
       "checksum": "08b42f24dd3135a38865c6932154eb48"
     },
     "_site/input_countries/El Salvador.html": {
-      "checksum": "62e2477198729d96056571b7aa41d711"
+      "checksum": "b5fe7eca7a6e0a6e1e44f7a595ceea08"
     },
     "_site/input_countries/Ethiopia.html": {
-      "checksum": "6fce4befb1265a6fbd5a7db35b700b4e"
+      "checksum": "6cc14933b57ecb024efd94152d129cd5"
     },
     "_site/input_countries/Ethiopia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "b448fafbff3bc4534bcc63c7c577ba57"
     },
     "_site/input_countries/France.html": {
-      "checksum": "cd5ca0b9574c6810b774cd7d29d9b875"
+      "checksum": "b53d33db90ed6ad1338ca9eafb361dd5"
     },
     "_site/input_countries/France_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "7bbf8a070836f870fbaf83646331f44d"
@@ -4871,256 +4871,256 @@
       "checksum": "b523d21b8cc34f32ce366e8aa22c7e10"
     },
     "_site/input_countries/French Guiana.html": {
-      "checksum": "e1d726b5f2773f1152e7623df68c9172"
+      "checksum": "7c6895a068f9bc594bcd274c75223e1a"
     },
     "_site/input_countries/Gambia.html": {
-      "checksum": "9fa270a6047c4b694f03c59f7f8910cc"
+      "checksum": "2e852f69744f41aad02fa99114f6cde8"
     },
     "_site/input_countries/Gambia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "ddda2bb5516d843bfc0aaeb9aa508e7e"
     },
     "_site/input_countries/Georgia.html": {
-      "checksum": "3d02825ee96364ca18829ae82c49972c"
+      "checksum": "ee9311844ea3eabc063d34daf3c06b73"
     },
     "_site/input_countries/Georgia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "cc176f9c0a87c7da6100381922fca84f"
     },
     "_site/input_countries/Germany.html": {
-      "checksum": "25dcd294c02cafc08b52b0ffa20415e3"
+      "checksum": "9fd66ae0717d7f14228c7b996a044bc2"
     },
     "_site/input_countries/Germany_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "59fe26684bbcb88f7b82ed015b58362a"
     },
     "_site/input_countries/Ghana.html": {
-      "checksum": "bb0acd2f41ee25cdb944fded2190296f"
+      "checksum": "0ea9fee84a11ca088a78bcc6fe3001a4"
     },
     "_site/input_countries/Ghana_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "079484f30b16ab9c4a574980183ab357"
     },
     "_site/input_countries/Greece.html": {
-      "checksum": "fdeb88572c642bee6fba6956e7a1a918"
+      "checksum": "80fb0435ef738767bee342589ebf3080"
     },
     "_site/input_countries/Greece_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "a3d3cdd59945e45ca97ee7d7e4ee2463"
     },
     "_site/input_countries/Guatemala.html": {
-      "checksum": "301f98e5c9bdb734f2edfbc1e328bf12"
+      "checksum": "0e0ca41f1e069b94464b1af21de16a96"
     },
     "_site/input_countries/Guatemala_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "c906e3d83cff4d10faaa219b177e4c04"
     },
     "_site/input_countries/Guyana.html": {
-      "checksum": "751ad4daeacb46a230b1cb23ddea705d"
+      "checksum": "6b9ab87663e3655a3ccd1ae1ce39c7b2"
     },
     "_site/input_countries/Guyana_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "677b380b69f26682698b6c20dbd224cc"
     },
     "_site/input_countries/Honduras.html": {
-      "checksum": "6249f7c731ca0fef99b8ebae7571c082"
+      "checksum": "9db3035712b120d0b54f7dae42b40a41"
     },
     "_site/input_countries/Honduras_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "96e8a86dc7a94d7217b73408049cdf8b"
     },
     "_site/input_countries/Hungary.html": {
-      "checksum": "ebff8799d409569c36a831fba19982c2"
+      "checksum": "c7bdb52dbcbebac8e634bfd78cc5788d"
     },
     "_site/input_countries/Hungary_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "e5e59ab90a0cd896a3c77deb1e5bce9b"
     },
     "_site/input_countries/Iceland.html": {
-      "checksum": "13763c92545a4ff4b4b9b12148d357e5"
+      "checksum": "e4e3ff56592b925c16896f1f77fa7f20"
     },
     "_site/input_countries/Iceland_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "874bd2638c45b0980a43e7b419064273"
     },
     "_site/input_countries/India.html": {
-      "checksum": "944bb4d4f3fad1c789183debbd75788e"
+      "checksum": "b5e6c663b7c0e87f04b1b5328c16fc94"
     },
     "_site/input_countries/India_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "a29ca9634cfe22d89e579de359afd4da"
     },
     "_site/input_countries/Indonesia.html": {
-      "checksum": "d025bf3b23cadb5566033fa032275473"
+      "checksum": "849cfaada6d2b6833446c137d980fa58"
     },
     "_site/input_countries/Indonesia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "3e05a4d12eb92beaefcce9371c8edbbd"
     },
     "_site/input_countries/Iran.html": {
-      "checksum": "b176410921bebab8d397c35f0e281a4c"
+      "checksum": "96e9cc70da95805b1f998cecbd2fd4ac"
     },
     "_site/input_countries/Iran_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "561f530d9ef17f6dc5e83d39ced4b24a"
     },
     "_site/input_countries/Ireland.html": {
-      "checksum": "1ef10e276ffb4f3b4a8ad1fbd388c2ec"
+      "checksum": "24acc74d850905f956c9b44555c8bb74"
     },
     "_site/input_countries/Ireland_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "f09bd6e69fd25b8035e1e32dd9d6cb1a"
     },
     "_site/input_countries/Israel.html": {
-      "checksum": "43d08a2a2e47f8ea720eecfdafae69d8"
+      "checksum": "4a125cf38c7c2d22701faff30714c204"
     },
     "_site/input_countries/Israel_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "be25888a7bc02daf7116926f4e8d8cfa"
     },
     "_site/input_countries/Italy.html": {
-      "checksum": "01800b3812018999b44b3f27179f70ce"
+      "checksum": "dbd1e5857f60f5bcb9638cb32fe5169e"
     },
     "_site/input_countries/Italy_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "f7e45054583338e4c4550af0a680e610"
     },
     "_site/input_countries/Japan.html": {
-      "checksum": "b5dea309106ffaaed32126d3120b5389"
+      "checksum": "e5683bf03c4ee6d5bd1152c6b7564574"
     },
     "_site/input_countries/Japan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "4ea5469c0859c99ef9760a31992e2e09"
     },
     "_site/input_countries/Jordan.html": {
-      "checksum": "5bd9474ec835446857cd829ac07c036b"
+      "checksum": "7ca5e9ec0fb2c006105bd098f2f5157e"
     },
     "_site/input_countries/Jordan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "ac5a72e97476599d8d59e0b7262b02ef"
     },
     "_site/input_countries/Kazakhstan.html": {
-      "checksum": "7a622fdc2b3c82a7e7fc8e7a30a4788e"
+      "checksum": "65464ef6910e28cfecf4efb7b8b48a7b"
     },
     "_site/input_countries/Kazakhstan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "330b8c1979544b8a37981443c382bd4d"
     },
     "_site/input_countries/Kenya.html": {
-      "checksum": "e146ee9c01824b222f231062abf51501"
+      "checksum": "c7a5dd32dbbfa0782af19d50d1825687"
     },
     "_site/input_countries/Kenya_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "bad70c544136ccd99c0449519911f070"
     },
     "_site/input_countries/Kosovo.html": {
-      "checksum": "878c5cd3ec059777c90239f4b92958ef"
+      "checksum": "3dac200f767edceb7d5a19a528f69018"
     },
     "_site/input_countries/Kosovo_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "0a0c329efeabc39001e54576b6326292"
     },
     "_site/input_countries/Kyrgyzstan.html": {
-      "checksum": "365e095ae3aa900fc51733c9bfc94985"
+      "checksum": "7839f1d7a344a0030d2b1169507c6e81"
     },
     "_site/input_countries/Kyrgyzstan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "66237d14eae9156c3aa0f031632a770a"
     },
     "_site/input_countries/Laos.html": {
-      "checksum": "b664090a785626cabcfd1c683afe0e4b"
+      "checksum": "d9bec77b4804ba21556f9336347c3aef"
     },
     "_site/input_countries/Laos_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "361028e46a194c40c86ee334e54fc5e6"
     },
     "_site/input_countries/Lesotho.html": {
-      "checksum": "f4d54f6246701c0ac09f8d9a5dbc691a"
+      "checksum": "816fc231f9cd1106bb00264e2655431a"
     },
     "_site/input_countries/Lesotho_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "e8e9bdc78f8fbe7cd619b4894d542409"
     },
     "_site/input_countries/Liechtenstein.html": {
-      "checksum": "adbd9130376691a21cb6c8deb1da6ac6"
+      "checksum": "096f1cab6f8721d14b78088f51e5a02a"
     },
     "_site/input_countries/Liechtenstein_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "3559fbd54847f06df91b732a177281cf"
     },
     "_site/input_countries/Luxembourg.html": {
-      "checksum": "c1b2c2414ed4b62b3f6db3b59d5b8680"
+      "checksum": "3ffc29f624ca34265c2769dee11a8370"
     },
     "_site/input_countries/Luxembourg_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "fec4d6c4452bb45989d40924c03da3f7"
     },
     "_site/input_countries/Macedonia.html": {
-      "checksum": "0e8216fa4f84dc7a0db646f22053ce44"
+      "checksum": "19387dad139ab3ea55676e98a0c94142"
     },
     "_site/input_countries/Macedonia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "8ae4c16b6514b6fa75951292debf9425"
     },
     "_site/input_countries/Madagascar.html": {
-      "checksum": "7fd57c9ef1a20b97d9f2f248e98dd9e2"
+      "checksum": "a885d4c6d80e888be91dbfb44f8405f6"
     },
     "_site/input_countries/Madagascar_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "9676f1f16b5dca1770393d37e337bca2"
     },
     "_site/input_countries/Malawi.html": {
-      "checksum": "94fefa195bccf9e8214bb72bb46d5c26"
+      "checksum": "ca867e5dd3a0d84c1d00c964a992f852"
     },
     "_site/input_countries/Malawi_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "d83ddf0d1aa90687ddfbe51216d8ecf6"
     },
     "_site/input_countries/Malaysia.html": {
-      "checksum": "a484a63b6df4026d41b8d901f60ee4de"
+      "checksum": "3521c9c6958c011a9ddf60bb7372d8bd"
     },
     "_site/input_countries/Malaysia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "4f36a85b53fe68974496593cc8f6429d"
     },
     "_site/input_countries/Mali.html": {
-      "checksum": "8fd242404c9b32a9a60fbfc663db765f"
+      "checksum": "8457bbf3edcec9b83e069c76e2785a57"
     },
     "_site/input_countries/Mali_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "3cf39e40860a6177bdc5cfbe65b07d5e"
     },
     "_site/input_countries/Mauritania.html": {
-      "checksum": "bb8f29e2ee97489484985e3286e859a1"
+      "checksum": "2782c3b09b8b53779c39802d80aec270"
     },
     "_site/input_countries/Mauritania_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "8abe4eaacaa581c3ca6940675c1958fc"
     },
     "_site/input_countries/Mexico.html": {
-      "checksum": "7aef20a1eb1011ccec42afc28edfdeae"
+      "checksum": "b885acc2316e50f2e6ed8253e65ff267"
     },
     "_site/input_countries/Mexico_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "e84249adbfe9e6d19528d3ce37db2f84"
     },
     "_site/input_countries/Moldova.html": {
-      "checksum": "d0e3027cc25b22fdfd43ba3a6c8fb94b"
+      "checksum": "bc9021499e891873cf5a718b46a9985c"
     },
     "_site/input_countries/Moldova_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "bc424137b90b924a97c2bcb47c951498"
     },
     "_site/input_countries/Monaco.html": {
-      "checksum": "77ac1532a6df2392d93e74a888621871"
+      "checksum": "26113bbdbe48562b0e8633ec8ce0b155"
     },
     "_site/input_countries/Monaco_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "8035a2ecea2f33e29ba26f13241d7377"
     },
     "_site/input_countries/Mongolia.html": {
-      "checksum": "eb725fcca6ffcd702b9316f737f4aca2"
+      "checksum": "018fa5adc884774101a47f87bd8791a7"
     },
     "_site/input_countries/Mongolia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "d1deb0c28671278b4777e2e35a041784"
     },
     "_site/input_countries/Montenegro.html": {
-      "checksum": "aceb24f6108b8bad82ceb78d462fb159"
+      "checksum": "157be90b2a60c65e6e4903b2d460c2de"
     },
     "_site/input_countries/Montenegro_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "b585d6293f6c41ec3a2b49f20499d795"
     },
     "_site/input_countries/Morocco.html": {
-      "checksum": "868f56eb87502b356743fc5e21c49099"
+      "checksum": "8955d772268c8dea23f4efffba2e8f9e"
     },
     "_site/input_countries/Morocco_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "ee55427d9deab959a732d81213138775"
     },
     "_site/input_countries/Myanmar.html": {
-      "checksum": "85e7f917a6dd1fa24c0fd619b0d4582c"
+      "checksum": "6a297efe0f8a88e022a0f0699486e308"
     },
     "_site/input_countries/Myanmar_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "734139df9469c7b8d3c56ac5750788fd"
     },
     "_site/input_countries/Namibia.html": {
-      "checksum": "e7aed0f17076a8227639eedc0f72442c"
+      "checksum": "dfef5a2ba8fda6db5e618eb1b744ae19"
     },
     "_site/input_countries/Namibia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "73b8d837bdf7d8419c4647424fba0a0d"
     },
     "_site/input_countries/Nepal.html": {
-      "checksum": "c69dd6558f257785eb589d07d5832248"
+      "checksum": "d241000ab95a6fb73638275b9261d15d"
     },
     "_site/input_countries/Nepal_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "0f227ade2a14dea59c40bd77f66fa43b"
     },
     "_site/input_countries/Netherlands.html": {
-      "checksum": "a1e5efba664590a0cb8b06a4e9b26dee"
+      "checksum": "020fc67b7b01a13ab11c24677452a2c4"
     },
     "_site/input_countries/Netherlands_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "22165d159d74c9c3156980f85d0fa46f"
@@ -5129,70 +5129,70 @@
       "checksum": "426945f9028cba65db747f4134f9b5d1"
     },
     "_site/input_countries/New Zealand.html": {
-      "checksum": "85a45f6f89c5b0b7957875358de9b6be"
+      "checksum": "c54bf8cd68f2ace11cf1acb7eceaa6c1"
     },
     "_site/input_countries/Nicaragua.html": {
-      "checksum": "63001a508d23b507a5a20dc2034a1f66"
+      "checksum": "ec7c9903c97436b5b478c4d45aae8fab"
     },
     "_site/input_countries/Nicaragua_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "db194d1a9b2778a767f2d49a0c4532e5"
     },
     "_site/input_countries/Norway.html": {
-      "checksum": "2c4356278aafe4f818bc31149f8389dd"
+      "checksum": "d5277829577309c2640f4b74ab423452"
     },
     "_site/input_countries/Norway_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "4417d3e572f56504ac8f3d73ac29c292"
     },
     "_site/input_countries/Oman.html": {
-      "checksum": "2385a0353494c4d32ea78054263ce6c8"
+      "checksum": "b76907c4176ff2269eaf410d90c96863"
     },
     "_site/input_countries/Oman_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "93a68ee4c5dd8b9d8bce6d773fb74716"
     },
     "_site/input_countries/Pakistan.html": {
-      "checksum": "1c378f5ac1fd989e729c3887de283505"
+      "checksum": "a85f35bc68d83a7b5148506666a82924"
     },
     "_site/input_countries/Pakistan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "415ab6d1cfd227feb266b76daac62a59"
     },
     "_site/input_countries/Panama.html": {
-      "checksum": "02c8869027a668260f61bf0780ece182"
+      "checksum": "17bc5ecd803e339af18abee6e6e97b9a"
     },
     "_site/input_countries/Panama_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "85bd7bcd4e37057af4493d58d7a5ae42"
     },
     "_site/input_countries/Paraguay.html": {
-      "checksum": "ad03a3e5c8a47e3699ccae6efbffc92f"
+      "checksum": "88ca08d2c58356100d1dfc585773cdde"
     },
     "_site/input_countries/Paraguay_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "42e81214d616de99912c957caf88f3b0"
     },
     "_site/input_countries/Peru.html": {
-      "checksum": "189f73240b47f6790e64fa6447447389"
+      "checksum": "26633764ce697033d0313d24a4753a03"
     },
     "_site/input_countries/Peru_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "992409782e3e128bebdca4a7d9fdbadc"
     },
     "_site/input_countries/Philippines.html": {
-      "checksum": "315a7312482097445808adf7648cc22d"
+      "checksum": "609ace27c04ce7135496d4b8014dd1c8"
     },
     "_site/input_countries/Philippines_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "9340942e23d44a94690cbe8cc91b630e"
     },
     "_site/input_countries/Poland.html": {
-      "checksum": "1a5db861d6d7db062782a470e891887f"
+      "checksum": "0e70e658aeb23058133dd0725d63edd5"
     },
     "_site/input_countries/Poland_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "ea51884abae15b3c0eaad6cf49b16b6b"
     },
     "_site/input_countries/Portugal.html": {
-      "checksum": "e0540fb2531acb3be140ec28f649fa7f"
+      "checksum": "a19879e1357378d45ba374aa91246cc7"
     },
     "_site/input_countries/Portugal_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "4c9d290f8bd1f4eccdf48d663092e623"
     },
     "_site/input_countries/Qatar.html": {
-      "checksum": "43a6c6dc1c5722e8463deef850ef8397"
+      "checksum": "92e5172f273265c074a45cfc05ca25a0"
     },
     "_site/input_countries/Qatar_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "44d24d2005c56c3387e27cd6ea79eb67"
@@ -5201,16 +5201,16 @@
       "checksum": "079b87a511515a198bc7f053c9aac88b"
     },
     "_site/input_countries/Republic of Serbia.html": {
-      "checksum": "d27c7b58f1a31e34acb58002194e351d"
+      "checksum": "d11f19fecb27e8eead8c4dda50d57801"
     },
     "_site/input_countries/Romania.html": {
-      "checksum": "bd83c9d50e9bdec69cdb82640b31d817"
+      "checksum": "c99bf1b18c8d0d4864bab4355f50c5c2"
     },
     "_site/input_countries/Romania_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "08ad18ad170658a49f27a2365e78e23b"
     },
     "_site/input_countries/Russia.html": {
-      "checksum": "76543d3e14a12ea93fbbd4eaf9d3d278"
+      "checksum": "afecc42b4968c61d876ce45888ec6099"
     },
     "_site/input_countries/Russia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "da3027031bba77e5d8aa5da7886cf249"
@@ -5219,34 +5219,34 @@
       "checksum": "7e3a59061a9232d0622e4c529ae584c6"
     },
     "_site/input_countries/San Marino.html": {
-      "checksum": "53b204c19d600f99d7b11eca68bd8c56"
+      "checksum": "06875e7179c21c57eb0f05477c2cac73"
     },
     "_site/input_countries/Saudi-Arabia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "c15c1656de515117dbcea571acc4ca09"
     },
     "_site/input_countries/Saudi Arabia.html": {
-      "checksum": "ba96757b87c6fb3b70956186f9d7b71f"
+      "checksum": "ef82652dad9e1274c268b0ac501dbf5d"
     },
     "_site/input_countries/Senegal.html": {
-      "checksum": "b0c681653b97d9efcdcab3dcc13a2d4c"
+      "checksum": "03784e998d9c816bfaa90f634b102312"
     },
     "_site/input_countries/Senegal_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "0eff251e7681791abfb7dd2c66e41c15"
     },
     "_site/input_countries/Singapore.html": {
-      "checksum": "8a37c313ca045abf05372c98b2247709"
+      "checksum": "ebe73cef1f569692ac44f307190be4b4"
     },
     "_site/input_countries/Singapore_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "a52d1a3133d5b60af412c18933231c2d"
     },
     "_site/input_countries/Slovakia.html": {
-      "checksum": "2e862fbfdbd01676b43738c778831401"
+      "checksum": "f4a765e322049963e2d10b0fd40fb739"
     },
     "_site/input_countries/Slovakia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "2b87c48ca4471fb1cfb9d0f92691d134"
     },
     "_site/input_countries/Slovenia.html": {
-      "checksum": "9f5638f60ac1691f6b7efd6a3275a99a"
+      "checksum": "7c80f53985db30dc06f483e29b603ea2"
     },
     "_site/input_countries/Slovenia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "4d21f24b009bc6f2ade02842bc7c73e4"
@@ -5255,10 +5255,10 @@
       "checksum": "aa133df7699619a31e675f7fdfe8cda0"
     },
     "_site/input_countries/South Africa.html": {
-      "checksum": "5ac28a950fa00fb5417c26f8b9549d40"
+      "checksum": "370595c0bf823213327912bb22045530"
     },
     "_site/input_countries/Spain.html": {
-      "checksum": "aead1cbc10fab00f117c32cc56504501"
+      "checksum": "f724d0740e0c109c097ddafb02dd6642"
     },
     "_site/input_countries/Spain_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "60c6030a71aeed10223c35d6b3b7d1c0"
@@ -5267,82 +5267,82 @@
       "checksum": "f0690deeb69e124a915dae9d49b1f0a6"
     },
     "_site/input_countries/Sri Lanka.html": {
-      "checksum": "952fa4e58502cccf67408a79ed1e5767"
+      "checksum": "515fc8789f281f6c2e00fcbb6a402bff"
     },
     "_site/input_countries/Sudan.html": {
-      "checksum": "8c9bbdddb8bb570b983992e23984e9b8"
+      "checksum": "c9e8181377c36f53d7dd5a212f3ec786"
     },
     "_site/input_countries/Sudan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "05b19c71b53d2ea2a8e0fb07e463c948"
     },
     "_site/input_countries/Suriname.html": {
-      "checksum": "2bdd798a0d4fb0ef14489f1ca742a40f"
+      "checksum": "6ba415c7daa4916272c5fddbb55bf369"
     },
     "_site/input_countries/Suriname_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "7d105bbcc4d93ef27932d4f157215d31"
     },
     "_site/input_countries/Swaziland.html": {
-      "checksum": "ec1c0559db6c8fb3ccef403809fae4d5"
+      "checksum": "5b30618c19b6dadccfdf229f21eb001b"
     },
     "_site/input_countries/Swaziland_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "272f1d8cfa16ddf0bef9ca68924bd67b"
     },
     "_site/input_countries/Sweden.html": {
-      "checksum": "8fd1acfd35efb1685c1694370e06fde5"
+      "checksum": "ba77bb3df650b8eca75446f3be35aedb"
     },
     "_site/input_countries/Sweden_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "f16c5a9757b1f272e6b1fb3b0e6180b3"
     },
     "_site/input_countries/Switzerland.html": {
-      "checksum": "aae2d3d15622cee2487497fa07a8b100"
+      "checksum": "8bd450686cefc3500b9e119099a7802a"
     },
     "_site/input_countries/Switzerland_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "bd50d53d98f5ee40c80eb0d5b27552a1"
     },
     "_site/input_countries/Syria.html": {
-      "checksum": "c116e49c5126284a5fbd5a88a244599e"
+      "checksum": "3badaa3d6f429d0ff4ebed6cc37ccd2b"
     },
     "_site/input_countries/Syria_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "ecaf75ef4075ca90245f12ce92b907bf"
     },
     "_site/input_countries/Tajikistan.html": {
-      "checksum": "c40550d977c3cf625f96eff9f20f38a8"
+      "checksum": "6911ea60365fd46a34d54c3eaffa6b41"
     },
     "_site/input_countries/Tajikistan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "17e455e34202a706c391d5beb98d1431"
     },
     "_site/input_countries/Thailand.html": {
-      "checksum": "c4b24035f7cd51220c1680f5d056da0d"
+      "checksum": "17d02777cf46f7e9a80ab8fd7e31e5dc"
     },
     "_site/input_countries/Thailand_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "340ff105c616728cf1d69791d108d3c5"
     },
     "_site/input_countries/Togo.html": {
-      "checksum": "53f49707f51b9b57019322dddf396539"
+      "checksum": "346d1b41ec988a27a358e2720c0a8477"
     },
     "_site/input_countries/Togo_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "1acdc538beb0c12880392f0f50339d10"
     },
     "_site/input_countries/Turkey.html": {
-      "checksum": "a870dd128a8ce893a6b4465462c1db9f"
+      "checksum": "5dfd839e000a09a25d8f0c7080d77630"
     },
     "_site/input_countries/Turkey_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "cae05cc8b9097dd35573eb4fba7f9939"
     },
     "_site/input_countries/Turkmenistan.html": {
-      "checksum": "d5764e900039eb7346f9b092a30c8c6d"
+      "checksum": "a6d29a033f3d93c48c15ae6e69399edb"
     },
     "_site/input_countries/Turkmenistan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "e19f8d4f63e6d48ca07db987046ae163"
     },
     "_site/input_countries/Uganda.html": {
-      "checksum": "0070ac9500370e925fe12d32fdbc5ad9"
+      "checksum": "bfdf23c6596fdb5cf944248b59b3dadc"
     },
     "_site/input_countries/Uganda_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "44609e8d7df19c2e572ae0d2b2665f35"
     },
     "_site/input_countries/Ukraine.html": {
-      "checksum": "42dda2025f197167ba8124dbcb0207f2"
+      "checksum": "0a1e01ae4094502680160a349d78c567"
     },
     "_site/input_countries/Ukraine_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "b52a7be29c273ab1376dff0e67fc8fb7"
@@ -5360,31 +5360,31 @@
       "checksum": "512d0ea0c3923da2a546ee110964a424"
     },
     "_site/input_countries/United Arab Emirates.html": {
-      "checksum": "28d10f4ecaeb3be2965afb6fda6f944f"
+      "checksum": "4c0cba8622f38b7b7eec664a77f8ac00"
     },
     "_site/input_countries/United Kingdom.html": {
-      "checksum": "5d8488f566aaab9b0ba4de24fb8dc098"
+      "checksum": "aa470ebecdc972a1e9fe540c156b0730"
     },
     "_site/input_countries/United Republic of Tanzania.html": {
-      "checksum": "fa0d9bbd27898e9df49fb2619595e259"
+      "checksum": "d2ccc691d32644c9f1e943f21f3ecb4e"
     },
     "_site/input_countries/United States of America.html": {
-      "checksum": "8fe4f2c770f456333bbfcf285914ae9d"
+      "checksum": "d131b8da53c3bb53c98acd0a0c287c65"
     },
     "_site/input_countries/Uzbekistan.html": {
-      "checksum": "7e7083c50c4069ca46331115f6d93fea"
+      "checksum": "91dce0c37aba301ef90d8e142c7f43d0"
     },
     "_site/input_countries/Uzbekistan_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "6414cb218642ac9294a1804ccfb4ab84"
     },
     "_site/input_countries/Vatican.html": {
-      "checksum": "68522fe29faafb39181054fab47008d0"
+      "checksum": "3fe6852c80c06d6b6cabecddfa4cfb11"
     },
     "_site/input_countries/Vatican_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "5881f7a909d91f6f34d03b6c3d18aeec"
     },
     "_site/input_countries/Vietnam.html": {
-      "checksum": "cf69f77ddacd6e6b2385db5499445c32"
+      "checksum": "0210e922e1bc3088d71e57f4b88afba8"
     },
     "_site/input_countries/Vietnam_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "fef6764b3182d0b39eaf1e3a9cef7c6a"
@@ -5393,16 +5393,16 @@
       "checksum": "5881f7a909d91f6f34d03b6c3d18aeec"
     },
     "_site/input_countries/Western Sahara.html": {
-      "checksum": "585070c03f19543187b9968a21bc4b1a"
+      "checksum": "dedf11bdf2f5c29ec5419e716779c498"
     },
     "_site/input_countries/Zambia.html": {
-      "checksum": "c508f96a360020c6e33d6eefa91c146e"
+      "checksum": "664577578470a559f7a828cd608d8e52"
     },
     "_site/input_countries/Zambia_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "005949037d7f9acf0aa05a0fbe8ffd95"
     },
     "_site/input_countries/Zimbabwe.html": {
-      "checksum": "6e027b55206561aa7166797d69c1a60f"
+      "checksum": "ba84f7ae4ccc67318a92f308dd57e909"
     },
     "_site/input_countries/Zimbabwe_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "5d6344c28fdfd015d029700976c71c55"
@@ -5771,214 +5771,214 @@
       "checksum": "7549add8030a66989ae58a2be1b587bd"
     },
     "_site/input_trips/accursed mountains - budapest.html": {
-      "checksum": "a11c7d7764fdb752b329c6e002adcaab"
+      "checksum": "622faf915688ce4a0284bc6b89d5c22d"
     },
     "_site/input_trips/amazones.html": {
-      "checksum": "15190b8c2e7358715809423bcd520d39"
+      "checksum": "b86730c37bc5b1dd78106c76715bafc1"
     },
     "_site/input_trips/amsterdam.html": {
-      "checksum": "209e2a4bb9c473bc977f2d036ad641ed"
+      "checksum": "c0f71f0bd2127e8241d1bb9e7c7aedca"
     },
     "_site/input_trips/andalusia.html": {
-      "checksum": "3bdce66734f083a7f37452e282e35967"
+      "checksum": "f157b9c1ecea12f7bfc6690cd58c0019"
     },
     "_site/input_trips/around iceland.html": {
-      "checksum": "28a6d1faaed0725971cac4f5bfc36d75"
+      "checksum": "f1b04345a6f9237a69e5bf6b73c7f212"
     },
     "_site/input_trips/asia islands.html": {
-      "checksum": "4589b6838de8071a61eba54e3e03071c"
+      "checksum": "22a46459bb98c1f13d324532b301a506"
     },
     "_site/input_trips/atlas mountains.html": {
-      "checksum": "c8f616d5c923c133711328b751eaa56f"
+      "checksum": "dcf23cc8d93416e7a7a2086549fd312f"
     },
     "_site/input_trips/belize - costa rica.html": {
-      "checksum": "07cfca665ac9a647263800330c867a56"
+      "checksum": "1cd021d1b308ca1713b3fd53efcc6918"
     },
     "_site/input_trips/berlin.html": {
-      "checksum": "96d7e3ac2e79d3dadfda33a6bc8c8ddc"
+      "checksum": "13f688c651a033a042100bd829fe5931"
     },
     "_site/input_trips/cairo - istanbul.html": {
-      "checksum": "f1d41e7292d55f8fef9a9058ca9b527e"
+      "checksum": "da42bc6e3df01b7ce0bca3f97b6d0466"
     },
     "_site/input_trips/cairo - uganda.html": {
-      "checksum": "ac244a98920788af89c324e33555bd90"
+      "checksum": "cc0a25f9748cfc646242bf38cb0b51d1"
     },
     "_site/input_trips/cambridge.html": {
-      "checksum": "a1007eada6eb09740196b2c020db4264"
+      "checksum": "bad45b50aafa6cff3837a982a6d54345"
     },
     "_site/input_trips/cape town - zanzibar.html": {
-      "checksum": "7b68603daa64eaf94ecc18431ef935a0"
+      "checksum": "1a2ad426428dcb55984ecf9ef199e33c"
     },
     "_site/input_trips/central asia mountains.html": {
-      "checksum": "3e570198215c52dcd477c46c97c1230d"
+      "checksum": "ee59d4ad0e50ad7c72e17ac3d7591d71"
     },
     "_site/input_trips/central asia.html": {
-      "checksum": "1ecbf2bb85b080fca078c1246972306f"
+      "checksum": "a33f96300646b01aa55631d8e4fb361f"
     },
     "_site/input_trips/china.html": {
-      "checksum": "2c299e443c57d48c0706f693c55fd7e5"
+      "checksum": "109ce7bc37a581bed5e8b40c4542c545"
     },
     "_site/input_trips/covid malaysia.html": {
-      "checksum": "e78d213e95a886283ad7cd49be6a0b96"
+      "checksum": "d7448375ecef5ccbf52ebf9a57aaca21"
     },
     "_site/input_trips/croatia - greece.html": {
-      "checksum": "3c44353bdde73a3878cc75fc5d974641"
+      "checksum": "52e0b797fdfa46d957bba21608831907"
     },
     "_site/input_trips/cyprus.html": {
-      "checksum": "dc144f7c3486b27232ae6583a1b32e7c"
+      "checksum": "54265f1f201c2c6e1340df9e7dd3adeb"
     },
     "_site/input_trips/czechia.html": {
-      "checksum": "683402aafe1df6d832dfe97cb87a5259"
+      "checksum": "6ba5f290511b763cd29258ad5f4256d6"
     },
     "_site/input_trips/denmark - norway.html": {
-      "checksum": "40814c5889d7c6034e3a149028bb2b60"
+      "checksum": "6dd96826c42c981d2a87c484e0cc4636"
     },
     "_site/input_trips/dolomites.html": {
-      "checksum": "c2a9311ea16acb86f31bf3db079bb76a"
+      "checksum": "40bc638f575707353c357127e4d6ae8f"
     },
     "_site/input_trips/ecuador - peru.html": {
-      "checksum": "69462368f40901fe4b3ea6b652b3184c"
+      "checksum": "bbd488fcc44761fb3dddbef4f1fef21c"
     },
     "_site/input_trips/enschede.html": {
-      "checksum": "e1a9a0bc7a65f99e4e13fe906e583027"
+      "checksum": "fbebb9a050c2ca3f38d89773c6844deb"
     },
     "_site/input_trips/france.html": {
-      "checksum": "56b9f1a052f985c0e410e832bde38dbb"
+      "checksum": "3c1b2ae6ed95bee0522dc81a226e25d0"
     },
     "_site/input_trips/georgia.html": {
-      "checksum": "53a1c9c4bcf4f6580396e41bc764b5f4"
+      "checksum": "3fdb3e8781baa9bb6c33d244cd148567"
     },
     "_site/input_trips/greece.html": {
-      "checksum": "f38efa370b149e9dc11a9714b6da3fd4"
+      "checksum": "1626771146c35c2a3d2393513c727d2c"
     },
     "_site/input_trips/guianas.html": {
-      "checksum": "3e119d852a6c8937edda672b8c9a7175"
+      "checksum": "b08b5b3944dcb2f5719dc2b26636dfd3"
     },
     "_site/input_trips/gulf - sri lanka.html": {
-      "checksum": "39ab9931116bcc2cb776623a65c07cab"
+      "checksum": "6a3686824d6063d58676c9afd24fd6c9"
     },
     "_site/input_trips/himalayas.html": {
-      "checksum": "034f8bbe5380d4c32a765eab70d7a7e1"
+      "checksum": "78c97fb3a88582deef51dad90a395073"
     },
     "_site/input_trips/hungary - bulgaria.html": {
-      "checksum": "15970a26f3a67d80c1f861aa3d4e6b5f"
+      "checksum": "20f815eae25060f372a0ef6263d50be9"
     },
     "_site/input_trips/ireland.html": {
-      "checksum": "fea7395c71ce2edabfeab7509556a5bf"
+      "checksum": "d9c12133c392476180508694db487481"
     },
     "_site/input_trips/israel - jordan hiking.html": {
-      "checksum": "5fca482d08427692b5e38bcd981cb219"
+      "checksum": "e5aef159cc290951ae446c38278ab4aa"
     },
     "_site/input_trips/java - bali.html": {
-      "checksum": "fbd5fc7ad6077101e8be2f026ceaaf58"
+      "checksum": "dfbd217554dc4816cdc3b4d7cccb6b60"
     },
     "_site/input_trips/kazakhstan.html": {
-      "checksum": "57fbfcbdfef0e9946102b9663a04ea96"
+      "checksum": "d0a461a07988af7649777a2771a38d03"
     },
     "_site/input_trips/krakow.html": {
-      "checksum": "751d0a358627d816227274eac2614ce5"
+      "checksum": "0f22f44d421269f4d7dac73d812ae3c1"
     },
     "_site/input_trips/landmannalaugar iceland.html": {
-      "checksum": "793c8fe623782cb75508a0441c28d774"
+      "checksum": "42e9fa13d1484cc258efa6d2a354aabc"
     },
     "_site/input_trips/lima - rio.html": {
-      "checksum": "1e58fd05954ad7d50e64ea5966ec9aaa"
+      "checksum": "cb95052cfb3470e34eae0b288e930351"
     },
     "_site/input_trips/lisbon.html": {
-      "checksum": "380b139891de5f8da6729a542b413056"
+      "checksum": "b325a124a774642830ef679dd62498bd"
     },
     "_site/input_trips/madagascar.html": {
-      "checksum": "6762b398ec7493b97810470dfa95ff50"
+      "checksum": "a3d1e864c7da82b1c479bd7753ee07e9"
     },
     "_site/input_trips/malerweg czech.html": {
-      "checksum": "6bf3fb1be5ea3ea0538e4012c7a150dc"
+      "checksum": "9f25aefe2916cd8b00357f6f4e939674"
     },
     "_site/input_trips/mexico - canada.html": {
-      "checksum": "11421448d2a3788a1c2eccb136fec1b3"
+      "checksum": "c0e09b15fc9491af69c59d9322676834"
     },
     "_site/input_trips/mexico - quito.html": {
-      "checksum": "5619b80bedfbf88cc0b8ac65061f9264"
+      "checksum": "40a3ae39e7fd6312f4c8e3da62447e1b"
     },
     "_site/input_trips/mongolia - china.html": {
-      "checksum": "83677ff7343903fc98f6be9190814b3f"
+      "checksum": "a3a9872be3ea3a928fd9e67734728c35"
     },
     "_site/input_trips/morocco - ghana.html": {
-      "checksum": "744355166e549ea1e98753c09b2e8982"
+      "checksum": "bb82ff15f9d78df1755d3c82a6796d82"
     },
     "_site/input_trips/new zealand.html": {
-      "checksum": "4921ad69e8a071bc836daf6ff321c56d"
+      "checksum": "6006f4783a0ff063b00e410f494e9917"
     },
     "_site/input_trips/oviedo.html": {
-      "checksum": "17d04b2763a7822f5ae87646d2787247"
+      "checksum": "af74eb83870a820da71927e67a8c20bf"
     },
     "_site/input_trips/poland hiking.html": {
-      "checksum": "102c534a0135eee3e3bb362cfca9785f"
+      "checksum": "474eb9e5fa4099cb668a3d4516831b2f"
     },
     "_site/input_trips/porto douro.html": {
-      "checksum": "aa9d43023a4184d19a08490c79a3b08d"
+      "checksum": "0ce2bb152d80a76f72a37841ecc0dc66"
     },
     "_site/input_trips/puglia italy.html": {
-      "checksum": "c1fb56cee6e9dba2a00001d3512457d9"
+      "checksum": "60db394ff778ddbd08a54f62f21984ef"
     },
     "_site/input_trips/pyrenees.html": {
-      "checksum": "4b09e439eba76499d9976a274074072f"
+      "checksum": "bbbae5eb31d352c61ffe3738e852809f"
     },
     "_site/input_trips/rockies.html": {
-      "checksum": "f596ba95a5a500212d76b6fe84c52cc2"
+      "checksum": "39866f810f4e74601a7779ac29b6db4c"
     },
     "_site/input_trips/romania - crimea.html": {
-      "checksum": "c625ebf36dc036fba00d4ed73b2bae31"
+      "checksum": "9c1c23b8f79a45e599fba51ff2dde195"
     },
     "_site/input_trips/romania hiking.html": {
-      "checksum": "e36dcadf4099eaeb211167d3601ab006"
+      "checksum": "64063ec3a76fd2e343b1335b46b18fe1"
     },
     "_site/input_trips/rome.html": {
-      "checksum": "0925f0de41df739b80ff201c39f4f8c3"
+      "checksum": "4f9758af01159ec9bca3d7cac3146161"
     },
     "_site/input_trips/saudi arabia.html": {
-      "checksum": "1735fc6f22fe9fb7cfb8a954eb8d5494"
+      "checksum": "54c435d7f17afc6d1590b7bc39d8883e"
     },
     "_site/input_trips/scotland.html": {
-      "checksum": "3065fadc8bf6441e75a075473d19c9be"
+      "checksum": "eb6ecdc902982388d75283b1efb7cbf1"
     },
     "_site/input_trips/senegal - gambia.html": {
-      "checksum": "02dba699933b3804a22f2e2b10609b15"
+      "checksum": "a674f027b56746d7c6baeb57bd3c0c65"
     },
     "_site/input_trips/slovakia - ukraine.html": {
-      "checksum": "606a7e02a60960501a51b0edf344e39f"
+      "checksum": "d77742bf98eb308f58bf20346126b57c"
     },
     "_site/input_trips/slovenia.html": {
-      "checksum": "a436bdfb92936bb771373c108b9a22e4"
+      "checksum": "b11834559cff4883341ac749d171aa20"
     },
     "_site/input_trips/south africa - lesotho.html": {
-      "checksum": "972f8e264871b14d21be4ab20cb0848c"
+      "checksum": "24bb3c5d91f53470d3a1b7f5a73440aa"
     },
     "_site/input_trips/south asia.html": {
-      "checksum": "49a4f7b4262294c59bfa705614f6d707"
+      "checksum": "04a9cf4d3c54dde6a0acd6609ea24d37"
     },
     "_site/input_trips/south east asia.html": {
-      "checksum": "a17cedf7592e4c5756b99e1b1db63432"
+      "checksum": "15ad227c407e091557d2c45163d7fd29"
     },
     "_site/input_trips/sweden - norway.html": {
-      "checksum": "73c9ede86864a21b1cb558b2c42d480f"
+      "checksum": "f38cfc507cb8d1c61dd0f0b50f3534a6"
     },
     "_site/input_trips/switzerland.html": {
-      "checksum": "c7ea6fc7bdfcd8f6370fb9e32f27a4ff"
+      "checksum": "3cb8744deac2e2ca1897e052a89ace72"
     },
     "_site/input_trips/tasmania.html": {
-      "checksum": "a24b806f428d804444b41d5fb5a74083"
+      "checksum": "93af12e5642f8af39cb3b8ecc87403e0"
     },
     "_site/input_trips/togo - benin.html": {
-      "checksum": "a67c1943ce4305ccd5703f255e077c34"
+      "checksum": "fc54db65fe175a21edd80b79de3f9d31"
     },
     "_site/input_trips/turkey.html": {
-      "checksum": "f750385a6644744f8f789ab3e5847484"
+      "checksum": "2184be0d569e72944c9a1c6c7a5d3f15"
     },
     "_site/input_trips/tuscany.html": {
-      "checksum": "23a2af73c34e8b0761f6ecca7f156eae"
+      "checksum": "4f4e167d44d46a2b948c2b293b747173"
     },
     "_site/input_trips/wales.html": {
-      "checksum": "8c50bba2a2f894deac0cd921f27beee0"
+      "checksum": "2ff3d85bfab7fcc4bd235249ac9236f3"
     },
     "_site/listings.json": {
       "checksum": "29cc19786f9730a17197c41a8d753c4e"
@@ -5993,13 +5993,13 @@
       "checksum": "e18a805943ccbfccc1b25da11c92b93f"
     },
     "_site/site_libs/bootstrap/bootstrap-icons.css": {
-      "checksum": "886da841d7421705f715f600c5ff11bb"
+      "checksum": "c57a0a34a03a66c2f0b29a1fddc8aa43"
     },
     "_site/site_libs/bootstrap/bootstrap-icons.woff": {
       "checksum": "efe54401ef52214fd3b701e23ff88c5f"
     },
     "_site/site_libs/bootstrap/bootstrap.min.js": {
-      "checksum": "e2b09c06f0e714b6144a6788a28e3950"
+      "checksum": "13e7cde0b66bf81424927231819f2616"
     },
     "_site/site_libs/clipboard/clipboard.min.js": {
       "checksum": "722242f7b6e0fa3b8d25070388a5c826"
@@ -6011,13 +6011,13 @@
       "checksum": "0c307b2ce7a3fa7f260a0451457c809f"
     },
     "_site/site_libs/htmlwidgets-1.6.4/htmlwidgets.js": {
-      "checksum": "237f59bc086ccf24f39be55311023b91"
+      "checksum": "8688885dcbe5e6589b275ff4ecf5da64"
     },
     "_site/site_libs/jquery-3.6.0/jquery-3.6.0.js": {
-      "checksum": "2849239b95f5a9a2aea3f6ed9420bb88"
+      "checksum": "8a750b5e10f34fe9be3d2b152dd12aa4"
     },
     "_site/site_libs/jquery-3.6.0/jquery-3.6.0.min.js": {
-      "checksum": "8fb8fee4fcc3cc86ff6c724154c49c42"
+      "checksum": "0732e3eabbf8aa7ce7f69eedbd07dfdd"
     },
     "_site/site_libs/jquery-3.6.0/jquery-3.6.0.min.map": {
       "checksum": "6efc5d663aaacac2024153fa0d4bafcd"
@@ -6041,13 +6041,13 @@
       "checksum": "58da535d4980b4c71b74a41bbee8a510"
     },
     "_site/site_libs/leaflet-1.3.1/leaflet.js": {
-      "checksum": "af438f3b0ec09c81bc8fb9959de88155"
+      "checksum": "98f75da35edc5077e9bdcce7b48596db"
     },
     "_site/site_libs/leaflet-binding-2.2.3/leaflet.js": {
-      "checksum": "7b0d68b050b79c5699a9f361b697b6ef"
+      "checksum": "b8cdcce97bcf6f5350723be082651909"
     },
     "_site/site_libs/leafletfix-1.0.0/leafletfix.css": {
-      "checksum": "6a38c873de948d8a1458ec0429aa0063"
+      "checksum": "4ab2d675e6dc61579fba42b1f6864e8d"
     },
     "_site/site_libs/proj4-2.6.2/proj4.min.js": {
       "checksum": "4c6ef5a940694e1acc5c9ef66572fa79"
@@ -6056,28 +6056,28 @@
       "checksum": "4c72a5a790e066510f9eb68541280646"
     },
     "_site/site_libs/quarto-html/anchor.min.js": {
-      "checksum": "91bcf6cd1fd88fec3f109811e5fc3546"
+      "checksum": "1d0d5a0fbdee0fe4cad01b18ca781d13"
     },
     "_site/site_libs/quarto-html/axe/axe-check.js": {
-      "checksum": "b4f6a44157bfe20b68b69aabf2f8125d"
+      "checksum": "e0acdd8e3003b18b20629981a861e424"
     },
     "_site/site_libs/quarto-html/popper.min.js": {
-      "checksum": "3a4a291ccf3f1ea0f82b641542fd3827"
+      "checksum": "c04c707933aaedbb017737dfe0a0de7f"
     },
     "_site/site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css": {
-      "checksum": "707d8167ce6003fca903bfe2be84ab7f"
+      "checksum": "31c001ed661847ccd4f66f2ce3ea9640"
     },
     "_site/site_libs/quarto-html/quarto.js": {
-      "checksum": "a65a7780c10232b6515cdfb8beaaa221"
+      "checksum": "05954fe99df74f618b28225c32285070"
     },
     "_site/site_libs/quarto-html/tabsets/tabsets.js": {
-      "checksum": "e8d6a8862b33ccc461f8fd532e05b365"
+      "checksum": "f620ca0627f21a65c655c4a19c33f080"
     },
     "_site/site_libs/quarto-html/tippy.css": {
       "checksum": "ebd6f8ce46a677e1a4f5f8a8317109a9"
     },
     "_site/site_libs/quarto-html/tippy.umd.min.js": {
-      "checksum": "d828775275749701b48bd9d958814111"
+      "checksum": "c767a9ffc932cac8690dd2e0321a121d"
     },
     "_site/site_libs/quarto-listing/list.min.js": {
       "checksum": "1d82c31afd80feceb99e0fdae4b2b98f"
@@ -6086,28 +6086,28 @@
       "checksum": "930a8b185d390cb6b243028d58a713e3"
     },
     "_site/site_libs/quarto-nav/headroom.min.js": {
-      "checksum": "ace0360e576db9b6e7df48ac68ddbbf4"
+      "checksum": "ed4117a78fe4e7dad50c6b5c37a55c7d"
     },
     "_site/site_libs/quarto-nav/quarto-nav.js": {
-      "checksum": "12d334846b27bdb493298c08277bdf7f"
+      "checksum": "651e328734d3ce102a2155ecee15a511"
     },
     "_site/site_libs/quarto-search/autocomplete.umd.js": {
-      "checksum": "b514204f2ef1ca7a8e2ad4579d263504"
+      "checksum": "cad4fe055ec28c506c030f1e04700081"
     },
     "_site/site_libs/quarto-search/fuse.min.js": {
-      "checksum": "de7d60e4a6881074275feca14b84a49d"
+      "checksum": "5f8e6fb5de2ff90ffb8678b5236ec4ad"
     },
     "_site/site_libs/quarto-search/quarto-search.js": {
-      "checksum": "bb16b7e73be13eba97c99d25b2a476b3"
+      "checksum": "9cd7674eb53665e3336c596ecfdfa92a"
     },
     "_site/site_libs/rstudio_leaflet-1.3.1/images/1px.png": {
       "checksum": "978c1bee49d7ad5fc1a4d81099b13e18"
     },
     "_site/site_libs/rstudio_leaflet-1.3.1/rstudio_leaflet.css": {
-      "checksum": "49b23a276edf8677e7bb779525d2be7d"
+      "checksum": "dcc377006cd39925923d01053de0b5f3"
     },
     "_site/summary.html": {
-      "checksum": "6d3beb2088f448fb0691a493bd022db1"
+      "checksum": "2b2124d6fb8dcb9e1d812968ff35b77d"
     },
     "_site/summary_files/figure-html/show_gantt-1.png": {
       "checksum": "a6d6a77302379d995334057dc963fc89"
@@ -6119,7 +6119,7 @@
       "checksum": "ea321d430026425b81cb2433ac3b945b"
     },
     "_site/trip.html": {
-      "checksum": "01485b444317ef048f329ee5e3f5718c"
+      "checksum": "d0bc20f76bc427715952600aa11cf241"
     },
     "_updater.qmd": {
       "checksum": "4700698635498b37590f701094c5f79e"
@@ -7520,7 +7520,7 @@
       "checksum": "7382aaf0becfd70aafd4e1c42d507f48"
     },
     "Γ_image_26-11-28.RData": {
-      "checksum": "f5f830ed78a4806f711b95678a08d6a9"
+      "checksum": "72003379ecad611a0df8e65729ef5f97"
     }
   },
   "users": null

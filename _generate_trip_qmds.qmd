@@ -30,6 +30,7 @@ trp |>
     )
   ) |>
   # left_join(trp_lne) |>
+
   purrr::pwalk(function(
     trip_name,
     trip,
@@ -58,10 +59,11 @@ trp |>
             body-classes: no-title-block
         ---
 
-        ```{{r}}
+        fence <- strrep("`", 3)
+        {fence}{{r}}
         in_trip <- \"{trip_name}\"
-        ```
-
+        {fence}
+        
         {{{{< include _generate_trip_x.qmd >}}}}
         "
     )
