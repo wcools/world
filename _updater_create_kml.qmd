@@ -17,8 +17,7 @@ params:
 ```{r}
 #| output: false
 #| echo: false
-pckgs <- c('tidyverse', 'kableExtra')
-donotshow <- purrr::map(pckgs, require, character.only = TRUE)
+library(tidyverse)
 if (!exists("nms")) {
   load('updater.RData')
 }

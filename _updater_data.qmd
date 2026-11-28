@@ -15,8 +15,7 @@ params:
 ```{r}
 #| output: false
 #| echo: false
-pckgs <- c('tidyverse', 'kableExtra')
-purrr::map(pckgs, library, character.only = TRUE)
+library(tidyverse)
 ```
 
 ## Data

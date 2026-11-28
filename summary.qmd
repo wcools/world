@@ -11,15 +11,11 @@ execute:
 #| label: p_funs_intermediate
 #| output: false
 #| echo: false
-pckgs <- c(
-  'tidyverse',
-  'kableExtra',
-  'rnaturalearth',
-  'rnaturalearthdata',
-  'lubridate',
-  'gt'
-)
-donotshow <- purrr::map(pckgs, library, character.only = TRUE)
+library(tidyverse)
+library(rnaturalearth)
+library(rnaturalearthdata)
+library(lubridate)
+library(gt)
 ```
 
 ```{r}
