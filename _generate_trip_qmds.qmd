@@ -13,8 +13,9 @@ library(tidyverse)
 load('updater.RData')
 ```
 
-
 ```{r}
+fence <- strrep("`", 3)
+
 trp |>
   mutate(
     duration_category = cut(
@@ -29,8 +30,6 @@ trp |>
       )
     )
   ) |>
-  # left_join(trp_lne) |>
-
   purrr::pwalk(function(
     trip_name,
     trip,
@@ -59,7 +58,6 @@ trp |>
             body-classes: no-title-block
         ---
 
-        fence <- strrep("`", 3)
         {fence}{{r}}
         in_trip <- \"{trip_name}\"
         {fence}

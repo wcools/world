@@ -4433,7 +4433,7 @@
       "checksum": "49b23a276edf8677e7bb779525d2be7d"
     },
     "_freeze/summary/execute-results/html.json": {
-      "checksum": "1400d2c023c3b95ec9e7b309080b0e7e"
+      "checksum": "3c931f467e4391de6070c82c983c9511"
     },
     "_freeze/summary/figure-html/show_gantt-1.png": {
       "checksum": "a6d6a77302379d995334057dc963fc89"
@@ -4448,7 +4448,7 @@
       "checksum": "c28c39d6b9a1a38fda1af05f4babe6f2"
     },
     "_generate_country_qmds.qmd": {
-      "checksum": "6617166d0152b180fe5d0ba2bcdc1b72"
+      "checksum": "7729e7432c3bd5d4c920c75c3bfa9b81"
     },
     "_generate_country_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css": {
       "checksum": "9e3ffae467580fdb927a41352e75a2e0"
@@ -4496,7 +4496,7 @@
       "checksum": "1533b3cc4252f2a233aa39c6452248ca"
     },
     "_generate_trip_qmds.qmd": {
-      "checksum": "4e319fa54be1c3059eb7102e59150b91"
+      "checksum": "4ec90b3963c3f4e713e4203491a8949b"
     },
     "_generate_trip_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css": {
       "checksum": "9e3ffae467580fdb927a41352e75a2e0"
@@ -6107,7 +6107,7 @@
       "checksum": "dcc377006cd39925923d01053de0b5f3"
     },
     "_site/summary.html": {
-      "checksum": "2b2124d6fb8dcb9e1d812968ff35b77d"
+      "checksum": "d3d754cd059527e2f79d7f3fc2730a58"
     },
     "_site/summary_files/figure-html/show_gantt-1.png": {
       "checksum": "a6d6a77302379d995334057dc963fc89"
@@ -6120,9 +6120,6 @@
     },
     "_site/trip.html": {
       "checksum": "d0bc20f76bc427715952600aa11cf241"
-    },
-    "_updater.qmd": {
-      "checksum": "4700698635498b37590f701094c5f79e"
     },
     "_updater_create_kml.html": {
       "checksum": "764fce0148a63dca5fddd37fa22937bc"
@@ -7511,16 +7508,13 @@
       "checksum": "5d7105ba905e07328a0e62b93bed66cb"
     },
     "summary.qmd": {
-      "checksum": "e5137706f4bf232eccb6df1c20846245"
+      "checksum": "95894fe321cbac923b268b1f21481269"
     },
     "trip.qmd": {
       "checksum": "fe8fd806220438eb0b9f495b9a76b6aa"
     },
     "updater.RData": {
       "checksum": "7382aaf0becfd70aafd4e1c42d507f48"
-    },
-    "Γ_image_26-11-28.RData": {
-      "checksum": "72003379ecad611a0df8e65729ef5f97"
     }
   },
   "users": null

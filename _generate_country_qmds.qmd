@@ -14,6 +14,8 @@ load('updater.RData')
 ```
 
 ```{r}
+fence <- strrep("`", 3)
+
 # ctr |> filter(! country %in% c('Dhekelia Sovereign Base Area','Northern Cyprus','West Bank')) |> left_join(lib_ctr |> select(country,region='_REGION'))
 ctr |>
   filter(
@@ -67,9 +69,9 @@ ctr |>
             body-classes: no-title-block
         ---
 
-        ```{{r}}
-        in_country <- \"{country_}\"
-        ```
+        {fence}{{r}}
+        in_trip <- \"{trip_name}\"
+        {fence}
 
         {{{{< include _generate_country_x.qmd >}}}}
         "
