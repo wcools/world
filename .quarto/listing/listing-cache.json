@@ -1,0 +1,14 @@
+{
+  "listingMap": {
+    "country.qmd": [
+      "input_countries/*.qmd",
+      "!input_countries/_*.qmd",
+      "!input_countries/_*.yml"
+    ],
+    "trip.qmd": [
+      "input_trips/*.qmd",
+      "!input_trips/_*.qmd",
+      "!input_trips/_*.yml"
+    ]
+  }
+}

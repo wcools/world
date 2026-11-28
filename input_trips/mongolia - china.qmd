@@ -1,0 +1,17 @@
+---
+title: "Through Mongolia; Almaty to Beijing and Xi'An"
+rank: 67
+duration: 30
+categories: "< 60 days"
+time: "summer, 2025"
+description: "From Almaty to Beijing, with as highlight the hike in the Altai Tavan Bogd National Park."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "mongolia - china"
+```
+
+{{< include _generate_trip_x.qmd >}}

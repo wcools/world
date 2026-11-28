@@ -1,0 +1,17 @@
+---
+title: "Through East Africa; Cairo to Kampala"
+rank: 11
+duration: 60
+categories: ">= 60 days"
+time: "winter, 2005-06"
+description: "Talking to other tourists, suddenly extending my link of countries further down into Africa seemed possible, a brilliant experience."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "cairo - uganda"
+```
+
+{{< include _generate_trip_x.qmd >}}

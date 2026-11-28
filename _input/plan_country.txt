@@ -1,0 +1,255 @@
+ISO3	country	prob	days	party
+BEL	Belgium	100	NA	solo
+PRT	Portugal	95	5	duo
+NLD	Netherlands	99	10	duo
+FRA	France	99	10	duo
+DEU	Germany	90	5	duo
+ITA	Italy	90	7	duo
+EST	Estonia	90	7	duo
+GBR	United Kingdom	90	6	duo
+LTU	Lithuania	90	5	duo
+LVA	Latvia	90	5	duo
+POL	Poland	90	4	duo
+ESP	Spain	85	7	duo
+AUS	Australia	85	30	duo
+SWE	Sweden	80	14	solo
+GEO	Georgia	75	10	solo
+AZE	Azerbaijan	75	6	solo
+JPN	Japan	75	16	duo
+TWN	Taiwan	65	8	solo
+KOR	South Korea	65	8	solo
+ARM	Armenia	60	6	solo
+USA	United States of America	60	14	duo
+CAN	Canada	60	14	duo
+TUN	Tunisia	60	10	solo
+AND	Andorra	60	2	duo
+ZAF	South Africa	60	3	solo
+AGO	Angola	60	21	solo
+MOZ	Mozambique	40	14	solo
+IDN	Indonesia	40	30	solo
+ZMB	Zambia	40	5	solo
+NAM	Namibia	20	5	solo
+BWA	Botswana	30	10	solo
+ZWE	Zimbabwe	30	5	solo
+DNK	Denmark	30	4	duo
+RUS	Russia	30	14	solo
+MLT	Malta	20	4	duo
+NIC	Nicaragua	70	14	duo
+HND	Honduras	70	14	solo
+COL	Colombia	60	14	solo
+CPV	Cape Verde	60	5	solo
+CMR	Cameroon	25	16	solo
+NGA	Nigeria	25	16	solo
+GRL	Greenland	20	14	solo
+HRV	Croatia	20	5	duo
+COG	Republic of the Congo	10	14	solo
+CRI	Costa Rica	20	10	duo
+CHL	Chile	20	14	solo
+DZA	Algeria	20	14	solo
+ARG	Argentina	20	10	duo
+SLE	Sierra Leone	20	7	solo
+LBR	Liberia	20	7	solo
+GIN	Guinea	20	7	solo
+FIN	Finland	20	7	duo
+GNB	Guinea Bissau	20	6	solo
+CIV	Ivory Coast	20	6	solo
+TKM	Turkmenistan	20	5	solo
+UKR	Ukraine	20	5	solo
+BLR	Belarus	20	5	solo
+TTO	Trinidad and Tobago	20	5	solo
+LCA	Saint Lucia	20	5	not
+DMA	Dominica	20	5	solo
+GRD	Grenada	20	5	solo
+HUN	Hungary	20	5	solo
+SEN	Senegal	10	3	solo
+COD	Democratic Republic of the Congo	10	5	solo
+VCT	Saint Vincent and the Grenadines	10	5	solo
+UZB	Uzbekistan	5	7	solo
+ETH	Ethiopia	10	21	duo
+VEN	Venezuela	10	20	solo
+JAM	Jamaica	10	18	solo
+MAR	Morocco	10	10	solo
+GNQ	Equatorial Guinea	10	10	solo
+URY	Uruguay	10	7	solo
+CHE	Switzerland	10	7	duo
+RWA	Rwanda	10	6	solo
+NOR	Norway	5	14	duo
+BGD	Bangladesh	5	8	solo
+MLI	Mali	5	7	solo
+NER	Niger	5	7	solo
+YEM	Yemen	5	7	solo
+FJI	Fiji	5	5	duo
+EGY	Egypt	5	5	solo
+PAN	Panama	5	5	solo
+IRL	Ireland	5	4	duo
+BFA	Burkina Faso	5	4	solo
+SOL	Somaliland	5	4	solo
+ATA	Antarctica	5	3	solo
+LUX	Luxembourg	5	2	duo
+SGP	Singapore	5	2	solo
+GIB	Gibraltar	5	1	solo
+BRA	Brazil	0	0	not
+GUY	Guyana	0	0	not
+SUR	Suriname	0	0	not
+GUF	French Guiana	0	0	not
+NZL	New Zealand	0	0	duo
+HKG	Hong Kong S.A.R.	0	0	not
+AUT	Austria	0	0	not
+SVK	Slovakia	0	0	not
+GMB	Gambia	0	0	not
+PER	Peru	0	0	not
+ECU	Ecuador	0	0	not
+IND	India	0	0	not
+MKD	Macedonia	0	0	not
+MDA	Moldova	0	0	not
+KAZ	Kazakhstan	0	0	not
+CHN	China	0	0	not
+QAT	Qatar	0	0	not
+TUR	Turkey	0	0	not
+BRB	Barbados	0	0	not
+MSR	Montserrat	0	0	not
+DOM	Dominican Republic	0	0	not
+BTN	Bhutan	0	0	not
+NPL	Nepal	0	0	not
+BOL	Bolivia	0	0	not
+GRC	Greece	0	0	not
+HTI	Haiti	0	0	not
+MDG	Madagascar	0	0	not
+MMR	Myanmar	0	0	not
+TJK	Tajikistan	0	0	not
+MEX	Mexico	0	0	not
+MYS	Malaysia	0	0	not
+VNM	Vietnam	0	0	not
+KGZ	Kyrgyzstan	0	0	not
+LAO	Laos	0	0	not
+PHL	Philippines	0	0	not
+ISL	Iceland	0	0	not
+IRN	Iran	0	0	not
+THA	Thailand	0	0	not
+GHA	Ghana	0	0	not
+GTM	Guatemala	0	0	not
+SAU	Saudi Arabia	0	0	not
+CUB	Cuba	0	0	not
+PAK	Pakistan	0	0	not
+UGA	Uganda	0	0	not
+TZA	United Republic of Tanzania	0	0	not
+ROU	Romania	0	0	not
+BGR	Bulgaria	0	0	not
+KEN	Kenya	0	0	not
+JOR	Jordan	0	0	not
+CZE	Czech Republic	0	0	not
+SLV	El Salvador	0	0	not
+LKA	Sri Lanka	0	0	not
+KHM	Cambodia	0	0	not
+ALB	Albania	0	0	not
+SVN	Slovenia	0	0	not
+SYR	Syria	0	0	not
+SRB	Republic of Serbia	0	0	not
+OMN	Oman	0	0	not
+TGO	Togo	0	0	not
+BEN	Benin	0	0	not
+SDN	Sudan	0	0	not
+PRY	Paraguay	0	0	not
+ARE	United Arab Emirates	0	0	not
+ISR	Israel	0	0	not
+BIH	Bosnia and Herzegovina	0	0	not
+MNE	Montenegro	0	0	not
+CYP	Cyprus	0	0	not
+MWI	Malawi	0	0	not
+BLZ	Belize	0	0	not
+KOS	Kosovo	0	0	not
+LSO	Lesotho	0	0	not
+SWZ	Swaziland	0	0	not
+PSE	West Bank	0	0	not
+BRN	Brunei	0	0	not
+MRT	Mauritania	0	0	not
+SMR	San Marino	0	0	not
+MCO	Monaco	0	0	not
+LIE	Liechtenstein	0	0	not
+ESH	Western Sahara	0	0	not
+VAT	Vatican	0	0	not
+CYN	Northern Cyprus	0	0	not
+ESB	Dhekelia Sovereign Base Area	0	0	not
+DJI	Djibouti	0	0	not
+ERI	Eritrea	0	0	not
+MNG	Mongolia	0	0	not
+Gaza	Gaza	0	0	not
+FSM	Federated States of Micronesia	0	0	not
+PRK	North Korea	0	0	not
+FRO	Faroe Islands	0	0	not
+CNM	Cyprus No Mans Area	0	0	not
+NRU	Nauru	0	0	not
+TUV	Tuvalu	0	0	not
+PLW	Palau	0	0	not
+KNA	Saint Kitts and Nevis	0	0	not
+MHL	Marshall Islands	0	0	not
+SYC	Seychelles	0	0	not
+ATG	Antigua and Barbuda	0	0	not
+KIR	Kiribati	0	0	not
+TON	Tonga	0	0	not
+STP	Sao Tome and Principe	0	0	not
+WSM	Samoa	0	0	not
+VUT	Vanuatu	0	0	not
+MDV	Maldives	0	0	not
+BHS	The Bahamas	0	0	not
+SLB	Solomon Islands	0	0	not
+COM	Comoros	0	0	not
+BHR	Bahrain	0	0	not
+TLS	East Timor	0	0	not
+MUS	Mauritius	0	0	not
+GAB	Gabon	0	0	not
+KWT	Kuwait	0	0	not
+LBN	Lebanon	0	0	not
+CAF	Central African Republic	0	0	not
+LBY	Libya	0	0	not
+PNG	Papua New Guinea	0	0	not
+SSD	South Sudan	0	0	not
+BDI	Burundi	0	0	not
+SOM	Somalia	0	0	not
+TCD	Chad	0	0	not
+AFG	Afghanistan	0	0	not
+IRQ	Iraq	0	0	not
+ABW	Aruba	0	0	not
+AIA	Anguilla	0	0	not
+ALA	Aland	0	0	not
+Ashm	Ashmore and Cartier Islands	0	0	not
+ASM	American Samoa	0	0	not
+ATF	French Southern and Antarctic Lands	0	0	not
+BLM	Saint Barthelemy	0	0	not
+BMU	Bermuda	0	0	not
+CLP	Clipperton Island	0	0	not
+COK	Cook Islands	0	0	not
+CSI	Coral Sea Islands	0	0	not
+CUW	Curacao	0	0	not
+CYM	Cayman Islands	0	0	not
+FLK	Falkland Islands	0	0	not
+GGY	Guernsey	0	0	not
+GUM	Guam	0	0	not
+HMD	Heard Island and McDonald Islands	0	0	not
+IMN	Isle of Man	0	0	not
+IOA	Indian Ocean Territories	0	0	not
+IOT	British Indian Ocean Territory	0	0	not
+JEY	Jersey	0	0	not
+KAB	Baykonur Cosmodrome	0	0	not
+KAS	Siachen Glacier	0	0	not
+KNM	Korea No Mans Area	0	0	not
+MAC	Macau S.A.R	0	0	not
+MAF	Saint Martin	0	0	not
+MNP	northern Mariana Islands	0	0	not
+NCL	New Caledonia	0	0	not
+NFK	norfolk Island	0	0	not
+NIU	Niue	0	0	not
+PCN	Pitcairn Islands	0	0	not
+PRI	Puerto Rico	0	0	not
+PYF	French Polynesia	0	0	not
+SGS	South Georgia and South Sandwich Islands	0	0	not
+SHN	Saint Helena	0	0	not
+SPM	Saint Pierre and Miquelon	0	0	not
+SXM	Sint Maarten	0	0	not
+TCA	Turks and Caicos Islands	0	0	not
+UMI	United States Minor Outlying Islands	0	0	not
+USG	US Naval Base Guantanamo Bay	0	0	not
+VGB	British Virgin Islands	0	0	not
+VIR	United States Virgin Islands	0	0	not
+WLF	Wallis and Futuna	0	0	not
+WSB	Akrotiri Sovereign Base Area	0	0	not

@@ -1,0 +1,17 @@
+---
+title: "Linking Mexico and US, south-west and north-east"
+rank: 58
+duration: 53
+categories: "< 60 days"
+time: "spring, 2023"
+description: "Another road trip, focused on bridging the gap between Mexico City and Canada, with a particular interest in the national parks."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "mexico - canada"
+```
+
+{{< include _generate_trip_x.qmd >}}

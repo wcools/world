@@ -1,0 +1,17 @@
+---
+title: "Netherlands"
+rank: 5
+duration: 21
+categories: "europe north/west"
+description: "Our closest neighbor, we even share the language. I used to go there a lot for buying weed in their famous coffee shops, until I quit smoking. I did visit Amsterdam for the weekend, once, but rarely I did an overnight stay."
+image: "_input_flags/Netherlands.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Netherlands"
+```
+
+{{< include _generate_country_x.qmd >}}

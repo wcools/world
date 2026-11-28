@@ -1,0 +1,17 @@
+---
+title: "Bosnia and Herzegovina"
+rank: 43
+duration: 6
+categories: "europe south/east"
+description: "A first time I crossed into Bosnia just to visit nice Sarajevo (OCT, 2008; 3 days; budget=20&euro;/day). A second time I visited other parts of Bosnia and Herzegovina (JUN, 2014; 3 days; rock bottom=6&euro;/day). The people you end up talking to are very nice, but many tourist attractions you will not find."
+image: "_input_flags/Bosnia_and_Herzegovina.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Bosnia and Herzegovina"
+```
+
+{{< include _generate_country_x.qmd >}}

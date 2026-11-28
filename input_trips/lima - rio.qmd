@@ -1,0 +1,17 @@
+---
+title: "South America; Lima to Rio through Patagonia"
+rank: 21
+duration: 87
+categories: ">= 60 days"
+time: "winter, 2011-12"
+description: "For a big trip, 3 months, options are getting more limited, so time to visit the south of the Americas."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "lima - rio"
+```
+
+{{< include _generate_trip_x.qmd >}}

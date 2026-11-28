@@ -1,0 +1,17 @@
+---
+title: "Rome, city trip"
+rank: 33
+duration: 4
+categories: "< 10 days"
+time: "spring, 2015"
+description: "Another great city trip."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "rome"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Amsterdam, a typical visit"
+rank: 5
+duration: 3
+categories: "< 10 days"
+time: "spring, 1999"
+description: "Friends who had friends, perfect to have a place to stay and explore Amsterdam."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "amsterdam"
+```
+
+{{< include _generate_trip_x.qmd >}}

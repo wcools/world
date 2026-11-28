@@ -1,0 +1,17 @@
+---
+title: "Portugal, city trip linked to my congress"
+rank: 12
+duration: 9
+categories: "< 10 days"
+time: "summer, 2007"
+description: "For a congress I had to be in Lisbon, so the perfect time to have a taste of Portugal."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "lisbon"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Zimbabwe"
+rank: 62
+duration: 7
+categories: "africa south/east"
+description: "Robert Mugabe... currency with denomination 50 trillion, madness... but now surprisingly straightforward to visit (DEC, 2010; 7 days; budget=12&euro;/day). It is interesting and friendly but the national parks, including Victoria Falls, are costly."
+image: "_input_flags/Zimbabwe.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Zimbabwe"
+```
+
+{{< include _generate_country_x.qmd >}}

@@ -1,0 +1,22 @@
+---
+title: Listing
+listing: 
+  contents: 
+    - "input_trips/*.qmd"
+    - "!input_trips/_*.qmd"
+    - "!input_trips/_*.yml"
+  type: table
+  sort: duration desc
+  sort-ui:
+  - rank
+  - duration
+  - title
+  categories: true
+  fields: [rank, title, time, duration, categories]
+  field-display-names: 
+    rank: "id"
+    title: "trip"
+    time: "timing"
+    duration: "days"
+    categories: "categories"
+---

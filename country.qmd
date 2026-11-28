@@ -1,0 +1,23 @@
+---
+title: Listing
+listing: 
+  contents: 
+    - "input_countries/*.qmd"
+    - "!input_countries/_*.qmd"
+    - "!input_countries/_*.yml"
+  type: table
+  sort: rank desc
+  sort-ui:
+  - rank
+  - duration
+  - title
+  categories: true
+  fields: [image, rank, title, duration, categories]
+  field-display-names: 
+    image: "flag"
+    rank: "rank"
+    title: "country"
+    duration: "days"
+    categories: "categories"
+  image-height: 25px
+---

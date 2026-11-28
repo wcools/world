@@ -1,0 +1,17 @@
+---
+title: "Amazon crossing; Quito to Salvador"
+rank: 66
+duration: 34
+categories: "< 60 days"
+time: "spring, 2025"
+description: "from Quito in the west to Salvador in the east, several boats, a few flights and some serious hiking."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "amazones"
+```
+
+{{< include _generate_trip_x.qmd >}}

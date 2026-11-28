@@ -1,0 +1,311 @@
+---
+title: my trips KML generator
+author: W. Cools
+date: last-modified
+
+execute:
+  echo: TRUE
+  message: FALSE
+  warning: FALSE
+
+params:
+  show_code: FALSE
+  show_output: FALSE
+---
+
+
+```{r}
+#| output: false
+#| echo: false
+pckgs <- c('tidyverse', 'kableExtra')
+donotshow <- purrr::map(pckgs, require, character.only = TRUE)
+if (!exists("nms")) {
+  load('updater.RData')
+}
+```
+
+The code generates a kml file to visualize places, treks and trips for use in Maps,  
+it includes coordinates in comma separated pairs and in whitespace separated sets for treks and trips.
+
+For the KML a start, stop and middle part is generated and at the end combined.  
+
+```{r}
+#| echo: !expr params$show_code
+#| output: !expr params$show_output
+plc_x <- plc |>
+  left_join(plc_crd) |>
+  mutate(coordinates = paste0(longitude, ',', latitude, ",0")) |>
+  select(-c(longitude, latitude))
+trk_x <- trk |>
+  left_join(trk_crd) |>
+  mutate(coordinates = paste0(longitude, ',', latitude, ",0")) |>
+  select(-c(longitude, latitude)) |>
+  group_by(ISO3, country, place, time, party) |>
+  summarise(coordinates = str_c(coordinates, collapse = " "))
+trp_x <- trp |>
+  left_join(
+    trp_lne |>
+      left_join(plc_crd) |>
+      mutate(coordinates = paste0(longitude, ',', latitude, ",0")) |>
+      select(-c(longitude, latitude)) |>
+      group_by(trip_name) |>
+      summarise(coordinates = str_c(coordinates, collapse = " "))
+  ) |>
+  mutate(ISO3 = NA, party = as.character(NA)) |>
+  select(ISO3, country = trip_name, place = trip, time, party, coordinates)
+
+dta <- bind_rows(plc_x, trk_x, trp_x, .id = 'type') |>
+  mutate(
+    type = case_when(
+      type == 1 ~ 'place',
+      type == 2 ~ 'trek',
+      type == 3 ~ 'trip',
+      TRUE ~ NA
+    )
+  ) |>
+  mutate(
+    marker = case_when(
+      type == 'place' & party == 'solo' ~ '#mrBlack',
+      type == 'place' & party == "duo" ~ '#mrBlue',
+      type == 'place' & party == "other" ~ '#mrRed',
+      type == 'trek' ~ '#line-424242-1200',
+      TRUE ~ '#mrBlack'
+    )
+  ) |>
+  left_join(ctr |> select(ISO3, rank)) |>
+  group_by(country) |>
+  mutate(id = 1:n())
+
+dts <- dta |> mutate(type = ifelse(place == "Qatar Desert Trip", 'area', type))
+
+startKML <- str_glue(
+  "<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns='http://www.opengis.net/kml/2.2'>
+  <Document>
+    <name>My World</name>
+    <description>Keeping track of all the places that I visited.</description>
+
+	<!-- black dots -->
+     <Style id='icon-1739-000000-nodesc-normal'>
+      <IconStyle>
+        <color>ff000000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <StyleMap id='mrBlack'>
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1739-000000-nodesc-normal</styleUrl>
+      </Pair>
+    </StyleMap>
+
+	<!-- red dots -->
+     <Style id='icon-1739-ff0000-nodesc-normal'>
+      <IconStyle>
+        <color>ff0000ff</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <StyleMap id='mrRed'>
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1739-ff0000-nodesc-normal</styleUrl>
+      </Pair>
+    </StyleMap>
+
+	<!-- blue dots -->
+    <Style id='icon-1739-0000ff-nodesc-normal'>
+      <IconStyle>
+        <color>ffff0000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <StyleMap id='mrBlue'>
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1739-0000ff-nodesc-normal</styleUrl>
+      </Pair>
+    </StyleMap>
+    
+	<!-- lines -->
+	<Style id='line-424242-1200-highlight'>
+      <LineStyle>
+        <color>ff424242</color>
+        <width>1.8</width>
+      </LineStyle>
+    </Style>
+    <StyleMap id='line-424242-1200'>
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#line-424242-1200-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#line-424242-1200-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    
+	<!-- polygones -->
+	<Style id='poly-424242-1200-76-normal'>
+      <LineStyle>
+        <color>ff424242</color>
+        <width>1.2</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c424242</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id='poly-424242-1200-76-highlight'>
+      <LineStyle>
+        <color>ff424242</color>
+        <width>1.8</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>4c424242</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+	<StyleMap id='poly-424242-1200-76'>
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#poly-424242-1200-76-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#poly-424242-1200-76-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+
+	<LookAt id='start'>
+		<longitude>49</longitude>
+		<latitude>14</latitude>
+		<altitude>0</altitude>
+		<range>12000000</range>
+		<heading>0</heading>
+		<gx:altitudeMode>absolute</gx:altitudeMode>
+	</LookAt>
+    <Folder>
+	
+      <name>myWorld.kml</name>
+
+"
+)
+
+stopKML <- str_glue(
+  "  
+    </Folder>
+  </Document>
+</kml>
+"
+)
+
+marksKML <- reduce(
+  map(
+    1:nrow(dts),
+    ~ str_glue(
+      "{
+case_when(
+pull(dts[.x,'type'])=='place' ~ 
+str_glue(\"
+	<Placemark>
+        <name>{str_conv(pull(dts[.x,'place']),'UTF-8')}</name>
+        <description>{pull(dts[.x,'description'])}</description>
+        <styleUrl>{pull(dts[.x,'marker'])}</styleUrl>
+        <ExtendedData>
+          <Data name='time'>
+            <value>{pull(dts[.x,'time'])}</value>
+          </Data>
+          <Data name='id'>
+            <value>{sprintf('%03d',pull(dts[.x,'rank']))}{pull(dts[.x,'ISO3'])}.{pull(dts[.x,'id'])}</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            {pull(dts[.x,'coordinates'])}
+          </coordinates>
+        </Point>
+      </Placemark>
+\"),
+pull(dts[.x,'type'])=='area' ~ 
+str_glue(\"
+	<Placemark>
+        <name>{pull(dts[.x,'place'])}</name>
+        <description>{pull(dts[.x,'description'])}</description>
+        <styleUrl>{pull(dts[.x,'marker'])}</styleUrl>
+        <ExtendedData>
+          <Data name='time'>
+            <value>{pull(dts[.x,'time'])}</value>
+          </Data>
+          <Data name='id'>
+            <value>{sprintf('%03d',pull(dts[.x,'rank']))}{pull(dts[.x,'ISO3'])}.{pull(dts[.x,'id'])}</value>
+          </Data>
+        </ExtendedData>
+		<Polygon>
+			<outerBoundaryIs>
+				<LinearRing>
+				<tessellate>1</tessellate>
+				<coordinates>
+					{gsub(' ','\n', pull(dts[.x,'coordinates']))}
+				</coordinates>
+				</LinearRing>
+			</outerBoundaryIs>
+		</Polygon>
+      </Placemark>
+\"),
+pull(dts[.x,'type']) %in% c('trip','trek') ~ 
+str_glue(\"
+	<Placemark>
+        <name>{pull(dts[.x,'place'])}</name>
+        <description>{pull(dts[.x,'description'])}</description>
+        <styleUrl>{pull(dts[.x,'marker'])}</styleUrl>
+        <ExtendedData>
+          <Data name='time'>
+            <value>{pull(dts[.x,'time'])}</value>
+          </Data>
+          <Data name='id'>
+            <value>type</value>
+          </Data>
+        </ExtendedData>
+        <LineString>
+          <tessellate>1</tessellate>
+          <coordinates>
+            {gsub(' ','\n', pull(dts[.x,'coordinates']))}
+          </coordinates>
+        </LineString>
+      </Placemark>
+\")
+)}"
+    )
+  ),
+  paste
+)
+
+myMap <- paste(startKML, marksKML, stopKML, collapse = '\n')
+
+fileConn <- file(paste0("_output/My World.kml"))
+writeLines(myMap, fileConn, useBytes = T)
+close(fileConn)
+```
+
+The different styles considered are:
+
+```{}
+Style id='icon-1739-000000-nodesc-normal'	mrBlack
+Style id='icon-1739-ff0000-nodesc-normal'	mrRed
+Style id='icon-1739-0000ff-nodesc-normal'	mrBlue
+Style id='line-424242-1200-highlight'		
+Style id='poly-424242-1200-76-normal'
+Style id='poly-424242-1200-76-highlight'
+```

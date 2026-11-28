@@ -1,0 +1,17 @@
+---
+title: "Malaysia"
+rank: 14
+duration: 25
+categories: "asia (south) east"
+description: "My first visit was a mere transit (SEP, 2001; 5 days; budget=10&euro;/day), it felt a bit up-market, western like and clean but laid-back and relaxed. In a second trip I enjoyed nice Kuala Lumpur and the different Bornean side at Sarawak (MAY, 2013; 8 days; budget=15&euro;/day). The third time, Covid-19 stopped me here on my way through to Australia (MAR, 2020; 13 days)."
+image: "_input_flags/Malaysia.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Malaysia"
+```
+
+{{< include _generate_country_x.qmd >}}

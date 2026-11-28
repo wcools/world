@@ -1,0 +1,17 @@
+---
+title: "United Arab Emirates"
+rank: 85
+duration: 7
+categories: "asia west"
+description: "The gulf states are of a different type, interesting but not easy for independent budget travelers (FEB, 2014; 7 days; rock bottom=10&euro;/day). It is made for cars and rich people."
+image: "_input_flags/United_Arab_Emirates.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "United Arab Emirates"
+```
+
+{{< include _generate_country_x.qmd >}}

@@ -1,0 +1,18 @@
+---
+subtitle: "weathered low-budget<br> cross-continent wanderer"
+image: profile.jpg
+about: # https://quarto.org/docs/websites/website-about.html
+  template: trestles
+  # image-shape: round
+  links:
+    - icon: globe
+      text: My Maps
+      href: https://www.google.com/maps/d/u/1/edit?mid=16YZX2j_CB70IVY5S14UMMe_bUYWGBo4V&ll=3.0146922419620807%2C0&z=2
+      target: _blank
+---
+
+The world is a big place by road and river, but well worth the 5 years spent crossing it. Best are those moments that it just does not make sense, and when it turns out just a-ok in the end.
+
+The world was luring already in my teens, and standing on Mount Nimrod in Turkey looking east, that is when I knew... I would go there, and I did, each time meeting people who inspired me for the next step. This gave rise to the idea to start a next trip where I left of before, linking countries. Now I re-oriented a bit more to hiking and road trips, filling in gaps.
+
+Still lots to do, and I will, every year a few months, just to get out there and experience the little differences, to be amazed from time to time, and meanwhile, to dream about all the experiences yet to have.

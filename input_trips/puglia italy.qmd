@@ -1,0 +1,17 @@
+---
+title: "Italy, short visit Amalfi and Puglia"
+rank: 65
+duration: 7
+categories: "< 10 days"
+time: "spring, 2025"
+description: "From Napels in the west to Bari in the east, a few cities to visit and some road to cover."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "puglia italy"
+```
+
+{{< include _generate_trip_x.qmd >}}

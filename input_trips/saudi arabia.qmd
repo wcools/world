@@ -1,0 +1,17 @@
+---
+title: "Saudi Arabia, finishing up in Jordan"
+rank: 60
+duration: 21
+categories: "< 30 days"
+time: "autumn, 2023"
+description: "A few weeks crossing this huge country, to get a glimpse, with Wadi Rum in Jordan as its final destination.."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "saudi arabia"
+```
+
+{{< include _generate_trip_x.qmd >}}

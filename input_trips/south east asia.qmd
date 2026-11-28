@@ -1,0 +1,17 @@
+---
+title: "South East Asia, the loop, first time on my own"
+rank: 7
+duration: 96
+categories: ">= 60 days"
+time: "autumn, 2001"
+description: "My first solo trip, the south east asian loop. 100 days, a life changer."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "south east asia"
+```
+
+{{< include _generate_trip_x.qmd >}}

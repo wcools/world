@@ -1,0 +1,17 @@
+---
+title: "mainland Greece, a cheap destination to fit a student"
+rank: 2
+duration: 21
+categories: "< 30 days"
+time: "autumn, 1994"
+description: "Greece in three weeks was nice at the time to get first traveling experiences, slowly exploring mainly the Pelloponesos."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "greece"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Balkan, west; from Zadar to Thesaloniki"
+rank: 30
+duration: 27
+categories: "< 30 days"
+time: "summer, 2014"
+description: "Albania was still in my list, so during these three weeks I could visit that region"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "croatia - greece"
+```
+
+{{< include _generate_trip_x.qmd >}}

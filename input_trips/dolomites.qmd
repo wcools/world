@@ -1,0 +1,17 @@
+---
+title: "Dolomites, Italy, another road trip"
+rank: 36
+duration: 13
+categories: "< 20 days"
+time: "summer, 2015"
+description: "If you like walking, this is a very nice area to spend a week or so."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "dolomites"
+```
+
+{{< include _generate_trip_x.qmd >}}

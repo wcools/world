@@ -1,0 +1,17 @@
+---
+title: "The Guianas and Amazones loop."
+rank: 70
+duration: 47
+categories: "< 60 days"
+time: "autumn, 2026"
+description: "The Guianas and back through the Amazones in Brasil."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "guianas"
+```
+
+{{< include _generate_trip_x.qmd >}}

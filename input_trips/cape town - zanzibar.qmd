@@ -1,0 +1,17 @@
+---
+title: "Southern Africa; Cape Town to Zanzibar"
+rank: 19
+duration: 55
+categories: "< 60 days"
+time: "winter, 2010-11"
+description: "After East and West, time to visit the South of Africa for a few months."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "cape town - zanzibar"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Brazil"
+rank: 71
+duration: 52
+categories: "america south & caribbean"
+description: "When around it would be stupid to miss Rio de Janeiro, so I did a city trip on my way home (JAN, 2012; 3 days; budget=18&euro;/day). The second visit was a bit cheaper with the weaker real, resulting in some city trips and two hikes in the beautiful Chapada Diamantina (JAN, 2025; 23 days; budget=20&euro;/day), and a year after that I finished the Amazon boating (OCT, 2026; 26 days; budget=27&euro;/day)."
+image: "_input_flags/Brazil.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Brazil"
+```
+
+{{< include _generate_country_x.qmd >}}

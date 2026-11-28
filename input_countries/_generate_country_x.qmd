@@ -1,0 +1,319 @@
+---
+execute:
+  echo: FALSE
+  warning: FALSE
+---
+
+<!-- libraries -->
+```{r}
+#| label: functions
+#| output: false
+#| echo: false
+pckgs <- c(
+  'tidyverse',
+  'kableExtra',
+  'rnaturalearth',
+  'rnaturalearthdata',
+  'lubridate',
+  'sf',
+  'ggrepel',
+  'leaflet'
+)
+donotshow <- purrr::map(pckgs, library, character.only = TRUE)
+```
+
+```{r}
+#| label: run_data
+load('../updater.RData')
+```
+
+```{r}
+ctr_label <- ctr |> filter(country == in_country) |> pull(country_lbl)
+```
+
+```{r}
+#| label: summary
+ctr_smry <- ctr |> filter(country == in_country)
+ctr_iso3 <- ctr_smry$ISO3
+ctr_rank_prev <- ifelse(
+  ctr_smry$rank == 1,
+  max(ctr$rank, na.rm = TRUE),
+  ctr_smry$rank - 1
+)
+ctr_rank_next <- ifelse(
+  ctr_smry$rank == max(ctr$rank, na.rm = TRUE),
+  1,
+  ctr_smry$rank + 1
+)
+ctr_label_prev <- ctr |>
+  filter(rank == ctr_rank_prev) |>
+  select(rank, country) |>
+  mutate(label = country) |>
+  pull(label)
+ctr_label_next <- ctr |>
+  filter(rank == ctr_rank_next) |>
+  select(rank, country) |>
+  mutate(label = country) |>
+  pull(label)
+```
+
+
+```{r}
+#| echo: false
+ctr_time_paste <- ifelse(
+  ctr_smry$rank == 1,
+  "I live",
+  paste0(ctr_smry$duration, " days were spent")
+)
+flag_src <- paste0("../_input_flags/", gsub(' ', '_', ctr_smry$country), ".PNG")
+prev_href <- gsub(" ", "%20", paste0(ctr_label_prev, ".html"))
+next_href <- gsub(" ", "%20", paste0(ctr_label_next, ".html"))
+
+knitr::raw_html(paste0(
+  '<div class="flex-title-nav">
+  <h2 class="anchored" data-anchor-id="',
+  ctr_smry$rank,
+  '">
+    ',
+  ctr_label,
+  '
+    <img src="',
+  flag_src,
+  '" class="img-fluid" width="50">
+  </h2>
+  <div class="nav-right">
+    <small>
+      <span class="nav-inline">
+        <a href="',
+  prev_href,
+  '">&lt;&lt;</a>
+        <a href="',
+  next_href,
+  '">&gt;&gt;</a>
+      </span>
+    </small>
+  </div>
+</div>
+
+<div class="custom-box">
+',
+  ctr_smry$description,
+  '
+</div>
+
+<br/><br/><p>This is country number ',
+  ctr_smry$rank,
+  ' in which ',
+  ctr_time_paste,
+  '</p>
+'
+))
+```
+
+### `r ctr_label` and visited countries before that
+
+<br>
+
+```{r}
+#| label: prep_world
+world <- ne_countries(scale = "medium", returnclass = "sf") |>
+  mutate(
+    iso_a3_eh = case_when(
+      name_long == "Somaliland" ~ "SOL",
+      name_long == "Kosovo" ~ "KOS",
+      name_long == "Northern Cyprus" ~ "CYN",
+      name_long == "Western Sahara" ~ "ESH",
+      TRUE ~ iso_a3_eh
+    )
+  )
+map_visit <- world %>%
+  filter(name_long != "Antarctica") %>%
+  left_join(ctr |> rename(iso_a3_eh = ISO3), by = "iso_a3_eh") |>
+  mutate(duration = case_when(country == "Belgium" ~ 99, TRUE ~ duration))
+```
+
+```{r}
+#| fig-width: 7.1
+#| fig-height: 2.9
+#| fig-align: center
+ggplot(
+  data = map_visit |>
+    select(rank) |>
+    mutate(
+      rank = case_when(
+        rank == ctr_smry$rank ~ NA,
+        rank < ctr_smry$rank ~ rank,
+        TRUE ~ 200
+      )
+    )
+) +
+  geom_sf(aes(fill = rank), color = "#aaa", linewidth = 0.1) +
+  scale_fill_gradient(
+    "Rank",
+    #low      = "darkslategray",   # darker visited
+    #high     = "white",           # light non-visited
+    low = "#2b3a4a", # blue‑Sgrey
+    high = "#e5f2ff", # almost white with blue tint
+    na.value = "#F60"
+  ) +
+  coord_sf(expand = FALSE) +
+  theme_minimal() +
+  theme(
+    plot.margin = margin(0, 0, 0, 0, "pt"),
+    axis.text = element_blank(),
+    axis.ticks = element_blank(),
+    panel.grid = element_blank(),
+    panel.border = element_blank(),
+    plot.background = element_rect(fill = "#333333", colour = NA),
+    panel.background = element_rect(fill = "#333333", colour = NA)
+  ) +
+  guides(fill = "none")
+```
+
+### Places visited in `r ctr_label`
+
+```{r}
+ctr_plc_crds <- ctr |>
+  filter(country == in_country) |>
+  select(ISO3, country) |>
+  left_join(plc_crd) |>
+  left_join(plc |> select(place))
+```
+
+```{r}
+#| label: plot_leaflet
+country_center <- list(
+  lng = mean(ctr_plc_crds$longitude, na.rm = TRUE),
+  lat = mean(ctr_plc_crds$latitude, na.rm = TRUE)
+)
+
+lat_range <- diff(range(ctr_plc_crds$latitude, na.rm = TRUE))
+lng_range <- diff(range(ctr_plc_crds$longitude, na.rm = TRUE))
+max_range <- max(lat_range, lng_range)
+
+country_center$zoom <- case_when(
+  max_range > 50 ~ 3,
+  max_range > 20 ~ 4,
+  max_range > 10 ~ 5,
+  max_range > 5 ~ 6,
+  max_range > 2 ~ 7,
+  TRUE ~ 8
+)
+
+leaflet(ctr_plc_crds) |>
+  addTiles() |>
+  fitBounds(
+    ~ min(longitude),
+    ~ min(latitude),
+    ~ max(longitude),
+    ~ max(latitude),
+    options = list(padding = c(50, 50))
+  ) |>
+  setView(
+    lng = country_center$lng,
+    lat = country_center$lat,
+    zoom = country_center$zoom
+  ) |>
+  addCircleMarkers(
+    data = plc_crd |> left_join(plc |> select(place)),
+    lng = ~longitude,
+    lat = ~latitude,
+    radius = 4,
+    stroke = FALSE,
+    fillOpacity = 0.6,
+    color = "#999",
+    popup = ~ paste0("<b>", place, "</b><br/>"),
+    popupOptions = popupOptions(maxWidth = 300)
+  ) |>
+  addCircleMarkers(
+    lng = ~longitude,
+    lat = ~latitude,
+    radius = 4,
+    stroke = FALSE,
+    fillOpacity = 0.6,
+    color = "#FF6600",
+    popup = ~ paste0("<b>", place, "</b><br/>"),
+    popupOptions = popupOptions(maxWidth = 300)
+  )
+```
+
+### Trips that include `r ctr_label`
+
+```{r}
+ctr_trp_lne <- trp_lne |> filter(ISO3 == ctr_iso3)
+trps_nms <- ctr_trp_lne |> pull(trip_name) |> unique()
+```
+
+```{r}
+#| eval: !expr length(trps_nms) != 0
+trps_plcs <- map(
+  trps_nms,
+  ~ ctr_trp_lne |>
+    filter(trip_name == .x) |>
+    pull(place) |>
+    paste(collapse = ' - ')
+) |>
+  set_names(trps_nms)
+trps_plcs <- enframe(trps_plcs, name = "trip_name", value = "content") |>
+  unnest(col = content) |>
+  full_join(trp |> filter(trip_name %in% trps_nms))
+```
+
+`r ctr_label` was part of `r length(trps_nms)` trip`r ifelse(length(trps_nms)==1,'','s')`
+
+```{r}
+#| eval: !expr length(trps_nms) != 0
+#| results: asis
+trps_nms <- trp_lne |> filter(ISO3 == ctr_iso3) |> pull(trip_name) |> unique()
+trps_plcs <- map(
+  trps_nms,
+  ~ ctr_trp_lne |>
+    filter(trip_name == .x) |>
+    pull(place) |>
+    paste(collapse = ' - ')
+) |>
+  set_names(trps_nms)
+trps_plcs <- enframe(trps_plcs, name = "trip_name", value = "content") |>
+  unnest(col = content) |>
+  full_join(trp |> filter(trip_name %in% trps_nms))
+
+trps_plcs |>
+  rowwise() |>
+  mutate(
+    output = glue::glue(
+      "> <b>{trip}</b> <small>({time})</small><br>{content}<br><br>",
+      .sep = "\n"
+    )
+  ) |>
+  pull(output) |>
+  cat(sep = "\n\n")
+```
+
+### Visited Places in `r in_country` ($duration$)
+
+```{r}
+#| label: filter
+ctr_trp_lne <- ctr |>
+  filter(country == in_country) |>
+  select(ISO3, country) |>
+  left_join(plc) |>
+  left_join(trp_lne) |>
+  mutate(trip_name = replace_na(trip_name, 'none'))
+```
+
+```{r}
+#| results: asis
+ctr_trp_lne |>
+  distinct() |>
+  rowwise() |>
+  mutate(
+    html = glue::glue(
+      '> <h5>{place} <small>({time} - {trip_name})</small></h5>',
+      '<div class="custom-box">{description}</div>'
+    )
+  ) |>
+  pull(html) |>
+  cat(sep = "\n\n")
+```
+
+

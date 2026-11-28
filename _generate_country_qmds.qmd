@@ -1,0 +1,79 @@
+---
+title: "Generating country QMD's"
+format: html
+---
+
+```{r}
+library(purrr)
+library(glue)
+library(tidyverse)
+```
+
+```{r}
+load('updater.RData')
+```
+
+```{r}
+# ctr |> filter(! country %in% c('Dhekelia Sovereign Base Area','Northern Cyprus','West Bank')) |> left_join(lib_ctr |> select(country,region='_REGION'))
+ctr |>
+  filter(
+    !country %in%
+      c('Dhekelia Sovereign Base Area', 'Northern Cyprus', 'West Bank')
+  ) |>
+  left_join(lib_ctr |> select(country, SET9 = 'SET')) |>
+  mutate(
+    region = case_when(
+      SET9 %in% c('Southern Africa', 'Eastern Africa') ~ 'africa south/east',
+      SET9 %in%
+        c(
+          'Northern Africa',
+          'Western Africa',
+          'Middle Africa'
+        ) ~ 'africa north/west/central',
+      SET9 %in%
+        c('Northern America', 'Central America') ~ 'america north/central',
+      SET9 %in%
+        c(
+          'South America',
+          'Caribbean',
+          'Antarctic'
+        ) ~ 'america south & caribbean',
+      SET9 %in% c('Southern Asia', 'Central Asia') ~ 'asia south/central',
+      SET9 %in% c('Western Asia') ~ 'asia west',
+      SET9 %in% c('Eastern Asia', 'South Eastern Asia') ~ 'asia (south) east',
+      SET9 %in% c('Northern Europe', 'Western Europe') ~ 'europe north/west',
+      SET9 %in% c('Southern Europe', 'Eastern Europe') ~ 'europe south/east',
+      SET9 %in% c('Oceania') ~ 'oceania',
+      TRUE ~ 'other'
+    )
+  ) |>
+  purrr::pwalk(function(country, rank, duration, region, description, ...) {
+    country_ <- gsub('"', '\\"', country)
+    flag_ <- gsub(' ', '_', country_)
+    region_ <- gsub('"', '\\"', region)
+    desc_ <- gsub('"', '\\"', description)
+    file_path <- file.path("input_countries", paste0(country, ".qmd"))
+    qmd_text <- glue(
+      "
+        ---
+        title: \"{country_}\"
+        rank: {rank}
+        duration: {duration}
+        categories: \"{region_}\"
+        description: \"{desc_}\"
+        image: \"_input_flags/{flag_}.PNG\"
+        format:
+          html:
+            body-classes: no-title-block
+        ---
+
+        ```{{r}}
+        in_country <- \"{country_}\"
+        ```
+
+        {{{{< include _generate_country_x.qmd >}}}}
+        "
+    )
+    writeLines(qmd_text, file_path)
+  })
+```

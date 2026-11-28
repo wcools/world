@@ -1,0 +1,17 @@
+---
+title: "Iceland"
+rank: 98
+duration: 20
+categories: "europe north/west"
+description: "This country is about natural beauty, forget everything else because that is what you are here for. The hike from Skogar to Landmannlaugar is just brilliant (AUG, 2020; 12 days). A drive around the country takes you about a week, and it is worth every day of it (MAY, 2015; 8 days)."
+image: "_input_flags/Iceland.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Iceland"
+```
+
+{{< include _generate_country_x.qmd >}}

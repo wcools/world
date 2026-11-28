@@ -1,0 +1,17 @@
+---
+title: "West Africa, again; just Togo and Benin"
+rank: 34
+duration: 19
+categories: "< 20 days"
+time: "spring, 2015"
+description: "Sometimes the price of a plane ticket makes the decision, good for three weeks."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "togo - benin"
+```
+
+{{< include _generate_trip_x.qmd >}}

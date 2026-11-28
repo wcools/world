@@ -1,0 +1,17 @@
+---
+title: "Italy, short visit Tuscany and San Marino"
+rank: 59
+duration: 5
+categories: "< 10 days"
+time: "autumn, 2023"
+description: "From Pisa in the west to San Marino in the east, a few cities to visit and some road to cover."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "tuscany"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Paraguay"
+rank: 69
+duration: 7
+categories: "america south & caribbean"
+description: "Not a tourist country, so I made a visit (DEC, 2011; 7 days; budget=16&euro;/day) and confirm there is almost nothing but still I would not want to have missed it. I planned for a second short visit but Bolivian strikes prevented that. The bus-ride through the Chaco was unforgettable."
+image: "_input_flags/Paraguay.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Paraguay"
+```
+
+{{< include _generate_country_x.qmd >}}

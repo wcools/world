@@ -1,0 +1,17 @@
+---
+title: "Japan"
+rank: 79
+duration: 11
+categories: "asia (south) east"
+description: "It may not be as strange as I had hoped for, but it was still very interesting (APR, 2013; 11 days; low budget=30&euro;/day). Many times you just think: only in Japan. I loved the food, the kindness of the people, the little differences, ... It is a bit expensive though and offers mostly only temples."
+image: "_input_flags/Japan.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Japan"
+```
+
+{{< include _generate_country_x.qmd >}}

@@ -1,0 +1,71 @@
+trip_id	trip_name	trip	time	duration	description
+1	france	south of France, a first step into traveling independently	summer, 1993	13	The first trip on my own, together with my girlfriend. Ok, we did not do much.
+2	greece	mainland Greece, a cheap destination to fit a student	autumn, 1994	21	Greece in three weeks was nice at the time to get first traveling experiences, slowly exploring mainly the Pelloponesos.
+3	turkey	West and Central Turkey, moving away from Europe	autumn, 1995	28	A first step towards the east and real traveling, I knew during this month that this was just the beginning when looking towards the east on mount Nimrod.
+4	java - bali	Java and Bali, a cheap and exotic first trip far away	autumn, 1998	28	Now I have left Europe, this month was an eye opener. I was not always easy, and I did not like the Balinese attitude towards tourist but I was hooked.
+5	amsterdam	Amsterdam, a typical visit	spring, 1999	3	Friends who had friends, perfect to have a place to stay and explore Amsterdam.
+6	czechia	Czech Republic, Praque, road trip, so little time	autumn, 2000	3	With a few friends to Prague, to spend some of my first earned money.
+7	south east asia	South East Asia, the loop, first time on my own	autumn, 2001	96	My first solo trip, the south east asian loop. 100 days, a life changer.
+8	south asia	Southern Asia, linking up earlier trips	autumn, 2002	120	Talking to other tourists, suddenly crossing the whole of southern Asia seemed possible, so I just left with a one way to Istanbul aiming to get back from Burma 4 months later.
+9	krakow	Eastern Europe cut short due to a stolen car in Poland	summer, 2004	3	Having bought a car for the purpose, I was off to cross the east of Europe towards Italy. Unfortunately our trip was cut short because my car got stolen.
+10	cairo - istanbul	Middle East; famous Cairo to Istanbul, extending the link	autumn, 2004	26	The three week middle east trip extended to linked up set of countries from Indonesia to Turkey.
+11	cairo - uganda	Through East Africa; Cairo to Kampala	winter, 2005-06	60	Talking to other tourists, suddenly extending my link of countries further down into Africa seemed possible, a brilliant experience.
+12	lisbon	Portugal, city trip linked to my congress	summer, 2007	9	For a congress I had to be in Lisbon, so the perfect time to have a taste of Portugal.
+13	morocco - ghana	Through West Africa; Casabalance to Accra	winter, 2007-08	65	Having got the taste for Africa, it seemed natural to visit the west like I did the east.
+14	oviedo	Spain, city trips linked to my congress talk in Oviedo	summer, 2008	7	For a congress I had to be in Oviedo, so the perfect time to have a taste of Spain.
+15	hungary - bulgaria	Balkan, east; from Budapest to Sofia	autumn, 2008	25	Just a quick trip in between jobs, these 3 weeks proved very nice.
+16	cambridge	England, a few days congress	summer, 2009	3	For a congress I had to be in Cambridge, so the perfect time to have a taste of England
+17	mexico - quito	Central America; Mexico City to Quito	winter, 2009-10	110	120 days I had to go from Mexico City to Bogota, again a longer trip.
+18	slovakia - ukraine	Eastern Europe, north; Bratislava to Kiev	spring, 2010	22	Why go very far, some countries nearby are really interesting too to spend a few weeks.
+19	cape town - zanzibar	Southern Africa; Cape Town to Zanzibar	winter, 2010-11	55	After East and West, time to visit the South of Africa for a few months.
+20	enschede	Netherlands, city trip linked to a working visit	summer, 2011	7	For a work stay I had to be in Enschede, so the perfect time to have a taste of the Netherlands
+21	lima - rio	South America; Lima to Rio through Patagonia	winter, 2011-12	87	For a big trip, 3 months, options are getting more limited, so time to visit the south of the Americas.
+22	georgia	Georgia, a short trip, cheap flight, lovely place	spring, 2012	15	The Caucasus was the next to visit, but because the trip was cut short to two weeks only Georgia I went.
+23	romania - crimea	Eastern Europe, north again; Bucarest to Crimea	summer, 2012	15	Ukraine I wanted to visit again, and with a few weeks to spare I could include Romania to get them all.
+24	central asia	Central Asia; Tehran to Bishkek and stop in Moscow	summer, 2012	54	Not the most straightforward place to visit on a budget, but sometimes you just have to play, and in my case win.
+25	asia islands	Eastern South East Asia; visiting the islands	spring, 2013	76	Having avoided the islands before, it was now time to go further east for a few months.
+26	poland hiking	Poland; a few cities and hiking the tatras	summer, 2013	5	These days it is cheap traveling by plane, if you have only a long weekend.
+27	madagascar	Madagascar; the big island in africa with an asian touch	autumn, 2013	31	A month is not much time to cover this big slow paced country, but you can.
+28	gulf - sri lanka	The Gulf to South Asia; from Dubai to Sri Lanka	winter, 2014	51	Not really a budget place, but still a place to check out, the Gulf and then it is cheap to finally visit the southern part of India.
+29	berlin	Berlin, city trip	summer, 2014	5	Just a really great european city.
+30	croatia - greece	Balkan, west; from Zadar to Thesaloniki	summer, 2014	27	Albania was still in my list, so during these three weeks I could visit that region
+31	denmark - norway	Scandinavia, west; road trip to Norway	summer, 2014	18	Despite the expenses, eventually I had a few weeks to go to see Norway.
+32	china	China, covering 12000 km	autumn, 2014	31	A month is not much time to cover this big country, but you can.
+33	rome	Rome, city trip	spring, 2015	4	Another great city trip.
+34	togo - benin	West Africa, again; just Togo and Benin	spring, 2015	19	Sometimes the price of a plane ticket makes the decision, good for three weeks.
+35	around iceland	Iceland, doing the loop by car	spring, 2015	8	Another one of these expensive countries that appeal to the imagination, with only a week to spare.
+36	dolomites	Dolomites, Italy, another road trip	summer, 2015	13	If you like walking, this is a very nice area to spend a week or so.
+37	sweden - norway	Scandinavia, north; Lofoten and Sweden	summer, 2015	13	Having got the taste for road trips in the north, Norway it was again.
+38	andalusia	Spain, Andalusia; a short visit with many tapas	winter, 2015	5	If you are in for a small trip in the winter sun, and the Al Hambra is on your way.
+39	scotland	Scotland, a short road trip from Edinbrough	spring, 2016	6	A nearby hike vacation and road trip, good for a week or so.
+40	kazakhstan	Kazakhstan, a short trip Almaty to Astana	autumn, 2016	8	Not a tourist country, but still interesting enough for a short visit.
+41	south africa - lesotho	Southern Africa, again; including Lesotho and eSwatini	autumn, 2016	22	Filling in some gaps, covering the east of southern africa.
+42	belize - costa rica	Central America, again; diving, Guate and San Jose	spring, 2017	39	Filling in some gaps, covering the atlantic part of central america.
+43	wales	Wales and England; a short road trip from Liverpool	summer, 2017	6	A short trip to Wales and England, for hiking.
+44	central asia mountains	Central Asia, and Belarus; hiking Tajikistan	summer, 2017	28	Hiking in Central Asia with a stopover in Belarus
+45	porto douro	Portugal, loop from Porto inland	summer, 2018	5	A short trip to visit Porto and do some hiking
+46	accursed mountains - budapest	Balkan, cross country hiking the accursed mountains	summer, 2018	15	A hike in the accursed mountains and a road trip in Serbia
+47	senegal - gambia	Senegal and Gambia, a short stay in West Africa	autumn, 2018	16	Sometimes the price of a plane ticket makes the decision, good for two weeks.
+48	ecuador - peru	Peru and Ecuador, from Cajas to Huayhuash	summer, 2019	40	To do the hikes I did not do before, linking up my central and south america trips.
+49	ireland	Ireland, just a short road trip	autumn, 2019	8	A short road trip and a bit of hiking just to be out. 
+50	atlas mountains	Morocco, for hiking the McGoun	autumn, 2019	13	Make up for missed hiking opportunities.
+51	covid malaysia	A big trip turned short, Covid-19	spring, 2020	18	To fill in some gaps, that did not get filled in.
+52	switzerland	Switzerland, hikes and road trip	summer, 2020	7	A short hiking trip and a bit of road trip just to be out and go where I was as a child. 
+53	malerweg czech	Czechia and East Germany Mahlerweg	summer, 2021	12	A bit of road tripn, primarily in Czechia, and former eastern Germany, but also to do our version of the Malerweg hike.
+54	landmannalaugar iceland	Iceland again, now about hiking	summer, 2020	12	Just for hiking, we returned to iceland once more to complement the road trip we did before.
+55	rockies	Rockies, cutting through US and Canada	spring, 2022	30	Another road trip, focused primarily on the mountains, but also to include some authentic cross state driving.
+56	israel - jordan hiking	Israel, a hike in Jordan and one in Bulgaria	summer, 2022	22	In between hikes, in the mountains and desert, I got to visit Jerusalem.
+57	cyprus	Cyprus, checking out north and south	autumn, 2022	6	A quick and short trip, just like taking a break
+58	mexico - canada	Linking Mexico and US, south-west and north-east	spring, 2023	53	Another road trip, focused on bridging the gap between Mexico City and Canada, with a particular interest in the national parks.
+59	tuscany	Italy, short visit Tuscany and San Marino	autumn, 2023	5	From Pisa in the west to San Marino in the east, a few cities to visit and some road to cover.
+60	saudi arabia	Saudi Arabia, finishing up in Jordan	autumn, 2023	21	A few weeks crossing this huge country, to get a glimpse, with Wadi Rum in Jordan as its final destination..
+61	tasmania	The other side; Australian cities, Tasmanian wanderer.	spring, 2024	25	Originally to do the Overland Trek, the main focus shifted to visiting the 2 most important cities and get a taste of Tasmania.
+62	pyrenees	Hiking the Pyrenees, and a visit of Basque country.	summer, 2024	11	With the main focus a five day hike in the high Pyrenees, there were a few days left to visit nearby Basque cities both in France and Spain.
+63	romania hiking	Hiking Romanian mountains, and a visit of nearby cities.	summer, 2024	13	While the main focus was the Fagaras mountains, I hiked Retyezat and Rodnei in Maramures instead, and it gave me some extra time to visit cities like Timisoara.
+64	himalayas	The Manaslu circuit, but not without some India.	autumn, 2024	46	While the main focus was the Manaslu circuit, some time was spent on the west side of India and Nepal.
+65	puglia italy	Italy, short visit Amalfi and Puglia	spring, 2025	7	From Napels in the west to Bari in the east, a few cities to visit and some road to cover.
+66	amazones	Amazon crossing; Quito to Salvador	spring, 2025	34	from Quito in the west to Salvador in the east, several boats, a few flights and some serious hiking.
+67	mongolia - china	Through Mongolia; Almaty to Beijing and Xi'An	summer, 2025	30	From Almaty to Beijing, with as highlight the hike in the Altai Tavan Bogd National Park.
+68	new zealand	Road trippin through New Zealand	spring, 2026	27	Covering both the northern and southern island, with a few hikes and a lot of driving through diverse scenery.
+69	slovenia	Slovenia and some friends	summer, 2026	18	Road trip to Slovenia, visiting some friends in Viena, Munich and Stuttgart along the way.
+70	guianas	The Guianas and Amazones loop.	autumn, 2026	47	The Guianas and back through the Amazones in Brazil.

@@ -1,0 +1,17 @@
+---
+title: "Netherlands, city trip linked to a working visit"
+rank: 20
+duration: 7
+categories: "< 10 days"
+time: "summer, 2011"
+description: "For a work stay I had to be in Enschede, so the perfect time to have a taste of the Netherlands"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "enschede"
+```
+
+{{< include _generate_trip_x.qmd >}}

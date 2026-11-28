@@ -1,0 +1,17 @@
+---
+title: "Cuba"
+rank: 48
+duration: 15
+categories: "america south & caribbean"
+description: "Interesting, rather than nice (DEC, 2009; 15 days; budget=20&euro;/day) with quite boring cities and some difficulty to get off the tourist track. For me the highlight was a huge outdoor party because it was so surreal. People at the time did not address you out of fear for the police."
+image: "_input_flags/Cuba.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Cuba"
+```
+
+{{< include _generate_country_x.qmd >}}

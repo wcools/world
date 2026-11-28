@@ -1,0 +1,17 @@
+---
+title: "Hiking the Pyrenees, and a visit of Basque country."
+rank: 62
+duration: 11
+categories: "< 20 days"
+time: "summer, 2024"
+description: "With the main focus a five day hike in the high Pyrenees, there were a few days left to visit nearby Basque cities both in France and Spain."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "pyrenees"
+```
+
+{{< include _generate_trip_x.qmd >}}

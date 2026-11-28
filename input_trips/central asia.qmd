@@ -1,0 +1,17 @@
+---
+title: "Central Asia; Tehran to Bishkek and stop in Moscow"
+rank: 24
+duration: 54
+categories: "< 60 days"
+time: "summer, 2012"
+description: "Not the most straightforward place to visit on a budget, but sometimes you just have to play, and in my case win."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "central asia"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,54 @@
+---
+title: How To
+
+execute:
+  echo: FALSE
+  message: FALSE
+  warning: FALSE
+---
+
+## data update
+
+If files in `_input/` changed  
+run `_updater_data.qmd` to generate the `updater.RData` workspace.
+
+## country and trip update
+
+To rewrite the qmd files in `_input_trips` or `_input_countries`  
+run `_generate_trip_qmds.qmd` or `_generate_country_qmds.qmd`  
+which extracts meta data from the `updater.RData` workspace.
+
+Existing files may need to be removed manually, if not overwritten because renamed.
+
+## country and trip listing
+
+Create country|trip specific html-files for all files in the folder.
+Note, these html files are in the folder temporarily only.
+
+`country.qmd` and `trip.qmd` are defined as listing,  
+to specify how the files in `_input_(trips|countries)` should be combined.
+
+Each of the individual qmd files in `_input_(trips|countries)` includes  
+meta data and `{{< include _generate_(trip|country)_x.qmd >}}` for general content.
+
+These qmd's in `_input_(trips|countries)` can be included manually as well.
+
+## main rendering
+
+`index.qmd` is the main file, with information on the main landing page, serves as `Home`.  
+
+On the site there are 3 links in the menu: Summary, Countries, and Trips.  
+`summary.qmd` is a standalone page.  
+`country.qmd` is a listing page that uses qmd's in `input_countries/`  
+`trips.qmd` is a listing page that uses qmd's in `input_trips/`  
+Listing pages contain information on the presenation of qmd's.  
+
+
+<!-- end of the line -->
+
+```{r}
+#| label: save_all
+#| echo: false
+save.image(paste0('Γ_image_',strftime(Sys.time(), format = "%y-%m-%d"),'.RData'))
+```
+ 

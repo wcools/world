@@ -1,0 +1,17 @@
+---
+title: "Mexico"
+rank: 47
+duration: 26
+categories: "america north/central"
+description: "Air-con buses and expensive cars, a bit too smooth for me (DEC, 2009; 16 days; budget=14&euro;/day and APR, 2023; 10 days; budget=22 &euro;/day). A bit too smooth for me, but I enjoyed the friendly people, rich history, natural scenery and food. I focused on the southern provinces: slightly boring Yucatan and much nicer Chiapas."
+image: "_input_flags/Mexico.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Mexico"
+```
+
+{{< include _generate_country_x.qmd >}}

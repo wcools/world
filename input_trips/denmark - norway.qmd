@@ -1,0 +1,17 @@
+---
+title: "Scandinavia, west; road trip to Norway"
+rank: 31
+duration: 18
+categories: "< 20 days"
+time: "summer, 2014"
+description: "Despite the expenses, eventually I had a few weeks to go to see Norway."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "denmark - norway"
+```
+
+{{< include _generate_trip_x.qmd >}}

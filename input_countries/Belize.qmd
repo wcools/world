@@ -1,0 +1,17 @@
+---
+title: "Belize"
+rank: 104
+duration: 5
+categories: "america north/central"
+description: "The odd one out in the neighborhood, but I kinda enjoyed the few days in this expensive country of miniature towns and nice nature around (MAR, 2017, 5 days)."
+image: "_input_flags/Belize.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Belize"
+```
+
+{{< include _generate_country_x.qmd >}}

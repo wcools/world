@@ -1,0 +1,17 @@
+---
+title: "Singapore"
+rank: 81
+duration: 2
+categories: "asia (south) east"
+description: "Too clean, too orderly, too lots of things, but still simply a very nice city to hang out for a couple of days, or even to live (MAY, 2013; 2 days; budget=18&euro;/day). Go there for the contrast with the surrounding countries."
+image: "_input_flags/Singapore.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Singapore"
+```
+
+{{< include _generate_country_x.qmd >}}

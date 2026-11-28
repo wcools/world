@@ -1,0 +1,17 @@
+---
+title: "Switzerland, hikes and road trip"
+rank: 52
+duration: 7
+categories: "< 10 days"
+time: "summer, 2020"
+description: "A short hiking trip and a bit of road trip just to be out and go where I was as a child. "
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "switzerland"
+```
+
+{{< include _generate_trip_x.qmd >}}

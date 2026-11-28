@@ -1,0 +1,17 @@
+---
+title: "Montenegro"
+rank: 90
+duration: 6
+categories: "europe south/east"
+description: "Small mountainous country that is perfect for a road trip, along gorges (JUN, 2014; 4 days; rock bottom=8&euro;/day). It has some hiking opportunities and a few tourist sites. I was lucky to find a ride for the whole trip the first time because transportation is quite limited. The second time I just went through by train, to Belgrade (AUG, 2018; 2 days)."
+image: "_input_flags/Montenegro.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Montenegro"
+```
+
+{{< include _generate_country_x.qmd >}}

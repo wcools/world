@@ -1,0 +1,17 @@
+---
+title: "Israel, a hike in Jordan and one in Bulgaria"
+rank: 56
+duration: 22
+categories: "< 30 days"
+time: "summer, 2022"
+description: "In between hikes, in the mountains and desert, I got to visit Jerusalem."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "israel - jordan hiking"
+```
+
+{{< include _generate_trip_x.qmd >}}

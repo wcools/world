@@ -1,0 +1,17 @@
+---
+title: "Scotland, a short road trip from Edinbrough"
+rank: 39
+duration: 6
+categories: "< 10 days"
+time: "spring, 2016"
+description: "A nearby hike vacation and road trip, good for a week or so."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "scotland"
+```
+
+{{< include _generate_trip_x.qmd >}}

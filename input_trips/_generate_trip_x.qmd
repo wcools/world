@@ -1,0 +1,257 @@
+---
+execute:
+  echo: FALSE
+  warning: FALSE
+---
+
+<!-- libraries -->
+
+```{r}
+#| label: functions
+#| output: false
+#| echo: false
+pckgs <- c(
+  'tidyverse',
+  'kableExtra',
+  'rnaturalearth',
+  'rnaturalearthdata',
+  'lubridate',
+  'sf',
+  'ggrepel',
+  'leaflet'
+)
+donotshow <- purrr::map(pckgs, library, character.only = TRUE)
+```
+
+```{r}
+#| label: run_data
+load('../updater.RData')
+```
+
+
+```{r}
+trp_label <- trp |> filter(trip_name == in_trip) |> pull(trip)
+```
+
+```{r}
+#| label: summary
+trp_smry <- trp |> filter(trip_name == in_trip)
+trp_rank_prev <- ifelse(
+  trp_smry$trip_id == 1,
+  max(trp$trip_id, na.rm = TRUE),
+  trp_smry$trip_id - 1
+)
+trp_rank_next <- ifelse(
+  trp_smry$trip_id == max(trp$trip_id, na.rm = TRUE),
+  1,
+  trp_smry$trip_id + 1
+)
+trp_label_prev <- trp |>
+  filter(trip_id == trp_rank_prev) |>
+  mutate(label = trip_name) |>
+  pull(label)
+trp_label_next <- trp |>
+  filter(trip_id == trp_rank_next) |>
+  mutate(label = trip_name) |>
+  pull(label)
+```
+
+```{r}
+#| label: filter
+trp_plcs <- trp_smry |> left_join(trp_lne)
+```
+
+```{r}
+#| results: asis
+trp_time_paste <- ifelse(
+  trp_smry$trip_id == 1,
+  "I live",
+  paste0(trp_smry$duration, " days were spent")
+)
+trp_time <- trp_smry$time
+
+prev_href <- gsub(" ", "%20", paste0(trp_label_prev, ".html"))
+next_href <- gsub(" ", "%20", paste0(trp_label_next, ".html"))
+
+knitr::raw_html(paste0(
+  '<div class="flex-title-nav">
+  <h2 class="anchored" data-anchor-id="',
+  trp_smry$trip_id,
+  '">
+    ',
+  trp_label,
+  '  (',
+  trp_time,
+  ')
+  </h2>
+  <div class="nav-right">
+    <small>
+      <span class="nav-inline">
+        <a href="',
+  prev_href,
+  '">&lt;&lt;</a>
+        <a href="',
+  next_href,
+  '">&gt;&gt;</a>
+      </span>
+    </small>
+  </div>
+</div>
+
+<div class="custom-box">
+',
+  trp_smry$description,
+  '
+</div>
+
+<br/><br/><p>This is trip number ',
+  trp_smry$trip_id,
+  ' in which ',
+  trp_time_paste,
+  '</p>
+',
+  sep = ""
+))
+```
+
+### Visited Places in this trip
+
+<br>
+
+```{r}
+#| label: plot_leaflet
+to_show <- plc_crd |>
+  right_join(trp_plcs |> select(place))
+
+trip_center <- list(
+  lng = mean(to_show$longitude, na.rm = TRUE),
+  lat = mean(to_show$latitude, na.rm = TRUE)
+)
+
+lat_range <- diff(range(to_show$latitude, na.rm = TRUE))
+lng_range <- diff(range(to_show$longitude, na.rm = TRUE))
+max_range <- max(lat_range, lng_range)
+
+trip_center$zoom <- case_when(
+  max_range > 50 ~ 3, # Continental/multi-country
+  max_range > 20 ~ 4, # Large country
+  max_range > 10 ~ 5, # Country
+  max_range > 5 ~ 6, # Region
+  max_range > 2 ~ 7, # Province/state
+  TRUE ~ 8 # City/local
+)
+
+leaflet(to_show) |>
+  addTiles() |>
+  fitBounds(
+    ~ min(longitude),
+    ~ min(latitude),
+    ~ max(longitude),
+    ~ max(latitude),
+    options = list(padding = c(50, 50)) # Pixels of extra margin (zooms out)
+  ) |>
+  setView(
+    lng = trip_center$lng,
+    lat = trip_center$lat,
+    zoom = trip_center$zoom
+  ) |>
+  addCircleMarkers(
+    data = plc_crd |>
+      left_join(plc |> select(place)),
+    lng = ~longitude,
+    lat = ~latitude,
+    radius = 4,
+    stroke = FALSE,
+    fillOpacity = 0.6,
+    color = "#999",
+    popup = ~ paste0(
+      "<b>",
+      place,
+      "</b><br/>"
+    ),
+    popupOptions = popupOptions(maxWidth = 300)
+  ) |>
+  addCircleMarkers(
+    lng = ~longitude,
+    lat = ~latitude,
+    radius = 4,
+    stroke = FALSE,
+    fillOpacity = 0.6,
+    color = "#FF6600",
+    popup = ~ paste0(
+      "<b>",
+      place,
+      "</b><br/>"
+    ),
+    popupOptions = popupOptions(maxWidth = 300)
+  )
+```
+
+<br>
+
+```{r}
+#| label: filter_
+trp_trp_lne <- trp_lne |> filter(trip_name == in_trip)
+```
+
+```{r}
+#| eval: false
+trps_nms <- trp_lne |> filter(ISO3 == ctr_iso3) |> pull(trip_name) |> unique()
+trps_plcs <- map(
+  trps_nms,
+  ~ ctr_trp_lne |>
+    filter(trip_name == .x) |>
+    pull(place) |>
+    paste(collapse = ' - ')
+) |>
+  set_names(trps_nms)
+```
+
+```{r}
+#| eval: false
+trps_plcs <- enframe(trps_plcs, name = "trip_name", value = "content") |>
+  unnest(col = content) |>
+  full_join(trp |> filter(trip_name %in% trps_nms))
+```
+
+```{r}
+#| results: asis
+trp |>
+  filter(trip_name == in_trip) |>
+  left_join(trp_lne) |>
+  select(place) |>
+  left_join(plc) |>
+  distinct() |>
+  rowwise() |>
+  mutate(
+    html = glue::glue(
+      '> <h5>{place} <small>{country} ({party})</small></h5>',
+      '<div class="custom-box">{description}</div>'
+    )
+  ) |>
+  pull(html) |>
+  cat(sep = "\n\n")
+```
+
+### Countries included in this trip
+
+The trip `r trp_label` included `r length(unique(trp_trp_lne$ISO3))` countr`r ifelse(length(unique(trp_trp_lne$ISO3))==1,'y','ies')`
+
+```{r}
+#| results: asis
+slct_iso <- trp_lne |> filter(trip_name == in_trip) |> pull(ISO3) |> unique()
+ctr |>
+  filter(ISO3 %in% slct_iso) |>
+  rowwise() |>
+  mutate(
+    output = glue::glue(
+      "> <b>{country}</b><small>(country {duration} days in total, first visit number {rank})</small><br><br>{description}<br><br><small></small>",
+      "",
+      .sep = "\n"
+    )
+  ) |>
+  pull(output) |>
+  cat(sep = "\n\n")
+```
+
+

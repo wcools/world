@@ -1,0 +1,17 @@
+---
+title: "Kenya"
+rank: 31
+duration: 14
+categories: "africa south/east"
+description: "It was a nice surprise that years of tourism did not affect my visit all that much (JAN, 2006; 13 days; buget=10&euro;/day). I did my first safari here. Part of the north of the country was temporarily off limits, but Nairobi started to be safer again."
+image: "_input_flags/Kenya.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Kenya"
+```
+
+{{< include _generate_country_x.qmd >}}

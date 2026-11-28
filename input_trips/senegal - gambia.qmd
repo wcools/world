@@ -1,0 +1,17 @@
+---
+title: "Senegal and Gambia, a short stay in West Africa"
+rank: 47
+duration: 16
+categories: "< 20 days"
+time: "autumn, 2018"
+description: "Sometimes the price of a plane ticket makes the decision, good for two weeks."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "senegal - gambia"
+```
+
+{{< include _generate_trip_x.qmd >}}

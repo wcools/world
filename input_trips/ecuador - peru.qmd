@@ -1,0 +1,17 @@
+---
+title: "Peru and Ecuador, from Cajas to Huayhuash"
+rank: 48
+duration: 40
+categories: "< 60 days"
+time: "summer, 2019"
+description: "To do the hikes I did not do before, linking up my central and south america trips."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "ecuador - peru"
+```
+
+{{< include _generate_trip_x.qmd >}}

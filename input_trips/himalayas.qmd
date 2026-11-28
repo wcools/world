@@ -1,0 +1,17 @@
+---
+title: "The Manaslu circuit, but not without some India."
+rank: 64
+duration: 46
+categories: "< 60 days"
+time: "autumn, 2024"
+description: "While the main focus was the Manaslu circuit, some time was spent on the west side of India and Nepal."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "himalayas"
+```
+
+{{< include _generate_trip_x.qmd >}}

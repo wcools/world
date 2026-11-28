@@ -1,0 +1,17 @@
+---
+title: "Through West Africa; Casabalance to Accra"
+rank: 13
+duration: 65
+categories: ">= 60 days"
+time: "winter, 2007-08"
+description: "Having got the taste for Africa, it seemed natural to visit the west like I did the east."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "morocco - ghana"
+```
+
+{{< include _generate_trip_x.qmd >}}

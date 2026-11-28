@@ -1,0 +1,34 @@
+/* css styles */
+.quarto-title-block .quarto-title-banner {
+  background-image: url(_hdr_logo.png);
+  background-size: 300px;
+  background-position: left;
+  background-repeat: no-repeat;
+  padding-left: 10px;
+  background-origin: content-box;
+}
+
+.sidebar.toc-left, .sidebar.margin-sidebar {
+  top: 0px;
+  padding-top: 2em;
+  background-image: url("_hdr_logo.png");
+  background-repeat: no-repeat; 
+  background-position: top 15px right 10px;
+  background-size: 180px 36px;
+}
+
+a.nav-link {
+  text-decoration: none;
+}
+
+a.nav-link:hover,
+a.nav-link:focus {
+  text-decoration: underline;  /* optional, for hover/focus feedback */
+}
+
+.nav-inline {
+  white-space: nowrap;
+}
+.nav-inline a {
+  text-decoration: none;
+}

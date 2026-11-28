@@ -1,0 +1,184 @@
+id	date	hour	company	price	ways	from	to	lag	party	layover
+1	1993-08-14	17:00	sncf	50	return	brussels	nice	france	duo	
+1	1993-08-28	17:00	sncf	50	return	nice	brussels	france	duo	
+2	1994-09-01	14:00	bulgarian airlines	144	return	brussels	athens	greece	duo	
+2	1994-09-22	19:00	bulgarian airlines	144	return	athens	brussels	greece	duo	
+3	1995-08-30	15:00	lufthansa	156	return	brussels	istanbul	turkey	duo	
+3	1995-09-27	11:00	lufthansa	156	return	antalya	brussels	turkey	duo	
+4	1998-08-20	15:00	singapore airlines	270	return	brussels	jakarta	java - bali	duo	
+4	1998-09-17	12:00	singapore airlines	270	return	jakarta	brussels	java - bali	duo	
+5	1999-07-08	12:00	CAR	25	return	leuven	amsterdam	amsterdam	duo	
+5	1999-07-12	16:00	CAR	25	return	amsterdam	leuven	amsterdam	duo	
+6	2000-08-20	13:00	CAR	60	return	leuven	prague	czechia	duo	
+6	2000-08-23	11:00	CAR	60	return	prague	leuven	czechia	duo	
+7	2001-09-19	18:00	malaysian airlines	250	return	amsterdam	kuala lumpur	south east asia	solo	
+7	2001-12-24	10:00	malaysian airlines	250	return	bangkok	amsterdam	south east asia	solo	
+8	2002-09-02	14:00	sn brussels	280	oneway	brussels	istanbul	south asia	solo	
+8	2002-12-02	8:00	indian airlines	150	oneway	calcutta	yangon	south asia	solo	
+8	2002-12-31	14:00	biman airlines	500	oneway	yangon	brussels	south asia	solo	dhaka
+9	2004-08-12	10:00	CAR	40	oneway	leuven	krakow	krakow	duo	
+9	2004-08-15	16:00	bus	100	oneway	krakow	leuven	krakow	duo	
+10	2004-09-03	20:30	egypt air	370	oneway	brussels	egypt	cairo - istanbul	solo	
+10	2004-09-29	8:00	sn brussels	100	oneway	istanbul	brussels	cairo - istanbul	solo	
+11	2005-12-14	8:30	british airways	335	return	brussels	egypt	cairo - uganda	solo	
+11	2006-02-12	20:30	british airways	335	return	nairobi	brussels	cairo - uganda	solo	
+12	2007-08-21	12:00	tap	0	return	brussel	lisbon	lisbon	duo	
+12	2007-08-30	12:00	tap	0	return	lisbon	brussel	lisbon	duo	
+13	2007-11-27	21:00	iberia	104	oneway	brussels	casablanca	morocco - ghana	solo	
+13	2008-01-31	11:15	royal air maroc	300	oneway	ouagadougou	brussels	morocco - ghana	solo	
+14	2008-08-20	17:00	air europa	0	return	brussels	madrid	oviedo	solo	
+14	2008-08-30	15:00	air europa	0	return	madrid	brussels	oviedo	solo	
+15	2008-10-08	18:00	eurolines	80	oneway	brussels	budapest	hungary - bulgaria	solo	
+15	2008-11-01	8:00	wizzair	148	oneway	sofia	chaleroi	hungary - bulgaria	solo	
+16	2009-07-21	12:00	eurostar	0	return	brussel	cambridge	cambridge	duo	
+16	2009-07-30	12:00	eurostar	0	return	cambridge	brussel	cambridge	duo	
+17	2009-12-09	17:50	iberia	390	return	brussel	mexico city	mexico - quito	solo	
+17	2009-12-13	17:00	aeromexico	140	return	mexico city	havana	mexico - quito	solo	
+17	2009-12-30	8:30	aeromexico	140	return	havana	cancun	mexico - quito	solo	
+17	2010-04-07	19:00	iberia	390	return	bogota	brussels	mexico - quito	solo	
+18	2010-05-04	17:20	wizzair	30	oneway	chaleroi	katowice	slovakia	solo	
+18	2010-05-21	16:45	ryanair	20	oneway	bratislava	brussel	slovakia	solo	
+18	2010-05-23	12:20	ryanair	22	return	brussel	bratislava	slovakia	duo	
+18	2010-05-29	16:55	wizzair	30	oneway	katowice	chaleroi	slovakia	duo	
+19	2010-11-21	20:35	british airways	288	return	brussels	cape town	cape town - zanzibar	solo	
+19	2011-01-16	19:50	british airways	288	return	dar es salaam	brussels	cape town - zanzibar	solo	
+20	2011-06-03	12:00	CAR	0	return	leuven	enschede	enschede	solo	
+20	2011-06-12	12:00	CAR	0	return	enschede	brussel	enschede	solo	
+21	2011-11-03	7:56	air france	395	return	brussels	lima	lima - rio	duo	
+21	2012-01-31	15:10	air france	395	return	rio de janeiro	brussels	lima - rio	duo	
+22	2012-05-19	12:30	pegasus	86	oneway	chaleroi	trabzon	georgia	solo	
+22	2012-05-31	13:05	pegasus	164	oneway	tbilisi	brussels	georgia	solo	
+23	2012-06-12	13:30	wizzair	30	oneway	chaleroi	bucarest	romania - crimea	solo	
+23	2012-06-27	8:00	wizzair	30	oneway	budapest	chaleroi	romania - crimea	solo	
+24	2012-08-21	13:45	pegasus	167	oneway	chaleroi	tehran	central asia	solo	
+24	2012-10-11	6:30	aeroflot	193	oneway	bishkek	moscow	central asia	duo	
+24	2012-10-13	22:40	aeroflot	193	oneway	moscow	brussels	central asia	duo	
+25	2013-03-19	8:15	china southern	386	return	brussel	jakarta	asia islands	solo	guangzhou
+25	2013-03-21	20:30	airasia	25	oneway	jakarta	makassar	asia islands	duo	
+25	2013-04-18	8:35	airasia	37	oneway	makassar	kuala lumpur	asia islands	solo	
+25	2013-04-19	14:45	airasia	142	oneway	kuala lumpur	tokyo	asia islands	solo	
+25	2013-04-30	17:15	jetstar asia	142	oneway	osaka	kuala lumpur	asia islands	solo	
+25	2013-05-02	6:45	airasia	32	oneway	kuala lumpur	bandar seri bewagan	asia islands	solo	
+25	2013-05-10	9:50	airasia	25	oneway	kuching	singapore	asia islands	duo	
+25	2013-05-12	0:20	cebu pacific	85	oneway	singapore	cebu	asia islands	duo	
+25	2013-05-27	18:25	airasia	50	return	manila	palawan	asia islands	duo	
+25	2013-06-01	11:00	airasia	50	return	palawan	manila	asia islands	duo	
+25	2013-06-03	18:55	china southern	386	return	manila	brussel	asia islands	duo	bejing
+26	2013-08-14	17:05	ryanair	35	oneway	chaleroi	wroclav	poland	duo	
+26	2013-08-19	20:15	wizzair	60	oneway	warsaw	chaleroi	poland	duo	
+27	2013-09-12	23:40	flix	10	oneway	brussels	paris	madagascar	solo	
+27	2013-09-12	10:45	klm	444	return	paris	antananarivo	madagascar	solo	
+27	2013-10-12	1:10	klm	444	return	antananarivo	paris	madagascar	solo	
+27	2013-10-13	17:00	flix	12	oneway	paris	brussels	madagascar	solo	
+28	2014-01-30	13:45	pegasus	142	return	chaleroi	dubai	gulf - sri lanka	solo	
+28	2014-02-15	10:55	etihad	142	return	muscat	cochin	gulf - sri lanka	solo	
+28	2014-03-05	12:00	spicejet	45	return	madurai	colombo	gulf - sri lanka	solo	
+28	2014-03-16	14:35	spicejet	45	return	colombo	madurai	gulf - sri lanka	solo	
+28	2014-03-19	4:25	etihad	142	return	cochin	doha	gulf - sri lanka	solo	
+28	2014-03-22	10:35	pegasus	142	return	doha	chaleroi	gulf - sri lanka	solo	
+29	2014-05-15	19:10	easyjet	36	return	brussel	berlin	berlin	solo	
+29	2014-05-20	8:30	easyjet	36	return	berlin	brussel	berlin	solo	
+30	2014-06-03	16:00	ryanair	27	oneway	chaleroi	zadar	croatia - greece	solo	
+30	2014-06-30	11:20	ryanair	43	oneway	thessaloniki	chaleroi	croatia - greece	duo	
+31	2014-08-24	10:00	CAR	70	return	leuven	copenhagen	denmark - norway	duo	
+31	2014-09-11	16:00	CAR	70	return	copenhagen	leuven	denmark - norway	duo	
+32	2014-10-12	9:50	klm	244	return	brussel	beijing	china	solo	
+32	2014-11-13	8:10	klm	244	return	shanghai	brussel	china	solo	
+33	2015-03-04	17:20	ryanair	21	return	chaleroi	rome	rome	duo	
+33	2015-03-08	10:15	ryanair	20	return	rome	chaleroi	rome	duo	
+34	2015-03-13	7:10	iberia	131	return	brussel	accra	togo - benin	solo	
+34	2015-04-01	18:05	iberia	131	return	accra	brussel	togo - benin	solo	
+35	2015-05-22	14:00	icelandair	115	return	brussels	reykjavik	around iceland	duo	
+35	2015-05-30	12:45	icelandair	115	return	reykjavik	brussels	around iceland	duo	
+36	2015-07-06	11:00	CAR	100	return	leuven	innsbruck	dolomites	duo	
+36	2015-07-19	17:00	CAR	100	return	vaduz	leuven	dolomites	duo	
+37	2015-08-09	15:10	ryanair	63	return	chaleroi	stockholm	sweden - norway	duo	
+37	2015-08-23	14:45	ryanair	63	return	stockholm	chaleroi	sweden - norway	duo	
+38	2015-12-04	10:50	ryanair	31	oneway	brussel	malaga	andalusia	duo	
+38	2015-12-09	22:55	ryanair	36	oneway	sevilla	brussel	andalusia	duo	
+39	2016-05-06	17:10	ryanair	37	return	chaleroi	edinborough	scotland	duo	
+39	2016-05-12	18:05	ryanair	37	return	edinborough	chaleroi	scotland	duo	
+40	2016-09-18	19:15	ukraine airlines	129	return	chaleroi	almaty	kazakhstan	solo	
+40	2016-09-29	12:55	ukraine airlines	129	return	astana	chaleroi	kazakhstan	solo	
+41	2016-10-06	18:25	kenya airways	236	return	brussels	johannesburg	south africa - lesotho	duo	
+41	2016-10-31	17:40	kenya airways	236	return	johannesburg	brussels	south africa - lesotho	duo	
+42	2017-03-17	11:55	united airlines	190	return	brussels	guate	belize - costa rica	solo	washington
+42	2017-04-19	13:10	united airlines	190	return	guate	brussels	belize - costa rica	solo	houston
+43	2017-06-27	7:00	ryanair	24	return	chaleroi	manchester	wales	duo	
+43	2017-07-03	21:30	ryanair	24	return	manchester	chaleroi	wales	duo	
+44	2017-08-14	15:20	belavia	188	return	chaleroi	almaty	central asia mountains	duo	
+44	2017-09-07	5:10	belavia	100	return	almaty	minsk	central asia mountains	solo	
+44	2017-09-11	14:45	belavia	88	return	minsk	chaleroi	central asia mountains	solo	
+45	2018-06-22	13:35	brussels airlines	61	oneway	brussel	porto	porto douro	duo	
+45	2018-06-27	18:35	ryanair	26	oneway	porto	brussel	porto douro	duo	
+46	2018-08-18	17:50	wizzair	48	oneway	chaleroi	skopje	accursed mountains - budapest	duo	
+46	2018-09-03	8:15	wizzair	47	oneway	budapest	brussel	accursed mountains - budapest	duo	
+47	2018-11-02	12:25	iberia	135	return	brussel	dakar	senegal - gambia	duo	
+47	2018-11-19	9:50	iberia	135	return	dakar	brussel	senegal - gambia	solo	
+48	2019-05-28	13:30	flix	5	oneway	brussel	paris	ecuador - peru	solo	
+48	2019-05-29	6:45	united airlines	272	return	paris	quito	ecuador - peru	solo	
+48	2019-07-10	7:45	united airlines	272	return	lima	brussel	ecuador - peru	duo	new york
+49	2019-09-28	9:50	ryanair	51.5	return	brussel	dublin	ireland	duo	
+49	2019-10-06	14:15	ryanair	51.5	return	dublin	brussel	ireland	duo	
+50	2019-10-15	18:35	nmbs - ICE	19	oneway	brussels	dusseldorf	atlas mountains	solo	
+50	2019-10-16	7:50	ryanair	42	oneway	dusseldorf	tanger	atlas mountains	solo	
+50	2019-10-29	15:10	ryanair	21.8	oneway	essaouira	chaleroi	atlas mountains	solo	
+51	2020-03-08	12:55	cathay	260	return	brussel	phuket	covid malaysia	solo	
+51	2020-03-26	14:00	qatar airways	0	return	kuala lumpur	paris	covid malaysia	solo	
+52	2020-06-22	10:00	CAR	100	return	leuven	mulhouse	switzerland	duo	
+52	2020-06-29	18:00	CAR	100	return	colmar	leuven	switzerland	duo	
+53	2020-07-20	10:00	CAR	100	return	leuven	rotenburg-am-tauber	mahlerweg	duo	
+53	2020-08-02	17:00	CAR	100	return	leipzig	leuven	mahlerweg	duo	
+54	2020-08-16	11:50	sas	110	return	brussel	reykjavik	landmannalaugar iceland	duo	
+54	2020-08-29	9:50	sas	110	return	reykjavik	brussel	landmannalaugar iceland	duo	
+55	2022-06-15	15:15	westjet	216	return	paris	calgary	rockies	duo	
+55	2022-06-15	2:45	flix	10	oneway	brussel	paris	rockies	duo	
+55	2022-07-15	12:30	westjet	216	return	calgary	paris	rockies	duo	
+55	2022-07-15	22:50	flix	13	oneway	paris	brussel	rockies	duo	
+56	2022-08-23	7:20	ryanair	55	oneway	brussel	amman	israel - jordan hiking	solo	
+56	2022-09-07	10:45	ryanair	47	oneway	tel aviv	sofia	israel - jordan hiking	solo	
+56	2022-09-14	12:20	ryanair	30	oneway	sofia	brussel	israel - jordan hiking	solo	
+57	2022-11-21	10:20	ryanair	27	return	chaleroi	paphos	cyprus	duo	
+57	2022-11-28	9:55	ryanair	27	return	paphos	chaleroi	cyprus	duo	
+58	2023-04-21	10:25	klm	201	return	brussel	new york	mexico - canada	solo	
+58	2023-04-25	7:00	aeromexico	147	oneway	new york	mexico city	mexico - canada	solo	
+58	2023-04-27	6:05	volaris	58	oneway	mexico city	chihuahua	mexico - canada	solo	
+58	2023-05-30	22:45	air canada	160	oneway	san francisco	quebec city	mexico - canada	solo	
+58	2023-06-13	11:08	klm	201	return	new york	brussel	mexico - canada	duo	
+59	2023-10-13	20:05	ryanair	37	oneway	brussel	pisa	tuscany	duo	
+59	2023-10-18	16:10	ryanair	22	oneway	pisa	brussel	tuscany	duo	
+60	2023-11-03	21:50	wizzair	43	oneway	brussel	budapest	saudi arabia	solo	
+60	2023-11-04	11:40	wizzair	37	oneway	budapest	riyaad	saudi arabia	solo	
+60	2023-11-25	22:55	ryanair	57	oneway	amman	chaleroi	saudi arabia	solo	
+61	2024-02-21	21:10	flix	15	oneway	brussel	paris	tasmania	solo	
+61	2024-02-22	11:20	xiamen	409	return	paris	sydney	tasmania	solo	xiamen
+61	2024-02-28	7:10	virgin australia	73	oneway	sydney	hobart	tasmania	solo	
+61	2024-03-13	6:30	virgin australia	56	oneway	launceston	melbourne	tasmania	solo	
+61	2024-03-17	6:00	xiamen	409	return	melbourne	paris	tasmania	solo	
+61	2024-03-17	12:35	flix	15	oneway	paris	brussels	tasmania	solo	
+62	2024-06-24	14:15	flix	11.5	oneway	brussels	paris	pyrenees	duo	
+62	2024-06-24	22:12	sncf	30.5	oneway	paris	lourdes	pyrenees	duo	
+62	2024-07-04	7:30	sncf	20.5	oneway	lourdes	paris	pyrenees	duo	
+62	2024-07-04	16:40	flix	12	oneway	paris	brussel	pyrenees	duo	
+63	2024-08-25	21:25	wizzair	22	return	chaleroi	cluj napoca	romania hiking	solo	
+63	2024-09-07	19:10	wizzair	22	return	cluj napoca	chaleroi	romania hiking	solo	
+64	2024-10-06	15:15	british airways	211	return	brussel	mumbai	himalayas	solo	
+64	2024-11-20	19:45	british airways	211	return	delhi	brussels	himalayas	solo	
+65	2025-03-29	13:05	ryanair	46	oneway	brussels	bari	puglia italy	duo	
+65	2025-04-05	13:00	ryanair	47	oneway	bari	brussels	puglia italy	duo	
+66	2025-05-21	18:55	air europa	301	return	brussels	quito	amazones	solo	
+66	2025-06-10	7:55	azul	104	oneway	manaus	sao paolo	amazones	solo	belem
+66	2025-06-13	13:10	gol	23	oneway	sao paolo	brasilia	amazones	solo	
+66	2025-06-26	9:45	air europa	301	return	salvador	brussels	amazones	solo	
+67	2025-08-07	13:15	pegasus	240	return	chaleroi	almaty	mongolia - china	duo	
+67	2025-09-07	7:40	thai air	356	return	beijing	brussels	mongolia - china	duo	
+68	2026-02-22	15:15	turkish airways	461	return	brussels	auckland	new zealand	duo	istanbul - hong kong
+68	2026-03-02	15:00	jetstar asia	96	return	auckland	queenstown	new zealand	duo	
+68	2026-03-21	19:20	jetstar asia	96	return	queenstown	auckland	new zealand	duo	
+68	2026-03-24	14:15	turkish airways	461	return	auckland	brussels	new zealand	duo	kuala lumpur
+69	2026-08-12	12:00	CAR	60	return	leuven	viena	slovenia	duo	
+69	2026-08-29	16:00	CAR	60	return	munich	leuven	slovenia	duo	
+70	2026-09-30	09:40	flix	10	oneway	brussels	paris	guyanas	solo	
+70	2026-10-01	09:00	air france	225	return	paris	cayenne	guyanas	solo	
+70	2026-11-17	16:00	air france	225	return	cayenne	paris	guyanas	solo	
+70	2026-11-18	23:40	flix	10	oneway	paris	brussels	guyanas	solo	

@@ -1,0 +1,17 @@
+---
+title: "Iceland, doing the loop by car"
+rank: 35
+duration: 8
+categories: "< 10 days"
+time: "spring, 2015"
+description: "Another one of these expensive countries that appeal to the imagination, with only a week to spare."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "around iceland"
+```
+
+{{< include _generate_trip_x.qmd >}}

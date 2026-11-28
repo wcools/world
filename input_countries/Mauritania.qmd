@@ -1,0 +1,17 @@
+---
+title: "Mauritania"
+rank: 35
+duration: 10
+categories: "africa north/west/central"
+description: "Desert... dirty desert... No wonder a highlight in this country is the train ride with the longest train in the world right through the desert, as would be the camel trek with visit to the oases. It is a very depressing but somewhat interesting country (DEC, 2007; 10 days; budget=9&euro;/day)."
+image: "_input_flags/Mauritania.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Mauritania"
+```
+
+{{< include _generate_country_x.qmd >}}

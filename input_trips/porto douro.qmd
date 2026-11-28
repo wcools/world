@@ -1,0 +1,17 @@
+---
+title: "Portugal, loop from Porto inland"
+rank: 45
+duration: 5
+categories: "< 10 days"
+time: "summer, 2018"
+description: "A short trip to visit Porto and do some hiking"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "porto douro"
+```
+
+{{< include _generate_trip_x.qmd >}}

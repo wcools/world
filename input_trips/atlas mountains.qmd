@@ -1,0 +1,17 @@
+---
+title: "Morocco, for hiking the McGoun"
+rank: 50
+duration: 13
+categories: "< 20 days"
+time: "autumn, 2019"
+description: "Make up for missed hiking opportunities."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "atlas mountains"
+```
+
+{{< include _generate_trip_x.qmd >}}

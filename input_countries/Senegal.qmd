@@ -1,0 +1,17 @@
+---
+title: "Senegal"
+rank: 36
+duration: 14
+categories: "africa north/west/central"
+description: "While the first visit was only on transit, I went back to this slightly more upmarket country with nice people (DEC, 2007; 4 days; & NOV, 2018; 10 days, budget=14&euro;/day). On transit I ended up stuck in peoples homes during Tabaski, interesting. "
+image: "_input_flags/Senegal.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Senegal"
+```
+
+{{< include _generate_country_x.qmd >}}

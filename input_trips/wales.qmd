@@ -1,0 +1,17 @@
+---
+title: "Wales and England; a short road trip from Liverpool"
+rank: 43
+duration: 6
+categories: "< 10 days"
+time: "summer, 2017"
+description: "A short trip to Wales and England, for hiking."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "wales"
+```
+
+{{< include _generate_trip_x.qmd >}}

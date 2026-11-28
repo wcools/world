@@ -1,0 +1,17 @@
+---
+title: "Eastern Europe cut short due to a stolen car in Poland"
+rank: 9
+duration: 3
+categories: "< 10 days"
+time: "summer, 2004"
+description: "Having bought a car for the purpose, I was off to cross the east of Europe towards Italy. Unfortunately our trip was cut short because my car got stolen."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "krakow"
+```
+
+{{< include _generate_trip_x.qmd >}}

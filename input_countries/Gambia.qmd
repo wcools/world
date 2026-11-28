@@ -1,0 +1,17 @@
+---
+title: "Gambia"
+rank: 106
+duration: 6
+categories: "africa north/west/central"
+description: "The smiling coast of Africa, how they promote themselves, is a place for birdwatchers and it was OK to hang out and interact with the people (NOV, 2018, 6 days)."
+image: "_input_flags/Gambia.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Gambia"
+```
+
+{{< include _generate_country_x.qmd >}}

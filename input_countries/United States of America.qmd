@@ -1,0 +1,17 @@
+---
+title: "United States of America"
+rank: 103
+duration: 49
+categories: "america north/central"
+description: "Aside from a few long layovers, a lucky hot day in New York for example, the US is about road tripping and national parks for hiking (MAR, 2017, 1 day & JUN, 2022, 18 days, road trip budget=70&euro;/day & 2023, 30 days, road trip budget=80&euro;/day)."
+image: "_input_flags/United_States_of_America.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "United States of America"
+```
+
+{{< include _generate_country_x.qmd >}}

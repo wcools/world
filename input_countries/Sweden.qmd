@@ -1,0 +1,17 @@
+---
+title: "Sweden"
+rank: 93
+duration: 9
+categories: "europe north/west"
+description: "Aside from its beautiful capital you may like the endless forests and numerous lakes, this countries offers many amenities to road trippers. (AUG, 2014 & 2015; 1 + 8 days; rock bottom road trip=30&euro;/day). "
+image: "_input_flags/Sweden.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Sweden"
+```
+
+{{< include _generate_country_x.qmd >}}

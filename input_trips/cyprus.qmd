@@ -1,0 +1,17 @@
+---
+title: "Cyprus, checking out north and south"
+rank: 57
+duration: 6
+categories: "< 10 days"
+time: "autumn, 2022"
+description: "A quick and short trip, just like taking a break"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "cyprus"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Poland"
+rank: 25
+duration: 12
+categories: "europe south/east"
+description: "Easy and cheap for a quick visit. The first time my car got stolen (AUG, 2004, 4 days), a second time I was in transit (JUN, 2010, 3 days) and finally I did a quick visit (AUG, 2013, 5 days). It is one of those countries that includes both west and east, interesting."
+image: "_input_flags/Poland.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Poland"
+```
+
+{{< include _generate_country_x.qmd >}}

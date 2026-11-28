@@ -1,0 +1,17 @@
+---
+title: "Austria"
+rank: 4
+duration: 16
+categories: "europe north/west"
+description: "The mountains provide a less spectacular and less costly alternative to the Swiss Alps. Some of the cities are quite nice, and Vienna is impressive."
+image: "_input_flags/Austria.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Austria"
+```
+
+{{< include _generate_country_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Central America, again; diving, Guate and San Jose"
+rank: 42
+duration: 39
+categories: "< 60 days"
+time: "spring, 2017"
+description: "Filling in some gaps, covering the atlantic part of central america."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "belize - costa rica"
+```
+
+{{< include _generate_trip_x.qmd >}}

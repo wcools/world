@@ -1,0 +1,17 @@
+---
+title: "Madagascar; the big island in africa with an asian touch"
+rank: 27
+duration: 31
+categories: "< 60 days"
+time: "autumn, 2013"
+description: "A month is not much time to cover this big slow paced country, but you can."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "madagascar"
+```
+
+{{< include _generate_trip_x.qmd >}}

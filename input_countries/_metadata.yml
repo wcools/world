@@ -1,0 +1,5 @@
+format:
+  html:
+    mainfont: "Orbitron"
+    fontsize: 20px
+    theme: [cosmo, ../styles.scss]

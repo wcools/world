@@ -1,0 +1,192 @@
+---
+title: my trips KML generator
+author: W. Cools
+date: last-modified
+
+execute:
+  echo: TRUE
+  message: FALSE
+  warning: FALSE
+
+params_kml:
+  show_code: FALSE
+  show_output: FALSE
+---
+
+
+```{r}
+#| output: false
+#| echo: false
+pckgs <- c('tidyverse','kableExtra')
+donotshow <- purrr::map(pckgs, require, character.only=TRUE)
+if (!exists("nms")) {
+  load('updater.RData')
+}
+
+# library(dplyr, warn.conflicts = FALSE)
+# library(purrr)
+# library(stringr)
+# library(glue)
+
+```
+
+The code generates a kml file to visualize places, treks and trips for use in Maps,  
+it includes coordinates in comma separated pairs and in whitespace separated sets for treks and trips.
+
+For the KML a start, stop and middle part is generated and at the end combined.  
+
+```{r}
+#| echo: !expr params_kml$show_code
+#| output: !expr params_kml$show_output
+
+# Helper: add coordinates from *_crd
+add_coords <- function(df, crd, lon = "longitude", lat = "latitude") {
+  df |> 
+    left_join(crd, by = intersect(names(df), names(crd))) |> 
+    mutate(coordinates = str_glue("{lon},{lat},0")) |> 
+    select(-all_of(c(lon, lat)))
+}
+
+# Process each dataset
+plc_x <- plc |> add_coords(plc_crd)
+
+trk_x <- trk |> 
+  add_coords(trk_crd) |> 
+  group_by(ISO3, country, place, time, party) |> 
+  summarise(coordinates = str_c(coordinates, collapse = " "), .groups = "drop")
+
+trp_x <- trp |> 
+  left_join(
+    trp_lne |> 
+      add_coords(plc_crd) |> 
+      group_by(trip_name) |> 
+      summarise(coordinates = str_c(coordinates, collapse = " "), .groups = "drop")
+  ) |> 
+  mutate(ISO3 = NA_character_, party = NA_character_) |> 
+  rename(country = trip_name, place = trip)
+
+# Combine and annotate
+dta <- bind_rows(
+  plc_x, trk_x, trp_x, 
+  .id = 'type'
+) |> 
+  mutate(
+    type = case_match(type, "1" ~ 'place', "2" ~ 'trek', "3" ~ 'trip'),
+    marker = case_match(
+      type + party,
+      "place" + "solo" ~ '#mrBlack',
+      "place" + "duo" ~ '#mrBlue', 
+      "place" + "other" ~ '#mrRed',
+      "trek" ~ '#line-424242-1200',
+      .default = '#mrBlack'
+    )
+  ) |> 
+  left_join(ctr |> select(ISO3, rank), by = "ISO3") |> 
+  group_by(country) |> 
+  mutate(id = row_number()) |> 
+  ungroup()
+
+dts <- dta |> mutate(type = if_else(place == "Qatar Desert Trip", 'area', type))
+
+# KML templates
+placemark_template <- function(row) {
+  coords <- pull(row, coordinates)
+  multiline_coords <- gsub(" ", "\n", coords)
+  
+  glue("
+    <Placemark>
+      <name>{row$place}</name>
+      <description>{row$description}</description>
+      <styleUrl>{row$marker}</styleUrl>
+      <ExtendedData>
+        <Data name='time'><value>{row$time}</value></Data>
+        <Data name='id'><value>{sprintf('%03d', row$rank)}{row$ISO3}.{row$id}</value></Data>
+      </ExtendedData>", .trim = FALSE)
+}
+
+# Generate Placemarks by type
+point_placemark <- \(row) glue("{placemark_template(row)}
+      <Point>
+        <coordinates>{coords}</coordinates>
+      </Point>
+    </Placemark>", .envir = row)
+
+area_placemark <- \(row) glue("{placemark_template(row)}
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>{multiline_coords}</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>", .envir = row)
+
+line_placemark <- \(row) glue("{placemark_template(row)}
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>{multiline_coords}</coordinates>
+      </LineString>
+    </Placemark>", .envir = row)
+
+# Note: for lines/trips, id='type' as in original (adjust if needed)
+line_placemark <- \(row) glue("{placemark_template(row) |> str_replace(\"id.*</Data>\", \"<Data name='id'><value>type</value></Data>\")}
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>{multiline_coords}</coordinates>
+      </LineString>
+    </Placemark>", .envir = row)
+
+marksKML <- dts |> 
+  rowwise() |> 
+    mutate(
+      placemark = case_match(
+        type,
+        "place" ~ point_placemark(cur_data()),
+        "area" ~ area_placemark(cur_data()),
+        c("trek", "trip") ~ line_placemark(cur_data())
+      )
+    ) |> 
+  pull(placemark) |> 
+  str_c(collapse = "\n") 
+
+# KML header/footer (unchanged, but could factor styles if repeated use)
+startKML <- str_glue("<?xml version='1.0' encoding='UTF-8'?>
+<kml xmlns='http://www.opengis.net/kml/2.2'>
+  <Document>
+    <name>My World</name>
+    <description>Keeping track of all the places that I visited.</description>
+    <!-- Styles unchanged -->
+    {include your full styles here}
+    <LookAt id='start'>
+      <longitude>49</longitude>
+      <latitude>14</latitude>
+      <altitude>0</altitude>
+      <range>12000000</range>
+      <heading>0</heading>
+      <gx:altitudeMode>absolute</gx:altitudeMode>
+    </LookAt>
+    <Folder>
+      <name>myWorld.kml</name>
+") 
+
+stopKML <- "  
+    </Folder>
+  </Document>
+</kml>"
+
+myMap <- paste(startKML, marksKML, stopKML, sep = "\n")
+
+writeLines(myMap, "_output/My World.kml", useBytes = TRUE)
+```
+
+The different styles considered are:
+
+```{}
+Style id='icon-1739-000000-nodesc-normal'	mrBlack
+Style id='icon-1739-ff0000-nodesc-normal'	mrRed
+Style id='icon-1739-0000ff-nodesc-normal'	mrBlue
+Style id='line-424242-1200-highlight'		
+Style id='poly-424242-1200-76-normal'
+Style id='poly-424242-1200-76-highlight'
+```

@@ -1,0 +1,17 @@
+---
+title: "Oman"
+rank: 86
+duration: 10
+categories: "asia west"
+description: "If you like hiking barren mountains, get here (FEB, 2014; 10 days; rock bottom=3&euro;/day). The cities are kinda boring like much of the Gulf. The people are really hospitable but do not invite you in their home with their women running around. The hiking in Oman is superb."
+image: "_input_flags/Oman.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Oman"
+```
+
+{{< include _generate_country_x.qmd >}}

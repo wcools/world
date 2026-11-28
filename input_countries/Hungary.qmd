@@ -1,0 +1,17 @@
+---
+title: "Hungary"
+rank: 41
+duration: 8
+categories: "europe south/east"
+description: "I liked it here (OCT, 2008; 7 days; budget=20&euro;/day), but aside from beautiful Budapest there is not so much in terms of tourist attractions. Budapest was worth a second visit (SEP 2018; 1 day)."
+image: "_input_flags/Hungary.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Hungary"
+```
+
+{{< include _generate_country_x.qmd >}}

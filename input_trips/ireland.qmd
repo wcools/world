@@ -1,0 +1,17 @@
+---
+title: "Ireland, just a short road trip"
+rank: 49
+duration: 8
+categories: "< 10 days"
+time: "autumn, 2019"
+description: "A short road trip and a bit of hiking just to be out. "
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "ireland"
+```
+
+{{< include _generate_trip_x.qmd >}}

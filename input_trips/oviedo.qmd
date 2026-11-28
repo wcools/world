@@ -1,0 +1,17 @@
+---
+title: "Spain, city trips linked to my congress talk in Oviedo"
+rank: 14
+duration: 7
+categories: "< 10 days"
+time: "summer, 2008"
+description: "For a congress I had to be in Oviedo, so the perfect time to have a taste of Spain."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "oviedo"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Slovenia"
+rank: 116
+duration: 7
+categories: "europe south/east"
+description: "A fine country for hiking, quick and not too far. (AUG, 2026, 7 days, 30&euro;/day)"
+image: "_input_flags/Slovenia.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Slovenia"
+```
+
+{{< include _generate_country_x.qmd >}}

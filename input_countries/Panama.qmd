@@ -1,0 +1,17 @@
+---
+title: "Panama"
+rank: 54
+duration: 7
+categories: "america north/central"
+description: "Panama was a country to get through, not to spent too much time because I think it is boring (MAR, 2010; 7 days; budget=14&euro;/day). Maybe one day the Darien gets more safe and cheap to travel to. I loved the San Blas island experience."
+image: "_input_flags/Panama.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Panama"
+```
+
+{{< include _generate_country_x.qmd >}}

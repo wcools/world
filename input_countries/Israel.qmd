@@ -1,0 +1,17 @@
+---
+title: "Israel"
+rank: 109
+duration: 9
+categories: "asia west"
+description: "Jerusalem, it is one of those places that you have to visit, eventually. There was also the desert and the West Bank (AUG, 2022, 9 days, budget=25&euro;/day)"
+image: "_input_flags/Israel.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Israel"
+```
+
+{{< include _generate_country_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Spain"
+rank: 40
+duration: 15
+categories: "europe south/east"
+description: "A brief visit here (AUG, 2008; 7 days) was part of work going to a congress on statistics. The tourist part before and after was refreshing. And Andalusia (DEC, 2015; 5 days) just confirmed that Spain is a nice place to visit. We also enjoyed the Basque area and a glimpse of Pyrenees (JUL, 2024; 3 days)"
+image: "_input_flags/Spain.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Spain"
+```
+
+{{< include _generate_country_x.qmd >}}

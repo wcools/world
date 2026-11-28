@@ -1,0 +1,2019 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.25">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Listing – Tripn</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-707d8167ce6003fca903bfe2be84ab7f.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-e18a805943ccbfccc1b25da11c92b93f.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-rank','listing-title','listing-time','listing-duration','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-title-sort'] }],
+      page: 30,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-title","listing-author"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<meta property="og:title" content="Listing – Tripn">
+<meta property="og:site_name" content="Tripn">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Tripn</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./summary.html"> 
+<span class="menu-text">Summary</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./country.html"> 
+<span class="menu-text">Countries</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./trip.html" aria-current="page"> 
+<span class="menu-text">Trips</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(70)</span></div><div class="category" data-category="JTNDJTIwMTAlMjBkYXlz">&lt; 10 days <span class="quarto-category-count">(21)</span></div><div class="category" data-category="JTNDJTIwMjAlMjBkYXlz">&lt; 20 days <span class="quarto-category-count">(16)</span></div><div class="category" data-category="JTNDJTIwMzAlMjBkYXlz">&lt; 30 days <span class="quarto-category-count">(13)</span></div><div class="category" data-category="JTNDJTIwNjAlMjBkYXlz">&lt; 60 days <span class="quarto-category-count">(13)</span></div><div class="category" data-category="JTNFJTNEJTIwNjAlMjBkYXlz">&gt;= 60 days <span class="quarto-category-count">(7)</span></div></div></div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Listing</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+
+
+
+
+<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-rank" data-direction="asc">
+        id
+      </option>
+      <option value="listing-duration" data-direction="asc">
+        days
+      </option>
+      <option value="listing-title-sort" data-direction="asc">
+        trip
+      </option>
+    </select>
+  </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+
+<th>
+<a class="sort" data-sort="listing-rank" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">id</a>
+</th>
+
+<th>
+<a class="sort" data-sort="listing-title-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">trip</a>
+</th>
+
+<th>
+timing
+</th>
+
+<th>
+<a class="sort" data-sort="listing-duration" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">days</a>
+</th>
+
+<th>
+categories
+</th>
+
+</tr>
+</thead>
+<tbody class="list">
+
+<tr data-index="0" data-categories="JTNFJTNEJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668720" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Southern Asia, linking up earlier trips" data-listing-filename-sort="south asia.qmd">
+<td>
+<span class="listing-rank">8</span>
+</td>
+<td>
+<a href="./input_trips/south asia.html" class="title listing-title">Southern Asia, linking up earlier trips</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2002</span>
+</td>
+<td>
+<span class="listing-duration">120</span>
+</td>
+<td>
+<span class="listing-categories">&gt;= 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="JTNFJTNEJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668732" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Central America; Mexico City to Quito" data-listing-filename-sort="mexico - quito.qmd">
+<td>
+<span class="listing-rank">17</span>
+</td>
+<td>
+<a href="./input_trips/mexico - quito.html" class="title listing-title">Central America; Mexico City to Quito</a>
+</td>
+<td>
+<span class="listing-time">winter, 2009-10</span>
+</td>
+<td>
+<span class="listing-duration">110</span>
+</td>
+<td>
+<span class="listing-categories">&gt;= 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="JTNFJTNEJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668719" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="South East Asia, the loop, first time on my own" data-listing-filename-sort="south east asia.qmd">
+<td>
+<span class="listing-rank">7</span>
+</td>
+<td>
+<a href="./input_trips/south east asia.html" class="title listing-title">South East Asia, the loop, first time on my own</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2001</span>
+</td>
+<td>
+<span class="listing-duration">96</span>
+</td>
+<td>
+<span class="listing-categories">&gt;= 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-categories="JTNFJTNEJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668736" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="South America; Lima to Rio through Patagonia" data-listing-filename-sort="lima - rio.qmd">
+<td>
+<span class="listing-rank">21</span>
+</td>
+<td>
+<a href="./input_trips/lima - rio.html" class="title listing-title">South America; Lima to Rio through Patagonia</a>
+</td>
+<td>
+<span class="listing-time">winter, 2011-12</span>
+</td>
+<td>
+<span class="listing-duration">87</span>
+</td>
+<td>
+<span class="listing-categories">&gt;= 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="4" data-categories="JTNFJTNEJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668741" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Eastern South East Asia; visiting the islands" data-listing-filename-sort="asia islands.qmd">
+<td>
+<span class="listing-rank">25</span>
+</td>
+<td>
+<a href="./input_trips/asia islands.html" class="title listing-title">Eastern South East Asia; visiting the islands</a>
+</td>
+<td>
+<span class="listing-time">spring, 2013</span>
+</td>
+<td>
+<span class="listing-duration">76</span>
+</td>
+<td>
+<span class="listing-categories">&gt;= 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="5" data-categories="JTNFJTNEJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668725" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Through West Africa; Casabalance to Accra" data-listing-filename-sort="morocco - ghana.qmd">
+<td>
+<span class="listing-rank">13</span>
+</td>
+<td>
+<a href="./input_trips/morocco - ghana.html" class="title listing-title">Through West Africa; Casabalance to Accra</a>
+</td>
+<td>
+<span class="listing-time">winter, 2007-08</span>
+</td>
+<td>
+<span class="listing-duration">65</span>
+</td>
+<td>
+<span class="listing-categories">&gt;= 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="6" data-categories="JTNFJTNEJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668723" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Through East Africa; Cairo to Kampala" data-listing-filename-sort="cairo - uganda.qmd">
+<td>
+<span class="listing-rank">11</span>
+</td>
+<td>
+<a href="./input_trips/cairo - uganda.html" class="title listing-title">Through East Africa; Cairo to Kampala</a>
+</td>
+<td>
+<span class="listing-time">winter, 2005-06</span>
+</td>
+<td>
+<span class="listing-duration">60</span>
+</td>
+<td>
+<span class="listing-categories">&gt;= 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="7" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668734" data-listing-reading-time-sort="1" data-listing-word-count-sort="9" data-listing-title-sort="Southern Africa; Cape Town to Zanzibar" data-listing-filename-sort="cape town - zanzibar.qmd">
+<td>
+<span class="listing-rank">19</span>
+</td>
+<td>
+<a href="./input_trips/cape town - zanzibar.html" class="title listing-title">Southern Africa; Cape Town to Zanzibar</a>
+</td>
+<td>
+<span class="listing-time">winter, 2010-11</span>
+</td>
+<td>
+<span class="listing-duration">55</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="8" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668739" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Central Asia; Tehran to Bishkek and stop in Moscow" data-listing-filename-sort="central asia.qmd">
+<td>
+<span class="listing-rank">24</span>
+</td>
+<td>
+<a href="./input_trips/central asia.html" class="title listing-title">Central Asia; Tehran to Bishkek and stop in Moscow</a>
+</td>
+<td>
+<span class="listing-time">summer, 2012</span>
+</td>
+<td>
+<span class="listing-duration">54</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="9" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668778" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Linking Mexico and US, south-west and north-east" data-listing-filename-sort="mexico - canada.qmd">
+<td>
+<span class="listing-rank">58</span>
+</td>
+<td>
+<a href="./input_trips/mexico - canada.html" class="title listing-title">Linking Mexico and US, south-west and north-east</a>
+</td>
+<td>
+<span class="listing-time">spring, 2023</span>
+</td>
+<td>
+<span class="listing-duration">53</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="10" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668744" data-listing-reading-time-sort="1" data-listing-word-count-sort="9" data-listing-title-sort="The Gulf to South Asia; from Dubai to Sri Lanka" data-listing-filename-sort="gulf - sri lanka.qmd">
+<td>
+<span class="listing-rank">28</span>
+</td>
+<td>
+<a href="./input_trips/gulf - sri lanka.html" class="title listing-title">The Gulf to South Asia; from Dubai to Sri Lanka</a>
+</td>
+<td>
+<span class="listing-time">winter, 2014</span>
+</td>
+<td>
+<span class="listing-duration">51</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="11" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668794" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="The Guianas and Amazones loop." data-listing-filename-sort="guianas.qmd">
+<td>
+<span class="listing-rank">70</span>
+</td>
+<td>
+<a href="./input_trips/guianas.html" class="title listing-title">The Guianas and Amazones loop.</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2026</span>
+</td>
+<td>
+<span class="listing-duration">47</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="12" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668785" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="The Manaslu circuit, but not without some India." data-listing-filename-sort="himalayas.qmd">
+<td>
+<span class="listing-rank">64</span>
+</td>
+<td>
+<a href="./input_trips/himalayas.html" class="title listing-title">The Manaslu circuit, but not without some India.</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2024</span>
+</td>
+<td>
+<span class="listing-duration">46</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="13" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668768" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Peru and Ecuador, from Cajas to Huayhuash" data-listing-filename-sort="ecuador - peru.qmd">
+<td>
+<span class="listing-rank">48</span>
+</td>
+<td>
+<a href="./input_trips/ecuador - peru.html" class="title listing-title">Peru and Ecuador, from Cajas to Huayhuash</a>
+</td>
+<td>
+<span class="listing-time">summer, 2019</span>
+</td>
+<td>
+<span class="listing-duration">40</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="14" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668760" data-listing-reading-time-sort="1" data-listing-word-count-sort="9" data-listing-title-sort="Central America, again; diving, Guate and San Jose" data-listing-filename-sort="belize - costa rica.qmd">
+<td>
+<span class="listing-rank">42</span>
+</td>
+<td>
+<a href="./input_trips/belize - costa rica.html" class="title listing-title">Central America, again; diving, Guate and San Jose</a>
+</td>
+<td>
+<span class="listing-time">spring, 2017</span>
+</td>
+<td>
+<span class="listing-duration">39</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="15" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668789" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Amazon crossing; Quito to Salvador" data-listing-filename-sort="amazones.qmd">
+<td>
+<span class="listing-rank">66</span>
+</td>
+<td>
+<a href="./input_trips/amazones.html" class="title listing-title">Amazon crossing; Quito to Salvador</a>
+</td>
+<td>
+<span class="listing-time">spring, 2025</span>
+</td>
+<td>
+<span class="listing-duration">34</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="16" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668750" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="China, covering 12000 km" data-listing-filename-sort="china.qmd">
+<td>
+<span class="listing-rank">32</span>
+</td>
+<td>
+<a href="./input_trips/china.html" class="title listing-title">China, covering 12000 km</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2014</span>
+</td>
+<td>
+<span class="listing-duration">31</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="17" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668743" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Madagascar; the big island in africa with an asian touch" data-listing-filename-sort="madagascar.qmd">
+<td>
+<span class="listing-rank">27</span>
+</td>
+<td>
+<a href="./input_trips/madagascar.html" class="title listing-title">Madagascar; the big island in africa with an asian touch</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2013</span>
+</td>
+<td>
+<span class="listing-duration">31</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="18" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668790" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Through Mongolia; Almaty to Beijing and Xi'An" data-listing-filename-sort="mongolia - china.qmd">
+<td>
+<span class="listing-rank">67</span>
+</td>
+<td>
+<a href="./input_trips/mongolia - china.html" class="title listing-title">Through Mongolia; Almaty to Beijing and Xi’An</a>
+</td>
+<td>
+<span class="listing-time">summer, 2025</span>
+</td>
+<td>
+<span class="listing-duration">30</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="19" data-categories="JTNDJTIwNjAlMjBkYXlz" data-listing-file-modified-sort="1795345668774" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Rockies, cutting through US and Canada" data-listing-filename-sort="rockies.qmd">
+<td>
+<span class="listing-rank">55</span>
+</td>
+<td>
+<a href="./input_trips/rockies.html" class="title listing-title">Rockies, cutting through US and Canada</a>
+</td>
+<td>
+<span class="listing-time">spring, 2022</span>
+</td>
+<td>
+<span class="listing-duration">30</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 60 days</span>
+</td>
+
+</tr>
+
+<tr data-index="20" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668763" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Central Asia, and Belarus; hiking Tajikistan" data-listing-filename-sort="central asia mountains.qmd">
+<td>
+<span class="listing-rank">44</span>
+</td>
+<td>
+<a href="./input_trips/central asia mountains.html" class="title listing-title">Central Asia, and Belarus; hiking Tajikistan</a>
+</td>
+<td>
+<span class="listing-time">summer, 2017</span>
+</td>
+<td>
+<span class="listing-duration">28</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="21" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668716" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Java and Bali, a cheap and exotic first trip far away" data-listing-filename-sort="java - bali.qmd">
+<td>
+<span class="listing-rank">4</span>
+</td>
+<td>
+<a href="./input_trips/java - bali.html" class="title listing-title">Java and Bali, a cheap and exotic first trip far away</a>
+</td>
+<td>
+<span class="listing-time">autumn, 1998</span>
+</td>
+<td>
+<span class="listing-duration">28</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="22" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668715" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="West and Central Turkey, moving away from Europe" data-listing-filename-sort="turkey.qmd">
+<td>
+<span class="listing-rank">3</span>
+</td>
+<td>
+<a href="./input_trips/turkey.html" class="title listing-title">West and Central Turkey, moving away from Europe</a>
+</td>
+<td>
+<span class="listing-time">autumn, 1995</span>
+</td>
+<td>
+<span class="listing-duration">28</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="23" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668747" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Balkan, west; from Zadar to Thesaloniki" data-listing-filename-sort="croatia - greece.qmd">
+<td>
+<span class="listing-rank">30</span>
+</td>
+<td>
+<a href="./input_trips/croatia - greece.html" class="title listing-title">Balkan, west; from Zadar to Thesaloniki</a>
+</td>
+<td>
+<span class="listing-time">summer, 2014</span>
+</td>
+<td>
+<span class="listing-duration">27</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="24" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668791" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Road trippin through New Zealand" data-listing-filename-sort="new zealand.qmd">
+<td>
+<span class="listing-rank">68</span>
+</td>
+<td>
+<a href="./input_trips/new zealand.html" class="title listing-title">Road trippin through New Zealand</a>
+</td>
+<td>
+<span class="listing-time">spring, 2026</span>
+</td>
+<td>
+<span class="listing-duration">27</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="25" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668722" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Middle East; famous Cairo to Istanbul, extending the link" data-listing-filename-sort="cairo - istanbul.qmd">
+<td>
+<span class="listing-rank">10</span>
+</td>
+<td>
+<a href="./input_trips/cairo - istanbul.html" class="title listing-title">Middle East; famous Cairo to Istanbul, extending the link</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2004</span>
+</td>
+<td>
+<span class="listing-duration">26</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="26" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668728" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Balkan, east; from Budapest to Sofia" data-listing-filename-sort="hungary - bulgaria.qmd">
+<td>
+<span class="listing-rank">15</span>
+</td>
+<td>
+<a href="./input_trips/hungary - bulgaria.html" class="title listing-title">Balkan, east; from Budapest to Sofia</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2008</span>
+</td>
+<td>
+<span class="listing-duration">25</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="27" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668782" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="The other side; Australian cities, Tasmanian wanderer." data-listing-filename-sort="tasmania.qmd">
+<td>
+<span class="listing-rank">61</span>
+</td>
+<td>
+<a href="./input_trips/tasmania.html" class="title listing-title">The other side; Australian cities, Tasmanian wanderer.</a>
+</td>
+<td>
+<span class="listing-time">spring, 2024</span>
+</td>
+<td>
+<span class="listing-duration">25</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="28" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668775" data-listing-reading-time-sort="1" data-listing-word-count-sort="9" data-listing-title-sort="Israel, a hike in Jordan and one in Bulgaria" data-listing-filename-sort="israel - jordan hiking.qmd">
+<td>
+<span class="listing-rank">56</span>
+</td>
+<td>
+<a href="./input_trips/israel - jordan hiking.html" class="title listing-title">Israel, a hike in Jordan and one in Bulgaria</a>
+</td>
+<td>
+<span class="listing-time">summer, 2022</span>
+</td>
+<td>
+<span class="listing-duration">22</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="29" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668733" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Eastern Europe, north; Bratislava to Kiev" data-listing-filename-sort="slovakia - ukraine.qmd">
+<td>
+<span class="listing-rank">18</span>
+</td>
+<td>
+<a href="./input_trips/slovakia - ukraine.html" class="title listing-title">Eastern Europe, north; Bratislava to Kiev</a>
+</td>
+<td>
+<span class="listing-time">spring, 2010</span>
+</td>
+<td>
+<span class="listing-duration">22</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="30" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668759" data-listing-reading-time-sort="1" data-listing-word-count-sort="9" data-listing-title-sort="Southern Africa, again; including Lesotho and eSwatini" data-listing-filename-sort="south africa - lesotho.qmd">
+<td>
+<span class="listing-rank">41</span>
+</td>
+<td>
+<a href="./input_trips/south africa - lesotho.html" class="title listing-title">Southern Africa, again; including Lesotho and eSwatini</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2016</span>
+</td>
+<td>
+<span class="listing-duration">22</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="31" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668713" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="mainland Greece, a cheap destination to fit a student" data-listing-filename-sort="greece.qmd">
+<td>
+<span class="listing-rank">2</span>
+</td>
+<td>
+<a href="./input_trips/greece.html" class="title listing-title">mainland Greece, a cheap destination to fit a student</a>
+</td>
+<td>
+<span class="listing-time">autumn, 1994</span>
+</td>
+<td>
+<span class="listing-duration">21</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="32" data-categories="JTNDJTIwMzAlMjBkYXlz" data-listing-file-modified-sort="1795345668781" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Saudi Arabia, finishing up in Jordan" data-listing-filename-sort="saudi arabia.qmd">
+<td>
+<span class="listing-rank">60</span>
+</td>
+<td>
+<a href="./input_trips/saudi arabia.html" class="title listing-title">Saudi Arabia, finishing up in Jordan</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2023</span>
+</td>
+<td>
+<span class="listing-duration">21</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 30 days</span>
+</td>
+
+</tr>
+
+<tr data-index="33" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668752" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="West Africa, again; just Togo and Benin" data-listing-filename-sort="togo - benin.qmd">
+<td>
+<span class="listing-rank">34</span>
+</td>
+<td>
+<a href="./input_trips/togo - benin.html" class="title listing-title">West Africa, again; just Togo and Benin</a>
+</td>
+<td>
+<span class="listing-time">spring, 2015</span>
+</td>
+<td>
+<span class="listing-duration">19</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="34" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668771" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="A big trip turned short, Covid-19" data-listing-filename-sort="covid malaysia.qmd">
+<td>
+<span class="listing-rank">51</span>
+</td>
+<td>
+<a href="./input_trips/covid malaysia.html" class="title listing-title">A big trip turned short, Covid-19</a>
+</td>
+<td>
+<span class="listing-time">spring, 2020</span>
+</td>
+<td>
+<span class="listing-duration">18</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="35" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668747" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Scandinavia, west; road trip to Norway" data-listing-filename-sort="denmark - norway.qmd">
+<td>
+<span class="listing-rank">31</span>
+</td>
+<td>
+<a href="./input_trips/denmark - norway.html" class="title listing-title">Scandinavia, west; road trip to Norway</a>
+</td>
+<td>
+<span class="listing-time">summer, 2014</span>
+</td>
+<td>
+<span class="listing-duration">18</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="36" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668792" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Slovenia and some friends" data-listing-filename-sort="slovenia.qmd">
+<td>
+<span class="listing-rank">69</span>
+</td>
+<td>
+<a href="./input_trips/slovenia.html" class="title listing-title">Slovenia and some friends</a>
+</td>
+<td>
+<span class="listing-time">summer, 2026</span>
+</td>
+<td>
+<span class="listing-duration">18</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="37" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668767" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Senegal and Gambia, a short stay in West Africa" data-listing-filename-sort="senegal - gambia.qmd">
+<td>
+<span class="listing-rank">47</span>
+</td>
+<td>
+<a href="./input_trips/senegal - gambia.html" class="title listing-title">Senegal and Gambia, a short stay in West Africa</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2018</span>
+</td>
+<td>
+<span class="listing-duration">16</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="38" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668766" data-listing-reading-time-sort="1" data-listing-word-count-sort="9" data-listing-title-sort="Balkan, cross country hiking the accursed mountains" data-listing-filename-sort="accursed mountains - budapest.qmd">
+<td>
+<span class="listing-rank">46</span>
+</td>
+<td>
+<a href="./input_trips/accursed mountains - budapest.html" class="title listing-title">Balkan, cross country hiking the accursed mountains</a>
+</td>
+<td>
+<span class="listing-time">summer, 2018</span>
+</td>
+<td>
+<span class="listing-duration">15</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="39" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668737" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Georgia, a short trip, cheap flight, lovely place" data-listing-filename-sort="georgia.qmd">
+<td>
+<span class="listing-rank">22</span>
+</td>
+<td>
+<a href="./input_trips/georgia.html" class="title listing-title">Georgia, a short trip, cheap flight, lovely place</a>
+</td>
+<td>
+<span class="listing-time">spring, 2012</span>
+</td>
+<td>
+<span class="listing-duration">15</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="40" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668739" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Eastern Europe, north again; Bucarest to Crimea" data-listing-filename-sort="romania - crimea.qmd">
+<td>
+<span class="listing-rank">23</span>
+</td>
+<td>
+<a href="./input_trips/romania - crimea.html" class="title listing-title">Eastern Europe, north again; Bucarest to Crimea</a>
+</td>
+<td>
+<span class="listing-time">summer, 2012</span>
+</td>
+<td>
+<span class="listing-duration">15</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="41" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668770" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Morocco, for hiking the McGoun" data-listing-filename-sort="atlas mountains.qmd">
+<td>
+<span class="listing-rank">50</span>
+</td>
+<td>
+<a href="./input_trips/atlas mountains.html" class="title listing-title">Morocco, for hiking the McGoun</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2019</span>
+</td>
+<td>
+<span class="listing-duration">13</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="42" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668755" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Dolomites, Italy, another road trip" data-listing-filename-sort="dolomites.qmd">
+<td>
+<span class="listing-rank">36</span>
+</td>
+<td>
+<a href="./input_trips/dolomites.html" class="title listing-title">Dolomites, Italy, another road trip</a>
+</td>
+<td>
+<span class="listing-time">summer, 2015</span>
+</td>
+<td>
+<span class="listing-duration">13</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="43" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668709" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="south of France, a first step into traveling independently" data-listing-filename-sort="france.qmd">
+<td>
+<span class="listing-rank">1</span>
+</td>
+<td>
+<a href="./input_trips/france.html" class="title listing-title">south of France, a first step into traveling independently</a>
+</td>
+<td>
+<span class="listing-time">summer, 1993</span>
+</td>
+<td>
+<span class="listing-duration">13</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="44" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668784" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Hiking Romanian mountains, and a visit of nearby cities." data-listing-filename-sort="romania hiking.qmd">
+<td>
+<span class="listing-rank">63</span>
+</td>
+<td>
+<a href="./input_trips/romania hiking.html" class="title listing-title">Hiking Romanian mountains, and a visit of nearby cities.</a>
+</td>
+<td>
+<span class="listing-time">summer, 2024</span>
+</td>
+<td>
+<span class="listing-duration">13</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="45" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668755" data-listing-reading-time-sort="1" data-listing-word-count-sort="8" data-listing-title-sort="Scandinavia, north; Lofoten and Sweden" data-listing-filename-sort="sweden - norway.qmd">
+<td>
+<span class="listing-rank">37</span>
+</td>
+<td>
+<a href="./input_trips/sweden - norway.html" class="title listing-title">Scandinavia, north; Lofoten and Sweden</a>
+</td>
+<td>
+<span class="listing-time">summer, 2015</span>
+</td>
+<td>
+<span class="listing-duration">13</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="46" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668773" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Iceland again, now about hiking" data-listing-filename-sort="landmannalaugar iceland.qmd">
+<td>
+<span class="listing-rank">54</span>
+</td>
+<td>
+<a href="./input_trips/landmannalaugar iceland.html" class="title listing-title">Iceland again, now about hiking</a>
+</td>
+<td>
+<span class="listing-time">summer, 2020</span>
+</td>
+<td>
+<span class="listing-duration">12</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="47" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668773" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Czechia and East Germany Mahlerweg" data-listing-filename-sort="malerweg czech.qmd">
+<td>
+<span class="listing-rank">53</span>
+</td>
+<td>
+<a href="./input_trips/malerweg czech.html" class="title listing-title">Czechia and East Germany Mahlerweg</a>
+</td>
+<td>
+<span class="listing-time">summer, 2021</span>
+</td>
+<td>
+<span class="listing-duration">12</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="48" data-categories="JTNDJTIwMjAlMjBkYXlz" data-listing-file-modified-sort="1795345668783" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Hiking the Pyrenees, and a visit of Basque country." data-listing-filename-sort="pyrenees.qmd">
+<td>
+<span class="listing-rank">62</span>
+</td>
+<td>
+<a href="./input_trips/pyrenees.html" class="title listing-title">Hiking the Pyrenees, and a visit of Basque country.</a>
+</td>
+<td>
+<span class="listing-time">summer, 2024</span>
+</td>
+<td>
+<span class="listing-duration">11</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 20 days</span>
+</td>
+
+</tr>
+
+<tr data-index="49" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668723" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Portugal, city trip linked to my congress" data-listing-filename-sort="lisbon.qmd">
+<td>
+<span class="listing-rank">12</span>
+</td>
+<td>
+<a href="./input_trips/lisbon.html" class="title listing-title">Portugal, city trip linked to my congress</a>
+</td>
+<td>
+<span class="listing-time">summer, 2007</span>
+</td>
+<td>
+<span class="listing-duration">9</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="50" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668754" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Iceland, doing the loop by car" data-listing-filename-sort="around iceland.qmd">
+<td>
+<span class="listing-rank">35</span>
+</td>
+<td>
+<a href="./input_trips/around iceland.html" class="title listing-title">Iceland, doing the loop by car</a>
+</td>
+<td>
+<span class="listing-time">spring, 2015</span>
+</td>
+<td>
+<span class="listing-duration">8</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="51" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668770" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Ireland, just a short road trip" data-listing-filename-sort="ireland.qmd">
+<td>
+<span class="listing-rank">49</span>
+</td>
+<td>
+<a href="./input_trips/ireland.html" class="title listing-title">Ireland, just a short road trip</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2019</span>
+</td>
+<td>
+<span class="listing-duration">8</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="52" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668758" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Kazakhstan, a short trip Almaty to Astana" data-listing-filename-sort="kazakhstan.qmd">
+<td>
+<span class="listing-rank">40</span>
+</td>
+<td>
+<a href="./input_trips/kazakhstan.html" class="title listing-title">Kazakhstan, a short trip Almaty to Astana</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2016</span>
+</td>
+<td>
+<span class="listing-duration">8</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="53" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668735" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Netherlands, city trip linked to a working visit" data-listing-filename-sort="enschede.qmd">
+<td>
+<span class="listing-rank">20</span>
+</td>
+<td>
+<a href="./input_trips/enschede.html" class="title listing-title">Netherlands, city trip linked to a working visit</a>
+</td>
+<td>
+<span class="listing-time">summer, 2011</span>
+</td>
+<td>
+<span class="listing-duration">7</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="54" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668726" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Spain, city trips linked to my congress talk in Oviedo" data-listing-filename-sort="oviedo.qmd">
+<td>
+<span class="listing-rank">14</span>
+</td>
+<td>
+<a href="./input_trips/oviedo.html" class="title listing-title">Spain, city trips linked to my congress talk in Oviedo</a>
+</td>
+<td>
+<span class="listing-time">summer, 2008</span>
+</td>
+<td>
+<span class="listing-duration">7</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="55" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668787" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Italy, short visit Amalfi and Puglia" data-listing-filename-sort="puglia italy.qmd">
+<td>
+<span class="listing-rank">65</span>
+</td>
+<td>
+<a href="./input_trips/puglia italy.html" class="title listing-title">Italy, short visit Amalfi and Puglia</a>
+</td>
+<td>
+<span class="listing-time">spring, 2025</span>
+</td>
+<td>
+<span class="listing-duration">7</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="56" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668772" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Switzerland, hikes and road trip" data-listing-filename-sort="switzerland.qmd">
+<td>
+<span class="listing-rank">52</span>
+</td>
+<td>
+<a href="./input_trips/switzerland.html" class="title listing-title">Switzerland, hikes and road trip</a>
+</td>
+<td>
+<span class="listing-time">summer, 2020</span>
+</td>
+<td>
+<span class="listing-duration">7</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="57" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668776" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Cyprus, checking out north and south" data-listing-filename-sort="cyprus.qmd">
+<td>
+<span class="listing-rank">57</span>
+</td>
+<td>
+<a href="./input_trips/cyprus.html" class="title listing-title">Cyprus, checking out north and south</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2022</span>
+</td>
+<td>
+<span class="listing-duration">6</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="58" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668756" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Scotland, a short road trip from Edinbrough" data-listing-filename-sort="scotland.qmd">
+<td>
+<span class="listing-rank">39</span>
+</td>
+<td>
+<a href="./input_trips/scotland.html" class="title listing-title">Scotland, a short road trip from Edinbrough</a>
+</td>
+<td>
+<span class="listing-time">spring, 2016</span>
+</td>
+<td>
+<span class="listing-duration">6</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="59" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668762" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Wales and England; a short road trip from Liverpool" data-listing-filename-sort="wales.qmd">
+<td>
+<span class="listing-rank">43</span>
+</td>
+<td>
+<a href="./input_trips/wales.html" class="title listing-title">Wales and England; a short road trip from Liverpool</a>
+</td>
+<td>
+<span class="listing-time">summer, 2017</span>
+</td>
+<td>
+<span class="listing-duration">6</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="60" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668756" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Spain, Andalusia; a short visit with many tapas" data-listing-filename-sort="andalusia.qmd">
+<td>
+<span class="listing-rank">38</span>
+</td>
+<td>
+<a href="./input_trips/andalusia.html" class="title listing-title">Spain, Andalusia; a short visit with many tapas</a>
+</td>
+<td>
+<span class="listing-time">winter, 2015</span>
+</td>
+<td>
+<span class="listing-duration">5</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="61" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668746" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Berlin, city trip" data-listing-filename-sort="berlin.qmd">
+<td>
+<span class="listing-rank">29</span>
+</td>
+<td>
+<a href="./input_trips/berlin.html" class="title listing-title">Berlin, city trip</a>
+</td>
+<td>
+<span class="listing-time">summer, 2014</span>
+</td>
+<td>
+<span class="listing-duration">5</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="62" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668742" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Poland; a few cities and hiking the tatras" data-listing-filename-sort="poland hiking.qmd">
+<td>
+<span class="listing-rank">26</span>
+</td>
+<td>
+<a href="./input_trips/poland hiking.html" class="title listing-title">Poland; a few cities and hiking the tatras</a>
+</td>
+<td>
+<span class="listing-time">summer, 2013</span>
+</td>
+<td>
+<span class="listing-duration">5</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="63" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668765" data-listing-reading-time-sort="1" data-listing-word-count-sort="7" data-listing-title-sort="Portugal, loop from Porto inland" data-listing-filename-sort="porto douro.qmd">
+<td>
+<span class="listing-rank">45</span>
+</td>
+<td>
+<a href="./input_trips/porto douro.html" class="title listing-title">Portugal, loop from Porto inland</a>
+</td>
+<td>
+<span class="listing-time">summer, 2018</span>
+</td>
+<td>
+<span class="listing-duration">5</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="64" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668779" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Italy, short visit Tuscany and San Marino" data-listing-filename-sort="tuscany.qmd">
+<td>
+<span class="listing-rank">59</span>
+</td>
+<td>
+<a href="./input_trips/tuscany.html" class="title listing-title">Italy, short visit Tuscany and San Marino</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2023</span>
+</td>
+<td>
+<span class="listing-duration">5</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="65" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668751" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Rome, city trip" data-listing-filename-sort="rome.qmd">
+<td>
+<span class="listing-rank">33</span>
+</td>
+<td>
+<a href="./input_trips/rome.html" class="title listing-title">Rome, city trip</a>
+</td>
+<td>
+<span class="listing-time">spring, 2015</span>
+</td>
+<td>
+<span class="listing-duration">4</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="66" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668717" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Amsterdam, a typical visit" data-listing-filename-sort="amsterdam.qmd">
+<td>
+<span class="listing-rank">5</span>
+</td>
+<td>
+<a href="./input_trips/amsterdam.html" class="title listing-title">Amsterdam, a typical visit</a>
+</td>
+<td>
+<span class="listing-time">spring, 1999</span>
+</td>
+<td>
+<span class="listing-duration">3</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="67" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668730" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="England, a few days congress" data-listing-filename-sort="cambridge.qmd">
+<td>
+<span class="listing-rank">16</span>
+</td>
+<td>
+<a href="./input_trips/cambridge.html" class="title listing-title">England, a few days congress</a>
+</td>
+<td>
+<span class="listing-time">summer, 2009</span>
+</td>
+<td>
+<span class="listing-duration">3</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="68" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668718" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Czech Republic, Praque, road trip, so little time" data-listing-filename-sort="czechia.qmd">
+<td>
+<span class="listing-rank">6</span>
+</td>
+<td>
+<a href="./input_trips/czechia.html" class="title listing-title">Czech Republic, Praque, road trip, so little time</a>
+</td>
+<td>
+<span class="listing-time">autumn, 2000</span>
+</td>
+<td>
+<span class="listing-duration">3</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+<tr data-index="69" data-categories="JTNDJTIwMTAlMjBkYXlz" data-listing-file-modified-sort="1795345668721" data-listing-reading-time-sort="1" data-listing-word-count-sort="6" data-listing-title-sort="Eastern Europe cut short due to a stolen car in Poland" data-listing-filename-sort="krakow.qmd">
+<td>
+<span class="listing-rank">9</span>
+</td>
+<td>
+<a href="./input_trips/krakow.html" class="title listing-title">Eastern Europe cut short due to a stolen car in Poland</a>
+</td>
+<td>
+<span class="listing-time">summer, 2004</span>
+</td>
+<td>
+<span class="listing-duration">3</span>
+</td>
+<td>
+<span class="listing-categories">&lt; 10 days</span>
+</td>
+
+</tr>
+
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+<nav id="listing-pagination" class="listing-pagination" aria-label="Page Navigation">
+  <ul class="pagination"></ul>
+</nav>
+</div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/wcools\.quarto\.pub\/my-world");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Makes you wander</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

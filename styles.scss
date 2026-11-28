@@ -1,0 +1,96 @@
+/*-- scss:defaults --*/
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=TeX+Gyre+Adventor:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+/* Colors */
+$primary: #282826;
+$secondary: #039;
+
+$theme-darkish: #333331;
+$theme-lightgray: #ddc;
+$theme-gray: #998;
+$theme-blue: #039;
+$theme-orange: #F60;
+
+$body-bg: $theme-darkish;
+$body-color: lighten($theme-gray,20%);
+$link-color: $theme-lightgray;
+$code-color: darken($theme-darkish, 60%);
+$code-bg: darken($theme-gray, 20%);
+
+/* Fonts */
+$font-family-sans-serif: "TeX Gyre Adventor", Roboto, -apple-system, "system-ui",
+  "Segoe UI", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji",
+  "Segoe UI Emoji", "Segoe UI Symbol";
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+
+body.no-title-block #title-block-header {
+  display: none !important;
+}
+
+.cell code {
+  color: $theme-orange;
+  font-size: smaller;
+}
+
+p code {
+  background-color: $code-bg !important;
+  color: $code-color !important;
+  border-radius: 4px;
+}
+
+.custom-box {
+  font-size: 0.9em;
+  color: $code-color;
+  background-color: $code-bg;
+  border: 2px solid lighten($code-bg, 10%);
+  padding: 10px;
+  border-radius: 5px;
+
+  display: block;     // or keep block and add width: 100%;
+  width: 100%;        // optional if parent is the limiting width
+  box-sizing: border-box; // avoids overflow with padding/border
+}
+
+/* Title + nav flex layout */
+.flex-title-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.flex-title-nav h2 {
+  margin: 0;
+  flex-shrink: 0;
+  font-size: 1.2rem;
+}
+
+.flex-title-nav .nav-right {
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+.flex-title-nav .nav-right small,
+.flex-title-nav .nav-right .nav-inline,
+.flex-title-nav .nav-right a {
+  display: inline;
+}
+
+.table > :not(caption) >*>* {
+  font-size: .75em
+}
+
+#quarto-margin-sidebar > *:first-child,
+#quarto-margin > .quarto-listing-categories {
+  padding-top: 9rem;  /* Tune to match left panel offset */
+  margin-top: 1rem;
+}
+
+#quarto-margin-sidebar .quarto-listing-category {
+  font-size: 0.80em;  /* Or 12px, 0.8rem, etc. */
+}

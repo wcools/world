@@ -1,0 +1,17 @@
+---
+title: "south of France, a first step into traveling independently"
+rank: 1
+duration: 13
+categories: "< 20 days"
+time: "summer, 1993"
+description: "The first trip on my own, together with my girlfriend. Ok, we did not do much."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "france"
+```
+
+{{< include _generate_trip_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "The other side; Australian cities, Tasmanian wanderer."
+rank: 61
+duration: 25
+categories: "< 30 days"
+time: "spring, 2024"
+description: "Originally to do the Overland Trek, the main focus shifted to visiting the 2 most important cities and get a taste of Tasmania."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "tasmania"
+```
+
+{{< include _generate_trip_x.qmd >}}

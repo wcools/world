@@ -1,0 +1,1843 @@
+ISO3	place	trip_name
+FRA	Nice	france
+MCO	Monaco	france
+FRA	Nice	france
+FRA	Cannes	france
+FRA	Nice	france
+GRC	Athens	greece
+GRC	Delfi	greece
+GRC	Itea	greece
+GRC	Athens	greece
+GRC	Naflion	greece
+GRC	Tolo	greece
+GRC	Naflion	greece
+GRC	Epidavros Theatre	greece
+GRC	Naflion	greece
+GRC	Mykene	greece
+GRC	Mavromati	greece
+GRC	Methoni	greece
+GRC	Sparta	greece
+GRC	Olimpia	greece
+GRC	Athens	greece
+TUR	Istanbul	turkey
+TUR	Canakkale	turkey
+TUR	Pergamon	turkey
+TUR	Selcuk	turkey
+TUR	Ephesus	turkey
+TUR	Guzelcamli	turkey
+TUR	Karakasu (Aphrodisias)	turkey
+TUR	Pamukkale	turkey
+TUR	Antalya	turkey
+TUR	Aspendos Theatre	turkey
+TUR	Thermessos	turkey
+TUR	Olympos	turkey
+TUR	Antalya	turkey
+TUR	Manavgat	turkey
+TUR	Nevsehir	turkey
+TUR	Goreme	turkey
+TUR	Ilhara Gorge	turkey
+TUR	Underground Cities	turkey
+TUR	Uchisar	turkey
+TUR	Avanos	turkey
+TUR	Malatya	turkey
+TUR	Nemrut Dagi	turkey
+TUR	Antalya	turkey
+IDN	Jakarta	java and bali
+IDN	Yogyakarta	java - bali
+IDN	Borobudur	java - bali
+IDN	Yogyakarta	java - bali
+IDN	Candi Sukuk	java - bali
+IDN	Probolinggo	java - bali
+IDN	Mount Bromo	java - bali
+IDN	Probolinggo	java - bali
+IDN	Banyuwangi	java - bali
+IDN	Kawah Ijen	java - bali
+IDN	Banyuwangi	java - bali
+IDN	Denpasar	java - bali
+IDN	Ubud	java - bali
+IDN	Kediri	java - bali
+IDN	Tanah Lot	java - bali
+IDN	Klungkung	java - bali
+IDN	Padangbai	java - bali
+IDN	Bratan Lake	java - bali
+IDN	Lovina Beach	java - bali
+IDN	Banyuwangi	java - bali
+IDN	Alas Purwo NP	java - bali
+IDN	Banyuwangi	java - bali
+IDN	Dieng Plateau	java - bali
+IDN	Sumenep	java - bali
+IDN	Pamekasan	java - bali
+IDN	Pangandaran	java - bali
+IDN	Bogor	java - bali
+CZE	Prague	czechia
+CZE	Kutna Hora	czechia
+MYS	Kuala Lumpur	south east asia
+MYS	Melaka	south east asia
+IDN	Dumai	south east asia
+IDN	Bukittinggi	south east asia
+IDN	Lake Maninjau	south east asia
+IDN	Parapat	south east asia
+IDN	Lake Toba	south east asia
+IDN	Berestagi	south east asia
+IDN	Ketambe (Leusser NP)	south east asia
+IDN	Medan	south east asia
+MYS	Georgetown	south east asia
+THA	Bangkok	south east asia
+THA	Sukothai	south east asia
+THA	Chiang Mai	south east asia
+THA	Mae Hong Son	south east asia
+THA	Chiang Rai	south east asia
+THA	Chiang Saen	south east asia
+THA	Golden Triangle	south east asia
+LAO	Huay Xai	south east asia
+LAO	Luang Nam Tha	south east asia
+LAO	Muang Sing	south east asia
+LAO	Mong Noi	south east asia
+LAO	Vang Vieng	south east asia
+LAO	Luang Prabang	south east asia
+LAO	Vientianne	south east asia
+LAO	Si Pan Don	south east asia
+LAO	Bolaven	south east asia
+LAO	Ban Nape	south east asia
+VNM	Hanoi	south east asia
+VNM	Cat Ba Islands	south east asia
+VNM	Hanoi	south east asia
+VNM	Sapa	south east asia
+VNM	Hue	south east asia
+VNM	Hoi An	south east asia
+VNM	Nha Trang	south east asia
+VNM	Dalat	south east asia
+VNM	Saigon	south east asia
+VNM	Mekong Delta	south east asia
+VNM	Cau Dai	south east asia
+KHM	Phnom Penh	south east asia
+KHM	Sihanoukville	south east asia
+KHM	Phnom Penh	south east asia
+KHM	Siem Reap	south east asia
+KHM	Angkor	south east asia
+KHM	Siem Reap	south east asia
+KHM	Battambang	south east asia
+THA	Bangkok	south east asia
+TUR	Istanbul	south asia
+TUR	Urfa	south asia
+TUR	Harran	south asia
+TUR	Urfa	south asia
+TUR	Dyarbakir	south asia
+TUR	Mardin	south asia
+TUR	Dyarbakir	south asia
+TUR	Dogubayazit	south asia
+IRN	Tabriz	south asia
+IRN	Tehran	south asia
+IRN	Yazd	south asia
+IRN	Tehran	south asia
+IRN	Esfahan	south asia
+IRN	Shiraz	south asia
+IRN	Persepolis	south asia
+IRN	Shiraz	south asia
+IRN	Bam	south asia
+IRN	Kerman	south asia
+IRN	Sirch	south asia
+IRN	Zahedan	south asia
+IRN	Taftan	south asia
+PAK	Quetta	south asia
+PAK	Lahore	south asia
+PAK	Rawalpindi	south asia
+PAK	Islamabad	south asia
+PAK	Peshawar	south asia
+PAK	Gilgit	south asia
+PAK	Minapin	south asia
+PAK	Karimabad	south asia
+PAK	Lahore	south asia
+IND	Amritsar	south asia
+IND	Delhi	south asia
+IND	Jodhpur	south asia
+IND	Pushkar	south asia
+IND	Jaisailmer	south asia
+IND	Agra (Taj Mahal)	south asia
+IND	Varanasi	south asia
+NPL	Sanauli	south asia
+NPL	Chitwan NP	south asia
+NPL	Pokhara	south asia
+NPL	Chitwan NP	south asia
+NPL	Kathmandu	south asia
+NPL	Bhaktapur	south asia
+NPL	Patan	south asia
+IND	Darjeeling	south asia
+IND	3 day hike	south asia
+IND	Kolkata	south asia
+IND	Puri	south asia
+IND	Kolkata	south asia
+BGD	Dhaka	south asia
+BGD	Chittagong	south asia
+BGD	Rangamati	south asia
+BGD	Mongla	south asia
+IND	Kolkata	south asia
+MMR	Yangon	south asia
+MMR	Bagan	south asia
+MMR	Pakkoku	south asia
+MMR	Pyin-Oo-Lwin	south asia
+MMR	Hsipaw	south asia
+MMR	Mandalay	south asia
+MMR	Nyaung Shwe (Inle Lake)	south asia
+MMR	Taunggi	south asia
+MMR	Bago	south asia
+MMR	Thaton	south asia
+MMR	Hpa An	south asia
+MMR	Bago	south asia
+MMR	Yangon	south asia
+POL	Krakow	krakow
+POL	Auswitsch	krakow
+EGY	Cairo (Giseh pyramids)	cairo - istanbul
+EGY	Luxor	cairo - istanbul
+EGY	Dahab	cairo - istanbul
+JOR	Aqaba	cairo - istanbul
+JOR	Wadi Rum	cairo - istanbul
+JOR	Petra	cairo - istanbul
+JOR	Al Karak	cairo - istanbul
+JOR	Amman	cairo - istanbul
+JOR	Dead Sea	cairo - istanbul
+JOR	Jerash	cairo - istanbul
+SYR	Damascus	cairo - istanbul
+SYR	Homs	cairo - istanbul
+SYR	Crac de Chevaliers	cairo - istanbul
+SYR	Hamah	cairo - istanbul
+SYR	Palmyra	cairo - istanbul
+SYR	Deir Es Zur	cairo - istanbul
+SYR	Aleppo	cairo - istanbul
+SYR	Serjilla (Dead Cities)	cairo - istanbul
+SYR	Aleppo	cairo - istanbul
+TUR	Istanbul	cairo - istanbul
+EGY	Cairo (Giseh pyramids)	cairo - uganda
+EGY	Aswan	cairo - uganda
+EGY	Abu Simbel	cairo - uganda
+SDN	Wadi Halfa	cairo - uganda
+SDN	Khartoum	cairo - uganda
+SDN	Omdurman	cairo - uganda
+SDN	Gedaref	cairo - uganda
+ETH	Metema	cairo - uganda
+ETH	Gondar	cairo - uganda
+ETH	Debre Birhan Selassie	cairo - uganda
+ETH	Gondar Castle	cairo - uganda
+ETH	Debark	cairo - uganda
+ETH	Gondar	cairo - uganda
+ETH	Lalibela	cairo - uganda
+ETH	Dese	cairo - uganda
+ETH	Addis Ababa	cairo - uganda
+ETH	Arba Minch	cairo - uganda
+ETH	Khonso	cairo - uganda
+ETH	Jinka	cairo - uganda
+ETH	Khonso	cairo - uganda
+ETH	Yabelo	cairo - uganda
+KEN	Moyale	cairo - uganda
+KEN	Wajir	cairo - uganda
+KEN	Garissa	cairo - uganda
+KEN	Nairobi	cairo - uganda
+KEN	Naivasha	cairo - uganda
+KEN	Masai Mara	cairo - uganda
+KEN	Nakuru	cairo - uganda
+KEN	Malaba	cairo - uganda
+UGA	Kampala	cairo - uganda
+UGA	Jinja	cairo - uganda
+UGA	Kampala	cairo - uganda
+UGA	Masindi	cairo - uganda
+UGA	Murchison Falls NP	cairo - uganda
+UGA	Kampala	cairo - uganda
+UGA	Ssese Islands	cairo - uganda
+UGA	Kabale	cairo - uganda
+UGA	Kisoro	cairo - uganda
+UGA	Mahinga	cairo - uganda
+UGA	Kisoro	cairo - uganda
+UGA	Kabale	cairo - uganda
+UGA	Kampala	cairo - uganda
+KEN	Nairobi	cairo - uganda
+KEN	Isiolo	cairo - uganda
+KEN	Nairobi	cairo - uganda
+MAR	Casablanca	morocco - ghana
+MAR	Rabat	morocco - ghana
+MAR	Fes	morocco - ghana
+MAR	Marrakesh	morocco - ghana
+MAR	Essaouira	morocco - ghana
+MAR	Ouarzazate	morocco - ghana
+MAR	Taroudant	morocco - ghana
+MAR	Tiznit	morocco - ghana
+MAR	Tafraoute	morocco - ghana
+MAR	Tiznit	morocco - ghana
+MAR	Dakhla	morocco - ghana
+MRT	Nouadibou	morocco - ghana
+MRT	Atar	morocco - ghana
+MRT	Cinguetti	morocco - ghana
+MRT	Nouakchott	morocco - ghana
+SEN	St. Louis	morocco - ghana
+SEN	Touba	morocco - ghana
+SEN	Kaolack	morocco - ghana
+SEN	Tambacounda	morocco - ghana
+MLI	Kayes	morocco - ghana
+MLI	Bamako	morocco - ghana
+MLI	Sevare	morocco - ghana
+MLI	Mopti	morocco - ghana
+MLI	Kouriome	morocco - ghana
+MLI	Timbuktu	morocco - ghana
+MLI	Bandiagara	morocco - ghana
+MLI	Dogon Valley	morocco - ghana
+BFA	Ouahigouya	morocco - ghana
+BFA	Ouagadougou	morocco - ghana
+BFA	Bobo-Dioulasso	morocco - ghana
+BFA	Banfora	morocco - ghana
+BFA	Tengrela	morocco - ghana
+BFA	Banfora	morocco - ghana
+BFA	Bobo-Dioulasso	morocco - ghana
+BFA	Ouagadougou	morocco - ghana
+BFA	Po	morocco - ghana
+GHA	Tamale	morocco - ghana
+GHA	Larabanga	morocco - ghana
+GHA	Mole NP	morocco - ghana
+GHA	Larabanga	morocco - ghana
+GHA	Kumasi	morocco - ghana
+GHA	Princess Town	morocco - ghana
+GHA	Cape Coast	morocco - ghana
+GHA	Kakum NP	morocco - ghana
+GHA	Kokrobitey	morocco - ghana
+GHA	Accra	morocco - ghana
+GHA	Hohoe	morocco - ghana
+GHA	Wii waterfall	morocco - ghana
+GHA	Akosombo	morocco - ghana
+GHA	Yeyi	morocco - ghana
+GHA	Tamale	morocco - ghana
+GHA	Bolgatanga	morocco - ghana
+GHA	Tongo	morocco - ghana
+GHA	Bolgatanga	morocco - ghana
+BFA	Ouagadougou	morocco - ghana
+ESP	Madrid	spain congress
+ESP	Barcelona	spain congress
+ESP	Oviedo	spain congress
+HUN	Budapest	hungary - bulgaria
+HUN	Eger	hungary - bulgaria
+HUN	Pecs	hungary - bulgaria
+HUN	Szeged	hungary - bulgaria
+SRB	Subotica	hungary - bulgaria
+SRB	Novi Sad	hungary - bulgaria
+SRB	Belgrade	hungary - bulgaria
+BIH	Sarajevo	hungary - bulgaria
+SRB	Belgrade	hungary - bulgaria
+SRB	Nis	hungary - bulgaria
+BGR	Sofia	hungary - bulgaria
+BGR	Plovdiv	hungary - bulgaria
+BGR	Veliko Tarnuvo	hungary - bulgaria
+BGR	Rila Monastery	hungary - bulgaria
+BGR	Sofia	hungary - bulgaria
+BGR	Bansko	hungary - bulgaria
+BGR	Sofia	hungary - bulgaria
+MKD	Skopje	hungary - bulgaria
+KOS	Pristina	hungary - bulgaria
+KOS	Prizren	hungary - bulgaria
+KOS	Pristina	hungary - bulgaria
+MKD	Skopje	hungary - bulgaria
+BGR	Sofia	hungary - bulgaria
+MEX	Mexico City	mexico - quito
+MEX	Taxco	mexico - quito
+MEX	Grutas de Cacahuamilpa	mexico - quito
+MEX	Cuernavaca	mexico - quito
+MEX	Mexico City	mexico - quito
+CUB	Havana	mexico - quito
+CUB	Vinales	mexico - quito
+CUB	Trinidad	mexico - quito
+CUB	Sanctu Spiritu	mexico - quito
+CUB	Santiago de Cuba	mexico - quito
+CUB	Baracoa	mexico - quito
+CUB	Santiago de Cuba	mexico - quito
+CUB	Santa Clara	mexico - quito
+CUB	Remedios	mexico - quito
+CUB	Trinidad	mexico - quito
+CUB	Havana	mexico - quito
+MEX	Cancun	mexico - quito
+MEX	Valladolid	mexico - quito
+MEX	Chitzen Itza	mexico - quito
+MEX	Valladolid	mexico - quito
+MEX	Merida	mexico - quito
+MEX	Cenotes Cuzama	mexico - quito
+MEX	Merida	mexico - quito
+MEX	Campeche	mexico - quito
+MEX	Palenque	mexico - quito
+MEX	Yaxchilan	mexico - quito
+MEX	Bonampak	mexico - quito
+MEX	Palenque	mexico - quito
+MEX	San Cristobal	mexico - quito
+MEX	Sumidero Canyon	mexico - quito
+GTM	Xela	mexico - quito
+GTM	Panajachel	mexico - quito
+GTM	San Pedro La Laguna	mexico - quito
+GTM	Antigua	mexico - quito
+GTM	Guate	mexico - quito
+GTM	Chichicastenango	mexico - quito
+GTM	Santa Cruz de Quiche	mexico - quito
+GTM	Nebaj	mexico - quito
+GTM	Coban	mexico - quito
+GTM	Lanquin	mexico - quito
+GTM	Semuc Champey	mexico - quito
+GTM	Poptun	mexico - quito
+GTM	El Remate	mexico - quito
+GTM	Flores	mexico - quito
+GTM	Tikal	mexico - quito
+GTM	Flores	mexico - quito
+GTM	Poptun	mexico - quito
+GTM	Rio Dulce	mexico - quito
+GTM	Livingston	mexico - quito
+HND	San Pedro Sula	mexico - quito
+HND	Comayagua	mexico - quito
+HND	La Esperanza	mexico - quito
+HND	Gracias	mexico - quito
+SLV	La Palma	mexico - quito
+SLV	Suchitoto	mexico - quito
+SLV	Tacuba	mexico - quito
+SLV	Juayua	mexico - quito
+SLV	San Salvador	mexico - quito
+SLV	Alegria	mexico - quito
+SLV	San Miguel	mexico - quito
+SLV	Perquin	mexico - quito
+SLV	El Mozote	mexico - quito
+SLV	San Miguel	mexico - quito
+HND	Choluteca	mexico - quito
+NIC	Leon	mexico - quito
+NIC	Matagalpa	mexico - quito
+NIC	Granada	mexico - quito
+NIC	Rivas	mexico - quito
+NIC	Isla de Omotepe	mexico - quito
+NIC	Rivas	mexico - quito
+NIC	Laguna De Apoyo	mexico - quito
+NIC	Managua	mexico - quito
+NIC	Bleufields	mexico - quito
+NIC	Laguna Las Perlas	mexico - quito
+NIC	Bleufields	mexico - quito
+NIC	San Carlos	mexico - quito
+NIC	El Castillo de La Concepcion	mexico - quito
+NIC	San Carlos	mexico - quito
+CRI	Upala	mexico - quito
+CRI	Monteverde	mexico - quito
+CRI	San Jose	mexico - quito
+CRI	Puerto Chimenez	mexico - quito
+CRI	Corcovado National Park	mexico - quito
+CRI	Puerto Chimenez	mexico - quito
+PAN	David	mexico - quito
+PAN	Boquete (Sendero Los Quetzales)	mexico - quito
+PAN	David	mexico - quito
+PAN	Santa Fe	mexico - quito
+PAN	Panama City	mexico - quito
+PAN	Carti (San Blas Islands)	mexico - quito
+COL	Capurgana	mexico - quito
+COL	Cartagena	mexico - quito
+COL	Taganga	mexico - quito
+COL	San Gil	mexico - quito
+COL	Medellin	mexico - quito
+COL	El Retiro	mexico - quito
+COL	Medellin	mexico - quito
+ECU	Tulcan	mexico - quito
+ECU	Otavalo	mexico - quito
+ECU	Quito	mexico - quito
+ECU	Tena	mexico - quito
+ECU	Tena Rafting	mexico - quito
+ECU	Tena	mexico - quito
+ECU	Quito	mexico - quito
+ECU	Tulcan	mexico - quito
+COL	San Agustin	mexico - quito
+COL	Bogota	mexico - quito
+UKR	Lviv	slovakia - ukraine
+UKR	Kiev	slovakia - ukraine
+UKR	Odesa	slovakia - ukraine
+MDA	Chisinau	slovakia - ukraine
+MDA	Trebujeni (Orheiul Vechi)	slovakia - ukraine
+MDA	Chisinau	slovakia - ukraine
+MDA	Tiraspol	slovakia - ukraine
+UKR	Odesa	slovakia - ukraine
+UKR	Kamianets-Podilskyi	slovakia - ukraine
+UKR	Uzgorod	slovakia - ukraine
+SVK	Trencin	slovakia - ukraine
+CZE	Olomouc	slovakia - ukraine
+SVK	Bratislava	slovakia - ukraine
+AUT	Vienna	slovakia - ukraine
+SVK	Bratislava	slovakia - ukraine
+SVK	Trencin	slovakia - ukraine
+SVK	Levoca	slovakia - ukraine
+SVK	Spisske Podhradie	slovakia - ukraine
+SVK	Slovensky Raj	slovakia - ukraine
+SVK	Kezmarok	slovakia - ukraine
+POL	Zakopane (High Tatras)	slovakia - ukraine
+POL	Krakow	slovakia - ukraine
+POL	Wieliczka	slovakia - ukraine
+POL	Krakow	slovakia - ukraine
+ZAF	Cape Town	cape town - zanzibar
+ZAF	Stellenbosch	cape town - zanzibar
+ZAF	Cape Town	cape town - zanzibar
+NAM	Windhoek	cape town - zanzibar
+NAM	Keetmanshoop	cape town - zanzibar
+NAM	Luderitz	cape town - zanzibar
+NAM	Helmeringshausen	cape town - zanzibar
+NAM	Maltahohe	cape town - zanzibar
+NAM	Solitaire	cape town - zanzibar
+NAM	Sesriem	cape town - zanzibar
+NAM	Sossusvlei	cape town - zanzibar
+NAM	Swakopmund	cape town - zanzibar
+NAM	Hentiesbaai	cape town - zanzibar
+NAM	Cape Cross	cape town - zanzibar
+NAM	Opuwo	cape town - zanzibar
+NAM	Outjo	cape town - zanzibar
+NAM	Etosha NP	cape town - zanzibar
+NAM	Otjiwarango	cape town - zanzibar
+NAM	Ondangwa	cape town - zanzibar
+NAM	Rundu	cape town - zanzibar
+NAM	Katima Mulilo	cape town - zanzibar
+ZWE	Livingston (Victoria Falls)	cape town - zanzibar
+ZWE	Bulawayo	cape town - zanzibar
+ZWE	Harare	cape town - zanzibar
+ZWE	Marondera	cape town - zanzibar
+ZWE	Harare	cape town - zanzibar
+ZMB	Lusaka	cape town - zanzibar
+ZMB	Kitwe	cape town - zanzibar
+ZMB	Chingola	cape town - zanzibar
+ZMB	Kitwe	cape town - zanzibar
+ZMB	Kapiri Mposhi	cape town - zanzibar
+ZMB	Serenje	cape town - zanzibar
+ZMB	Mutinondo reserve	cape town - zanzibar
+ZMB	Isoka	cape town - zanzibar
+ZMB	Muyombe	cape town - zanzibar
+ZMB	Chama	cape town - zanzibar
+ZMB	Lundazi	cape town - zanzibar
+ZMB	Chipata	cape town - zanzibar
+MWI	Lilongwe	cape town - zanzibar
+MWI	Monkey Bay	cape town - zanzibar
+MWI	Cape Mc Clear	cape town - zanzibar
+MWI	Mzuzu	cape town - zanzibar
+MWI	Nkhata Bay	cape town - zanzibar
+TZA	Mbeya	cape town - zanzibar
+TZA	Iringa	cape town - zanzibar
+TZA	Mikumi	cape town - zanzibar
+TZA	Dar Es Salaam	cape town - zanzibar
+TZA	Moshi	cape town - zanzibar
+TZA	Lushoto	cape town - zanzibar
+TZA	Dar Es Salaam	cape town - zanzibar
+TZA	Zanzibar Town	cape town - zanzibar
+TZA	Jambiani	cape town - zanzibar
+TZA	Zanzibar Town	cape town - zanzibar
+TZA	Dar Es Salaam	cape town - zanzibar
+PER	Lima	lima - rio
+PER	Ayacucho	lima - rio
+PER	Andahuaylas	lima - rio
+PER	Abancay	lima - rio
+PER	Cuzco	lima - rio
+PER	Santa Teresa	lima - rio
+PER	Santa Maria	lima - rio
+PER	Agua Calientes	lima - rio
+PER	Machu Pichu	lima - rio
+PER	Agua Calientes	lima - rio
+PER	Santa Maria	lima - rio
+PER	Santa Teresa	lima - rio
+PER	Cuzco	lima - rio
+PER	Puerto Maldonado	lima - rio
+PER	Juliaca	lima - rio
+PER	Puno	lima - rio
+BOL	La Paz	lima - rio
+PER	Arequipa	lima - rio
+PER	Chivay	lima - rio
+PER	Cabanaconde	lima - rio
+PER	Tapay	lima - rio
+PER	Cabanaconde	lima - rio
+PER	Chivay	lima - rio
+PER	Arequipa	lima - rio
+PER	Tacna	lima - rio
+CHL	Arica	lima - rio
+CHL	Patacamaya	lima - rio
+BOL	Oruro	lima - rio
+BOL	Uyuni	lima - rio
+BOL	Salar	lima - rio
+BOL	Alti Plano 1	lima - rio
+BOL	Alti Plano 2	lima - rio
+BOL	Uyuni	lima - rio
+BOL	Tupiza	lima - rio
+BOL	Potosi	lima - rio
+BOL	La Paz	lima - rio
+BOL	La Cumbre	lima - rio
+BOL	Challapampa	lima - rio
+BOL	Chairo	lima - rio
+BOL	La Paz	lima - rio
+BOL	Rurrenabaque	lima - rio
+BOL	Santa Maria 	lima - rio
+BOL	the Pampas	lima - rio
+BOL	Santa Maria 	lima - rio
+BOL	Rurrenabaque	lima - rio
+BOL	Trinidad 	lima - rio
+BOL	Santa Cruz	lima - rio
+BOL	Samaipata	lima - rio
+BOL	Santa Cruz	lima - rio
+BOL	Villamontes	lima - rio
+BOL	Yacuiba	lima - rio
+BOL	Villamontes	lima - rio
+PRY	The Chaco	lima - rio
+PRY	Asuncion	lima - rio
+PRY	Ciudad Del Este	lima - rio
+PRY	Hernandarias	lima - rio
+PRY	Itaipy dam	lima - rio
+PRY	Ciudad Del Este	lima - rio
+ARG	Puerto Iguazu	lima - rio
+ARG	Iguazu Falls	lima - rio
+ARG	Corrientes	lima - rio
+ARG	Resistencia	lima - rio
+ARG	Mercedes	lima - rio
+ARG	Pellegrini	lima - rio
+ARG	Mercedes	lima - rio
+ARG	Buenos Aires	lima - rio
+ARG	El Calafate	lima - rio
+CHL	Puerto Natales	lima - rio
+CHL	Torres Del Paine	lima - rio
+CHL	Cerro Castillo	lima - rio
+ARG	El Calafate	lima - rio
+ARG	Perito Moreno Glacier	lima - rio
+ARG	El Calafate	lima - rio
+ARG	El Chalten	lima - rio
+ARG	Laguna Torre	lima - rio
+ARG	El Chalten	lima - rio
+ARG	Piedra Buena	lima - rio
+ARG	Los Antiguos	lima - rio
+CHL	Chile Chico	lima - rio
+CHL	Puerto Ibanez	lima - rio
+CHL	Coyhaique	lima - rio
+CHL	Puerto Montt	lima - rio
+CHL	Ancud	lima - rio
+CHL	Castro	lima - rio
+CHL	Punihil	lima - rio
+CHL	Ancud	lima - rio
+CHL	Puerto Montt	lima - rio
+CHL	Santiago	lima - rio
+ARG	Mendoza	lima - rio
+ARG	Salta	lima - rio
+ARG	Cachi	lima - rio
+ARG	Molinos	lima - rio
+ARG	Angastaco	lima - rio
+ARG	Cafayate	lima - rio
+ARG	Quebrada Tres Cruces - Amphitheatro	lima - rio
+ARG	Coronel Moldes	lima - rio
+ARG	Salta	lima - rio
+ARG	La Caldera	lima - rio
+ARG	Purmamarca	lima - rio
+ARG	Maimara	lima - rio
+ARG	Tilcara	lima - rio
+ARG	Humahuaca	lima - rio
+ARG	Iruya	lima - rio
+ARG	La Quiaca	lima - rio
+BOL	Villazon	lima - rio
+BOL	Tupiza	lima - rio
+BOL	Tarija	lima - rio
+BOL	Potosi	lima - rio
+BOL	Sucre	lima - rio
+BOL	Santa Cruz	lima - rio
+PRY	The Chaco	lima - rio
+PRY	Asuncion	lima - rio
+BRA	Sao Paolo	lima - rio
+BRA	Rio de Janeiro	lima - rio
+TUR	Trabzon	georgia
+GEO	Batumi	georgia
+GEO	Mestia	georgia
+GEO	Borjomi	georgia
+GEO	Vardzia (monastery)	georgia
+GEO	Borjomi	georgia
+GEO	Tbilisi	georgia
+GEO	Kazbegi (Stephansminda)	georgia
+GEO	Tsminda Sameba	georgia
+GEO	Daryali Gorge	georgia
+GEO	Russia Border	georgia
+GEO	Tbilisi	georgia
+GEO	Mtskheta	georgia
+GEO	Tbilisi	georgia
+GEO	Sighnaghi	georgia
+GEO	Tbilisi	georgia
+ROU	Bucarest	romania - crimea
+MDA	Chisinau	romania - crimea
+UKR	Odesa	romania - crimea
+UKR	Simferopol	romania - crimea
+UKR	Sevastopol	romania - crimea
+UKR	Yalta	romania - crimea
+UKR	Bakhchysarai	romania - crimea
+UKR	Odesa	romania - crimea
+MDA	Chisinau	romania - crimea
+ROU	Bucarest	romania - crimea
+ROU	Brasov	romania - crimea
+ROU	Sinaia (Peles Castle)	romania - crimea
+ROU	Zarnesti	romania - crimea
+ROU	Sighisoara	romania - crimea
+ROU	Sighetu Marmatlei	romania - crimea
+ROU	Oradea	romania - crimea
+IRN	Tehran	central asia
+IRN	Kashan	central asia
+IRN	Mashhad	central asia
+IRN	Qouchan	central asia
+TKM	Ashgabat	central asia
+TKM	Dasoguz	central asia
+TKM	Konye Urgench	central asia
+UZB	Nukus	central asia
+UZB	Urgench	central asia
+UZB	Khiva	central asia
+UZB	Bukhara	central asia
+UZB	Samarkand	central asia
+UZB	Tashkent	central asia
+UZB	Kokand	central asia
+UZB	Tashkent	central asia
+TJK	Khujand	central asia
+TJK	Istaravshan	central asia
+TJK	Ayni	central asia
+TJK	Dushanbe	central asia
+TJK	Khorog	central asia
+TJK	Ishkashim	central asia
+TJK	fortress remains	central asia
+TJK	Khorog	central asia
+TJK	Murghab	central asia
+TJK	Gumbezkul pass	central asia
+TJK	Murghab	central asia
+KGZ	Osh	central asia
+KGZ	Bishkek	central asia
+KGZ	Karakul	central asia
+KGZ	Ala Kol	central asia
+KGZ	Barskoon	central asia
+KGZ	Kochkor	central asia
+KGZ	Suusamyr	central asia
+KGZ	Arslanbob	central asia
+KGZ	Jalal Abad	central asia
+KGZ	Bishkek	central asia
+RUS	Moscow	central asia
+RUS	Sergiyev Posad	central asia
+RUS	Moscow	central asia
+CHN	Guangzhou	asia islands
+IDN	Jakarta	asia islands
+IDN	Makassar	asia islands
+IDN	Rammang Rammang	asia islands
+IDN	Makassar	asia islands
+IDN	Rantepao	asia islands
+IDN	Palu	asia islands
+IDN	Gimpu (Lore Lindu)	asia islands
+IDN	Makassar	asia islands
+IDN	Maumere	asia islands
+IDN	Marapokot	asia islands
+IDN	Mbay	asia islands
+IDN	Bajawa	asia islands
+IDN	Watijuli	asia islands
+IDN	Tolulelo	asia islands
+IDN	Mala	asia islands
+IDN	Kelimutu Crater Lake	asia islands
+IDN	Moni	asia islands
+IDN	Larantuka	asia islands
+IDN	Kupang	asia islands
+IDN	Kefamenanu	asia islands
+IDN	Oilasi	asia islands
+IDN	Boti	asia islands
+IDN	Soe	asia islands
+IDN	Makassar	asia islands
+MYS	Kuala Lumpur	asia islands
+JPN	Tokyo	asia islands
+JPN	Yokosuka	asia islands
+JPN	Kamakura	asia islands
+JPN	Takayama	asia islands
+JPN	Nagoya	asia islands
+JPN	Inuyama	asia islands
+JPN	Kyoto	asia islands
+JPN	Osaka	asia islands
+BRN	Bandar Seri Bewagan	asia islands
+BRN	Bangsar	asia islands
+BRN	Bukit Patoi	asia islands
+BRN	Bandar Seri Bewagan	asia islands
+BRN	Kuala Belait	asia islands
+MYS	local longhouse	asia islands
+MYS	Niah Caves National Park	asia islands
+MYS	Sibu	asia islands
+MYS	Kuching	asia islands
+MYS	Baku National Park	asia islands
+MYS	Kuching	asia islands
+MYS	Semenggoh Wildlife centre	asia islands
+MYS	Kampung Benuk	asia islands
+MYS	Kuching	asia islands
+SGP	Singapore	asia islands
+PHL	Cebu	asia islands
+PHL	Dumaguette	asia islands
+PHL	Sibulan	asia islands
+PHL	Twin Lakes	asia islands
+PHL	Tagbilaran	asia islands
+PHL	Tarsier Zoo	asia islands
+PHL	Loay	asia islands
+PHL	Bilar	asia islands
+PHL	Bilar National Park	asia islands
+PHL	Chocolat Hills	asia islands
+PHL	Jagna	asia islands
+PHL	Mambajao	asia islands
+PHL	White island	asia islands
+PHL	Sunken cemetery	asia islands
+PHL	Anda	asia islands
+PHL	Ubay	asia islands
+PHL	Tacloban	asia islands
+PHL	Bassey	asia islands
+PHL	Sohoton National Park	asia islands
+PHL	Manila	asia islands
+PHL	Sagada	asia islands
+PHL	Bontoc	asia islands
+PHL	Banaue	asia islands
+PHL	Pula	asia islands
+PHL	Batad	asia islands
+PHL	Manila	asia islands
+PHL	Puerto Princessa	asia islands
+PHL	El Nido	asia islands
+PHL	Tay Tay	asia islands
+PHL	San Vicente	asia islands
+PHL	Port Barton	asia islands
+PHL	Puerto Princessa	asia islands
+PHL	Manila	asia islands
+CHN	Beijing	china
+CHN	Great Wall HuangHua	china
+CHN	Beijing	china
+CHN	PingYao	china
+CHN	Tianshui	china
+CHN	Xiahe	china
+CHN	Langmusi	china
+CHN	DunHuang	china
+CHN	Turpan	china
+CHN	Urumqi	china
+CHN	Jiuyuguan	china
+CHN	ZhangYe	china
+CHN	ChengDu	china
+CHN	Tagong	china
+CHN	Litang	china
+CHN	DaoCheng	china
+CHN	ShangiLa	china
+CHN	Tiger Leaping Gorge	china
+CHN	Lijiang	china
+CHN	Shaxi	china
+CHN	Kunming	china
+CHN	Wuyuan	china
+CHN	JiangWan	china
+CHN	Xiaoqi	china
+CHN	Tunxi	china
+CHN	HangZhou	china
+CHN	Shanghai	china
+MDG	Antananarivo	madagascar
+MDG	Majunga	madagascar
+MDG	Ankarana NP	madagascar
+MDG	Diego Suarez	madagascar
+MDG	Antananarivo	madagascar
+MDG	Antsirabe	madagascar
+MDG	Fianarantsoa	madagascar
+MDG	Manakara	madagascar
+MDG	Ambalavao	madagascar
+MDG	Andringitra National Park	madagascar
+MDG	Morondave	madagascar
+MDG	Allee de Baobabs	madagascar
+MDG	Antananarivo	madagascar
+MDG	Tamatave	madagascar
+MDG	Foulpointe	madagascar
+MDG	Ambohimanga	madagascar
+MDG	Antananarivo	madagascar
+MDG	Ivato	madagascar
+ARE	Dubai	gulf - sri lanka
+ARE	Sharjah	gulf - sri lanka
+ARE	Dubai	gulf - sri lanka
+ARE	Abu Dhabi	gulf - sri lanka
+ARE	Al Ain	gulf - sri lanka
+OMN	Sohar	gulf - sri lanka
+OMN	Yanqul	gulf - sri lanka
+OMN	Nizwa	gulf - sri lanka
+OMN	Birkat Al Mouz	gulf - sri lanka
+OMN	Sayq	gulf - sri lanka
+OMN	Jebel Akhdar View	gulf - sri lanka
+OMN	Bidiyah desert	gulf - sri lanka
+OMN	Wadi Bin Khalid	gulf - sri lanka
+OMN	Sur	gulf - sri lanka
+OMN	Al Hamra	gulf - sri lanka
+OMN	Misfat Al Abriyyin	gulf - sri lanka
+OMN	Balad Sayt Hike	gulf - sri lanka
+OMN	Bahla	gulf - sri lanka
+OMN	Wadi Ghul	gulf - sri lanka
+OMN	Jebel Shams	gulf - sri lanka
+OMN	Suwadi Beach	gulf - sri lanka
+OMN	Muscat	gulf - sri lanka
+IND	Kochi	gulf - sri lanka
+IND	Ernakulam	gulf - sri lanka
+IND	Alleppey	gulf - sri lanka
+IND	Kollam	gulf - sri lanka
+IND	Munnar	gulf - sri lanka
+IND	Ooty	gulf - sri lanka
+IND	Sultan Bathery	gulf - sri lanka
+IND	Mysore	gulf - sri lanka
+IND	Hampi	gulf - sri lanka
+IND	Bangalore	gulf - sri lanka
+IND	Kodaikanal	gulf - sri lanka
+IND	Trichy	gulf - sri lanka
+IND	Thanjavur	gulf - sri lanka
+IND	Madurai	gulf - sri lanka
+LKA	Colombo	gulf - sri lanka
+LKA	Haputale	gulf - sri lanka
+LKA	Nuwara Ellya	gulf - sri lanka
+LKA	Jaffna	gulf - sri lanka
+LKA	Point Pedro	gulf - sri lanka
+LKA	Pollonuwara	gulf - sri lanka
+LKA	Trinco	gulf - sri lanka
+LKA	Uppuveli Beach	gulf - sri lanka
+LKA	Nilaveli Beach	gulf - sri lanka
+LKA	Galle	gulf - sri lanka
+LKA	Unawatuna	gulf - sri lanka
+LKA	Colombo	gulf - sri lanka
+IND	Madurai	gulf - sri lanka
+IND	Varkalla	gulf - sri lanka
+IND	Kochi	gulf - sri lanka
+ARE	Abu Dhabi	gulf - sri lanka
+QAT	Doha	gulf - sri lanka
+HRV	Zadar	croatia - greece
+HRV	Karlobag	croatia - greece
+HRV	Gospic	croatia - greece
+HRV	Plitvice Lakes	croatia - greece
+HRV	Zagreb	croatia - greece
+BIH	Kostajnica	croatia - greece
+BIH	Bosanska Krupa	croatia - greece
+BIH	Sanski Most	croatia - greece
+BIH	Jajce	croatia - greece
+BIH	Mostar	croatia - greece
+BIH	Blagaj	croatia - greece
+BIH	Procitelj	croatia - greece
+HRV	Dubrovnik	croatia - greece
+MNE	Zabljak (Durmitor NP)	croatia - greece
+MNE	Kolasin	croatia - greece
+MNE	Podgorica	croatia - greece
+MNE	Cetinje	croatia - greece
+MNE	Kotor	croatia - greece
+MNE	Budva	croatia - greece
+MNE	Sveti Stefan	croatia - greece
+MNE	Bar	croatia - greece
+MNE	Podgorica	croatia - greece
+ALB	Shkoder	croatia - greece
+ALB	Tirana	croatia - greece
+MKD	Ohrid	croatia - greece
+MKD	Bitola	croatia - greece
+MKD	Ohrid	croatia - greece
+MKD	Mavrovo	croatia - greece
+MKD	Galichnik	croatia - greece
+MKD	Janche	croatia - greece
+MKD	Debar	croatia - greece
+ALB	Tirana	croatia - greece
+ALB	Berat	croatia - greece
+ALB	Llogara NP	croatia - greece
+ALB	Vuno	croatia - greece
+ALB	Vuno Gorge	croatia - greece
+ALB	Saranda	croatia - greece
+ALB	Gjirokaster	croatia - greece
+GRC	Ioannina	croatia - greece
+GRC	Kalambaka	croatia - greece
+GRC	Thessaloniki	croatia - greece
+DNK	Copenhagen	denmark - norway
+SWE	road trip	denmark - norway
+NOR	Roros	denmark - norway
+NOR	Rondane NP	denmark - norway
+NOR	Jotunheimen NP	denmark - norway
+NOR	Jostedalsbreen Glacier	denmark - norway
+NOR	Undredal	denmark - norway
+NOR	Gudvangen	denmark - norway
+NOR	Bergen	denmark - norway
+NOR	Trolltunga	denmark - norway
+NOR	Eidfjord	denmark - norway
+NOR	Geilo	denmark - norway
+NOR	Oslo	denmark - norway
+NOR	Tonsberg	denmark - norway
+NOR	Langesund	denmark - norway
+DNK	Hirthals	denmark - norway
+DNK	Skagen	denmark - norway
+DNK	Thy NP	denmark - norway
+DNK	Aarhus	denmark - norway
+DNK	Odense	denmark - norway
+GHA	Accra	togo - benin
+TGO	Lome	togo - benin
+TGO	Vapozo	togo - benin
+TGO	Lome	togo - benin
+TGO	Kpalime	togo - benin
+TGO	Lome	togo - benin
+TGO	Togoville	togo - benin
+TGO	Aneho	togo - benin
+TGO	Lome	togo - benin
+TGO	Kara	togo - benin
+TGO	Kande	togo - benin
+TGO	Koutammakou	togo - benin
+BEN	Boukoumbe	togo - benin
+BEN	Natitingou	togo - benin
+BEN	Ouidah	togo - benin
+BEN	Abomey	togo - benin
+BEN	Ouidah	togo - benin
+BEN	Cotonou	togo - benin
+BEN	Ouidah	togo - benin
+BEN	Porto Novo	togo - benin
+BEN	Ouidah	togo - benin
+BEN	Ganvie	togo - benin
+BEN	Ouidah	togo - benin
+TGO	Lome	togo - benin
+GHA	Accra	togo - benin
+ISL	Reykjavik	around iceland
+ISL	Pingvellir	around iceland
+ISL	Geysir	around iceland
+ISL	Gullfoss	around iceland
+ISL	Kerid Crater Lake	around iceland
+ISL	Selfoss	around iceland
+ISL	Small Waterfall	around iceland
+ISL	Seljalandfoss	around iceland
+ISL	Skogar Foss	around iceland
+ISL	Dyrholaey	around iceland
+ISL	Vik	around iceland
+ISL	Kirkjubaejarklauster	around iceland
+ISL	Skaftafel	around iceland
+ISL	Jokulsarlon Glacial Lagoon	around iceland
+ISL	Hofn	around iceland
+ISL	Djupvogur	around iceland
+ISL	Oxi road	around iceland
+ISL	Egilsstadir	around iceland
+ISL	Seydisfjordur	around iceland
+ISL	Jokulsa a Bru	around iceland
+ISL	Sleepover Snow	around iceland
+ISL	Myvatn	around iceland
+ISL	Hverir	around iceland
+ISL	Viti Crater	around iceland
+ISL	Dettifoss	around iceland
+ISL	Myvatn	around iceland
+ISL	Godafoss	around iceland
+ISL	Akureyri	around iceland
+ISL	Sleepover Parking	around iceland
+ISL	Olafsik	around iceland
+ISL	Snaefellsjokul	around iceland
+ISL	Arnarstapi	around iceland
+ISL	Bogarnes	around iceland
+ISL	Deildartunguhver	around iceland
+ISL	Reykholt	around iceland
+ISL	Akranes	around iceland
+ISL	Reykjavik	around iceland
+AUT	Salzburg	dolomites
+ITA	Tre Cime di Lavadero (Sexten)	dolomites
+ITA	Cortina d'Ampezzo	dolomites
+ITA	Crado da Lago	dolomites
+ITA	Cortina d'Ampezzo	dolomites
+ITA	Venice	dolomites
+ITA	Verona	dolomites
+ITA	Vigo di Fassa	dolomites
+ITA	Campitello di Fassa	dolomites
+AUT	Innsbruck	dolomites
+LIE	Vaduz	dolomites
+LIE	Malbun	dolomites
+LIE	Vaduz	dolomites
+DEU	Heidelberg	dolomites
+SWE	Nykoping	sweden - norway
+SWE	Stockholm	sweden - norway
+SWE	Gallivaer	sweden - norway
+NOR	Fredvang (hike)	sweden - norway
+NOR	A	sweden - norway
+NOR	Himmeltindan	sweden - norway
+NOR	Hemmingsvaer	sweden - norway
+NOR	Raften	sweden - norway
+NOR	Tromso	sweden - norway
+NOR	Senja island	sweden - norway
+NOR	Hamn I Senja	sweden - norway
+NOR	Silfjord	sweden - norway
+NOR	Anderedalen NP	sweden - norway
+SWE	Abisko	sweden - norway
+SWE	Vassijaure	sweden - norway
+SWE	Trollsjon	sweden - norway
+SWE	Kiruna	sweden - norway
+SWE	Sweden Lakes	sweden - norway
+SWE	Gallivaer	sweden - norway
+POL	Wroclaw	poland hiking
+POL	Zakopane (High Tatras)	poland hiking
+POL	Warsaw	poland hiking
+ESP	Granada 	andalusia
+ESP	Ronda	andalusia
+ESP	Sevilla	andalusia
+GBR	Edinburgh	scotland
+GBR	Hike Meall a Bhuachaille	scotland
+GBR	Kinlochewe	scotland
+GBR	Plockton	scotland
+GBR	Portree	scotland
+GBR	Hike Old Man of Storr	scotland
+GBR	Hike Quiraing	scotland
+GBR	Hike Fairy Pools Glen Brittle	scotland
+GBR	Hike Bruach Na Frithe	scotland
+GBR	Fort William	scotland
+GBR	Hike Steall Falls	scotland
+GBR	Hike Cobbler	scotland
+GBR	Killin	scotland
+GBR	Edinburgh	scotland
+KAZ	Almaty	kazakhstan
+KAZ	Ile Alatau NP	kazakhstan
+KAZ	Almaty	kazakhstan
+KAZ	Shymkent	kazakhstan
+KAZ	Turkestan	kazakhstan
+KAZ	Shymkent	kazakhstan
+KAZ	Karagandy	kazakhstan
+KAZ	Karkaraly NP	kazakhstan
+KAZ	Karagandy	kazakhstan
+KAZ	Astana	kazakhstan
+ZAF	Kempton Park	south africa - lesotho
+ZAF	Clarens	south africa - lesotho
+ZAF	Golden Gate NP	south africa - lesotho
+ZAF	Royal Natal NP	south africa - lesotho
+ZAF	Sentinel	south africa - lesotho
+ZAF	Clarens	south africa - lesotho
+LSO	Butha Buthe	south africa - lesotho
+LSO	Katse Dam	south africa - lesotho
+LSO	Maseru	south africa - lesotho
+LSO	Malealea	south africa - lesotho
+LSO	Qatchas Nek	south africa - lesotho
+ZAF	Matatiele	south africa - lesotho
+ZAF	Bushmens Nek	south africa - lesotho
+ZAF	Underberg	south africa - lesotho
+ZAF	Injisuthi	south africa - lesotho
+ZAF	Zinkwazi Lagoon	south africa - lesotho
+ZAF	St. Lucia Wetlands	south africa - lesotho
+ZAF	Hluhluwe Imfolozi NP	south africa - lesotho
+SWZ	Nhlangano	south africa - lesotho
+SWZ	Milwane Wildlife Sanctuary	south africa - lesotho
+SWZ	Mbabane	south africa - lesotho
+SWZ	Siteki	south africa - lesotho
+SWZ	Hlane NP	south africa - lesotho
+SWZ	Malalotja	south africa - lesotho
+ZAF	Barberton	south africa - lesotho
+ZAF	Kruger NP	south africa - lesotho
+ZAF	Panoramic Route	south africa - lesotho
+ZAF	Sabie	south africa - lesotho
+ZAF	Dullstroom	south africa - lesotho
+ZAF	Kempton Park	south africa - lesotho
+ZAF	Soweto	south africa - lesotho
+ZAF	Pretoria	south africa - lesotho
+ZAF	Johannesburg	south africa - lesotho
+USA	Houston	belize - costa rica
+GTM	Guate	belize - costa rica
+GTM	Flores	belize - costa rica
+BLZ	San Ignacio	belize - costa rica
+BLZ	Belize City	belize - costa rica
+BLZ	Belmopan	belize - costa rica
+BLZ	San Ignacio	belize - costa rica
+BLZ	Mountain Pine Ridge	belize - costa rica
+BLZ	San Ignacio	belize - costa rica
+BLZ	Hopkins	belize - costa rica
+BLZ	Placencia	belize - costa rica
+BLZ	Hopkins	belize - costa rica
+BLZ	Cockscomb Basin Forest Reserve	belize - costa rica
+BLZ	Hopkins	belize - costa rica
+BLZ	Jalacte	belize - costa rica
+GTM	Rio Dulce	belize - costa rica
+HND	Copan Ruinas	belize - costa rica
+HND	Gracias	belize - costa rica
+HND	Celaque NP	belize - costa rica
+HND	Gracias	belize - costa rica
+HND	San Pedro Sula	belize - costa rica
+HND	Tela	belize - costa rica
+HND	La Ceiba	belize - costa rica
+HND	Utila	belize - costa rica
+HND	La Ceiba	belize - costa rica
+HND	Trujillo	belize - costa rica
+HND	Tegucigalpa	belize - costa rica
+NIC	Esteli	belize - costa rica
+NIC	Masaya	belize - costa rica
+CRI	Tilaran	belize - costa rica
+CRI	La Fortuna	belize - costa rica
+CRI	San Jose	belize - costa rica
+CRI	Cahuita	belize - costa rica
+CRI	Puerto Viejo	belize - costa rica
+CRI	Cahuita	belize - costa rica
+CRI	Tortuguero	belize - costa rica
+CRI	San Jose	belize - costa rica
+CRI	Manuel Antonio NP	belize - costa rica
+CRI	San Jose	belize - costa rica
+NIC	Granada	belize - costa rica
+NIC	Esteli	belize - costa rica
+NIC	Miraflor NP	belize - costa rica
+NIC	Esteli	belize - costa rica
+HND	Choluteca	belize - costa rica
+SLV	San Miguel	belize - costa rica
+SLV	San Salvador	belize - costa rica
+SLV	Santa Ana	belize - costa rica
+SLV	Cerro Verde NP	belize - costa rica
+SLV	Santa Ana	belize - costa rica
+SLV	Imposible NP	belize - costa rica
+GTM	Monterrico	belize - costa rica
+GTM	Guate	belize - costa rica
+USA	Washington DC	belize - costa rica
+GBR	Manchester Airport	wales
+GBR	Llandudno	wales
+GBR	Caernarfon	wales
+GBR	Nantlle Ridge Hike	wales
+GBR	Betws-y-Coed Town and Hike	wales
+GBR	Pontcysyllte Aqueduct	wales
+GBR	Chester	wales
+GBR	Liverpool	wales
+GBR	Scaffel Pike Hike	wales
+GBR	Ravenglass	wales
+GBR	Buttermere	wales
+GBR	Windermere	wales
+GBR	Clitheroe	wales
+GBR	Manchester Airport	wales
+KAZ	Almaty	central asia mountains
+KGZ	Bishkek	central asia mountains
+KGZ	Osh	central asia mountains
+TJK	Isfara	central asia mountains
+TJK	Khujand	central asia mountains
+TJK	Istaravshan	central asia mountains
+TJK	Ayni	central asia mountains
+TJK	Rudaki	central asia mountains
+TJK	Kulikalon Lake	central asia mountains
+TJK	Allaudin Lake	central asia mountains
+TJK	Mutnoye Lake	central asia mountains
+TJK	Kaznok Pass	central asia mountains
+TJK	Allaudin Lake	central asia mountains
+TJK	Sarvoda	central asia mountains
+TJK	Dushanbe	central asia mountains
+TJK	Khorog	central asia mountains
+TJK	Ishkashim	central asia mountains
+TJK	Zong	central asia mountains
+TJK	Zong hike	central asia mountains
+TJK	Bibi Fatima	central asia mountains
+TJK	Ishkashim	central asia mountains
+TJK	Khorog	central asia mountains
+TJK	Alichur	central asia mountains
+TJK	Murghab	central asia mountains
+TJK	Ak-Tal	central asia mountains
+TJK	Gumbezkul pass	central asia mountains
+TJK	Murghab	central asia mountains
+KGZ	Osh	central asia mountains
+KGZ	Bishkek	central asia mountains
+KGZ	Kochkor	central asia mountains
+KGZ	Song Kul	central asia mountains
+KGZ	Kochkor	central asia mountains
+KGZ	Bishkek	central asia mountains
+KAZ	Almaty	central asia mountains
+BLR	Minsk	central asia mountains
+BLR	Viciebsk	central asia mountains
+BLR	Polatsk	central asia mountains
+BLR	Viciebsk	central asia mountains
+BLR	Minsk	central asia mountains
+BLR	Brest	central asia mountains
+BLR	Kamianiuki	central asia mountains
+BLR	Brest	central asia mountains
+BLR	Minsk	central asia mountains
+PRT	Porto	porto douro
+PRT	Lamego	porto douro
+PRT	Braganca	porto douro
+PRT	Montesinho	porto douro
+PRT	Moimenta	porto douro
+PRT	Campo Do Geres	porto douro
+PRT	Guimaraes	porto douro
+PRT	Porto	porto douro
+MKD	Skopje	accursed mountains - budapest
+KOS	Pristina	accursed mountains - budapest
+KOS	Peja	accursed mountains - budapest
+KOS	Accursed Mountains	accursed mountains - budapest
+ALB	Theth	accursed mountains - budapest
+ALB	Shkoder	accursed mountains - budapest
+MNE	Bar	accursed mountains - budapest
+MNE	Podgorica	accursed mountains - budapest
+SRB	Belgrade	accursed mountains - budapest
+SRB	Golubac	accursed mountains - budapest
+SRB	Negotin	accursed mountains - budapest
+SRB	Studenica Monastary	accursed mountains - budapest
+SRB	Novi Pazar	accursed mountains - budapest
+SRB	Nova Varos	accursed mountains - budapest
+SRB	Uvac Meanders	accursed mountains - budapest
+SRB	Ivanjica	accursed mountains - budapest
+SRB	Lazarevac	accursed mountains - budapest
+SRB	Belgrade	accursed mountains - budapest
+SRB	Novi Sad	accursed mountains - budapest
+HUN	Budapest	accursed mountains - budapest
+SEN	Dakar	sanegal - gambia
+SEN	Kaolack	sanegal - gambia
+SEN	Toubakouta	sanegal - gambia
+GMB	Banjul	sanegal - gambia
+GMB	Sukuta	sanegal - gambia
+GMB	Abuko	sanegal - gambia
+GMB	Marakissa	sanegal - gambia
+GMB	Soma	sanegal - gambia
+GMB	Farafenni	sanegal - gambia
+SEN	Kaolack	sanegal - gambia
+SEN	Popenguine	sanegal - gambia
+SEN	Dakar	sanegal - gambia
+SEN	Ziguinchor	sanegal - gambia
+SEN	Oussouye	sanegal - gambia
+SEN	Cap Skirring	sanegal - gambia
+SEN	Diembereng	sanegal - gambia
+SEN	Kachiouane	sanegal - gambia
+SEN	Diembereng	sanegal - gambia
+SEN	Cap Skirring	sanegal - gambia
+SEN	Oussouye	sanegal - gambia
+SEN	Ziguinchor	sanegal - gambia
+GMB	Soma	sanegal - gambia
+GMB	Janjanbureh	sanegal - gambia
+GMB	Farafenni	sanegal - gambia
+SEN	Saly	sanegal - gambia
+SEN	Fadiouth	sanegal - gambia
+SEN	Saly	sanegal - gambia
+SEN	Lac Rose	sanegal - gambia
+ECU	Quito	ecuador - peru
+ECU	Latacunga	ecuador - peru
+ECU	Sigchos	ecuador - peru
+ECU	Quilotoa Crater	ecuador - peru
+ECU	Manta	ecuador - peru
+ECU	Puerto Lopez	ecuador - peru
+ECU	Machalila National Park	ecuador - peru
+ECU	Guayaquil	ecuador - peru
+ECU	Cuenca	ecuador - peru
+ECU	Cajas National Park	ecuador - peru
+ECU	Cuenca	ecuador - peru
+ECU	Vilcabamba	ecuador - peru
+ECU	Podocarpus National Park	ecuador - peru
+ECU	Zumba	ecuador - peru
+PER	San Ignacio border	ecuador - peru
+PER	Chachapoyas	ecuador - peru
+PER	Cohechan	ecuador - peru
+PER	Huaylla Belen	ecuador - peru
+PER	Kuelap	ecuador - peru
+PER	Chachapoyas	ecuador - peru
+PER	Gocta Waterfall	ecuador - peru
+PER	Chachapoyas	ecuador - peru
+PER	Cajamarca	ecuador - peru
+PER	Trujillo (Chan Chan - Huaca del Sol)	ecuador - peru
+PER	Huaraz	ecuador - peru
+PER	Laguna 69	ecuador - peru
+PER	Huaraz	ecuador - peru
+PER	Llamac	ecuador - peru
+PER	3 lake view	ecuador - peru
+PER	Gunog Hot Spring	ecuador - peru
+PER	San Antonio pass	ecuador - peru
+PER	Huayllapa	ecuador - peru
+PER	2 lake view	ecuador - peru
+PER	Llamac	ecuador - peru
+PER	Huaraz	ecuador - peru
+PER	Paracas	ecuador - peru
+PER	Huacacina (Ica)	ecuador - peru
+PER	Lima	ecuador - peru
+IRL	Dublin	ireland
+IRL	Galway	ireland
+IRL	Connemare National Park	ireland
+IRL	Connamare road trip west	ireland
+IRL	Connamare road trip south	ireland
+IRL	Corofin	ireland
+IRL	Poulnabrone Dolmen	ireland
+IRL	Cliffs of Moher	ireland
+IRL	Killarney National Park	ireland
+IRL	Kenmare	ireland
+IRL	Glengarriff Woods Nature Reserve	ireland
+IRL	Healy Pass	ireland
+IRL	Eyeries	ireland
+IRL	Allihies	ireland
+IRL	Kenmare	ireland
+IRL	Killarney National Park	ireland
+IRL	Kinsale	ireland
+IRL	Cork	ireland
+IRL	Cobh	ireland
+IRL	Ballycotton Cliff Walk	ireland
+IRL	Kilkenny	ireland
+IRL	Glendalough Park	ireland
+IRL	Sally Gap	ireland
+IRL	Dublin	ireland
+MAR	Tanger	atlas mountains
+MAR	Chefchaouen	atlas mountains
+MAR	Akchour	atlas mountains
+MAR	Chefchaouen	atlas mountains
+MAR	Fes	atlas mountains
+MAR	Azilal	atlas mountains
+MAR	Ait Bouguemez	atlas mountains
+MAR	MGoun	atlas mountains
+MAR	Kalaat MGouna	atlas mountains
+MAR	Tamellalt	atlas mountains
+MAR	Tinghir	atlas mountains
+MAR	Ouarzazate	atlas mountains
+MAR	Ait Benhaddou	atlas mountains
+MAR	Ouarzazate	atlas mountains
+MAR	Tiznit	atlas mountains
+MAR	Tafraoute	atlas mountains
+MAR	Tiznit	atlas mountains
+MAR	Essaouira	atlas mountains
+THA	Phuket	covid malaysia
+THA	Hat Yai	covid malaysia
+THA	Songkhla	covid malaysia
+THA	Hat Yai	covid malaysia
+MYS	Kota Bharu	covid malaysia
+MYS	Jerantut	covid malaysia
+MYS	Taman Negara NP	covid malaysia
+MYS	Jerantut	covid malaysia
+MYS	Kuala Lumpur	covid malaysia
+FRA	Mulhouse	switzerland
+CHE	Joriseen	switzerland
+CHE	Casaccia hike	switzerland
+ITA	Chiavenna	switzerland
+CHE	Tamboalp hike	switzerland
+CHE	Goscheneralp hike	switzerland
+CHE	Five Lakes trail	switzerland
+CHE	Grindelwald	switzerland
+CHE	Bern	switzerland
+FRA	Colmar	switzerland
+ISL	Selfoss	landmannalaugar iceland
+ISL	Skogar Foss	landmannalaugar iceland
+ISL	Fimmvorduhals	landmannalaugar iceland
+ISL	Emstrur	landmannalaugar iceland
+ISL	Hrafntinnusker	landmannalaugar iceland
+ISL	Landmannalaugar	landmannalaugar iceland
+ISL	Reykjavik	landmannalaugar iceland
+ISL	Hveragerdi	landmannalaugar iceland
+ISL	Vestmannaeyjar	landmannalaugar iceland
+ISL	Hafnarfjordur	landmannalaugar iceland
+ISL	Helgafell	landmannalaugar iceland
+ISL	Hafnarfjordur	landmannalaugar iceland
+ISL	Grindavik	landmannalaugar iceland
+ISL	bridge continents	landmannalaugar iceland
+ISL	Reykjanes	landmannalaugar iceland
+ISL	Reykjanesbaer	landmannalaugar iceland
+ISL	Gardur	landmannalaugar iceland
+DEU	Rothenburg ob der Tauber	malerweg czech
+DEU	Nuremberg	malerweg czech
+CZE	Cesky Krumlov	malerweg czech
+CZE	Telc	malerweg czech
+CZE	Kutna Hora	malerweg czech
+CZE	Cesky Raj	malerweg czech
+CZE	Adrspach-Teplice Rocks	malerweg czech
+CZE	Vrchlabi	malerweg czech
+CZE	Sedmihorky	malerweg czech
+CZE	Vysoka Lipa	malerweg czech
+DEU	Bad Schandau	malerweg czech
+DEU	Bastei	malerweg czech
+DEU	Schrammsteine	malerweg czech
+DEU	Bad Schandau	malerweg czech
+DEU	Hinterdittersbach	malerweg czech
+CZE	Vysoka Lipa	malerweg czech
+DEU	Dresden	malerweg czech
+DEU	Leipzig	malerweg czech
+CAN	Calgary	rockies
+USA	Apgar	rockies
+USA	Polson	rockies
+USA	Jackson	rockies
+USA	Yellowstone	rockies
+USA	Cody	rockies
+USA	Thermopolis	rockies
+USA	Saratoga	rockies
+USA	Laramie	rockies
+USA	Fort Collins	rockies
+USA	Moraine Park	rockies
+USA	Fairview Curve	rockies
+USA	Boulder	rockies
+USA	Denver	rockies
+USA	Sheridan	rockies
+USA	Butte	rockies
+USA	Missoula	rockies
+USA	Apgar	rockies
+USA	Many Glacier	rockies
+CAN	Waterton Lakes	rockies
+CAN	Fernie	rockies
+CAN	Banff	rockies
+CAN	Lake Louise	rockies
+CAN	Helen Lake	rockies
+CAN	Jasper	rockies
+CAN	Skyline	rockies
+CAN	Jasper	rockies
+CAN	Canmore	rockies
+USA	Cut Bank	rockies
+USA	Two Medicine	rockies
+USA	Going to the Sun Road	rockies
+CAN	Innisfail	rockies
+CAN	Drumheller	rockies
+CAN	Calgary	rockies
+JOR	Amman	israel - jordan hiking
+JOR	Dana	israel - jordan hiking
+JOR	Wadi Barwas	israel - jordan hiking
+JOR	Ras Al Feyd	israel - jordan hiking
+JOR	Little Petra	israel - jordan hiking
+JOR	Petra	israel - jordan hiking
+JOR	Aqaba	israel - jordan hiking
+ISR	Mitzpe Ramon	israel - jordan hiking
+ISR	Metsada	israel - jordan hiking
+ISR	Jerusalem	israel - jordan hiking
+ISR	Ramallah	israel - jordan hiking
+ISR	Nablus	israel - jordan hiking
+ISR	Ramallah	israel - jordan hiking
+ISR	Bethlehem	israel - jordan hiking
+ISR	Jerusalem	israel - jordan hiking
+ISR	Tel Aviv	israel - jordan hiking
+BGR	Sofia	israel - jordan hiking
+BGR	Bansko	israel - jordan hiking
+BGR	Plovdiv	israel - jordan hiking
+BGR	Varna	israel - jordan hiking
+BGR	Sofia	israel - jordan hiking
+CYP	Pafos	cyprus
+CYP	Polis	cyprus
+CYP	Avakas	cyprus
+CYP	Polis	cyprus
+CYP	Troodos	cyprus
+CYP	Tseri	cyprus
+CYP	Greek Nicosia	cyprus
+CYP	Turkish Nicosia	cyprus
+CYP	Girne	cyprus
+CYP	Greek Nicosia	cyprus
+CYP	Famagusta	cyprus
+CYP	Ayia Napa	cyprus
+CYP	Larnaka	cyprus
+CYP	Limasol	cyprus
+CYP	Pafos	cyprus
+USA	New York	mexico - canada
+MEX	Mexico City	mexico - canada
+MEX	Teotihuacan	mexico - canada
+MEX	Mexico City	mexico - canada
+MEX	Chihuahua	mexico - canada
+MEX	Creel	mexico - canada
+MEX	El Divisadero	mexico - canada
+MEX	El Fuerte	mexico - canada
+MEX	Los Mochis	mexico - canada
+MEX	Topolobampo	mexico - canada
+MEX	Los Mochis	mexico - canada
+MEX	Tijuana	mexico - canada
+MEX	Tijuana Beach	mexico - canada
+USA	San Diego	mexico - canada
+USA	San Diego Old Town	mexico - canada
+USA	San Diego	mexico - canada
+USA	San Francisco	mexico - canada
+USA	Bakersfield	mexico - canada
+USA	Lake Isabella	mexico - canada
+USA	Dead Valley	mexico - canada
+USA	Las Vegas	mexico - canada
+USA	Zion NP	mexico - canada
+USA	Bryce Canyon NP	mexico - canada
+USA	Arches NP	mexico - canada
+USA	Moab	mexico - canada
+USA	Canyonlands NP: Island in the sky	mexico - canada
+USA	Canyonlands NP: Needles	mexico - canada
+USA	Oljato-Monument Valley	mexico - canada
+USA	Grand Canyon NP	mexico - canada
+USA	Lake Powell	mexico - canada
+USA	Crowley Lake	mexico - canada
+USA	Mono Lake Navy Beach	mexico - canada
+USA	Hetch Hetchy Valley	mexico - canada
+USA	Yosemite NP	mexico - canada
+USA	Mariposa	mexico - canada
+USA	Oakhurst	mexico - canada
+USA	Fresno	mexico - canada
+USA	Kings Canyon NP	mexico - canada
+USA	Pinnacles NP	mexico - canada
+USA	Big Sur	mexico - canada
+USA	Point Lobos Natural Reserve	mexico - canada
+USA	Monterey	mexico - canada
+USA	Santa Cruz CA	mexico - canada
+USA	San Francisco	mexico - canada
+USA	Stinson Beach	mexico - canada
+USA	Tiburon	mexico - canada
+USA	Mill Valley	mexico - canada
+USA	San Francisco	mexico - canada
+CAN	Québec City	mexico - canada
+CAN	Montreal	mexico - canada
+USA	Boston	mexico - canada
+USA	Brunswick	mexico - canada
+USA	Bar Harbor	mexico - canada
+USA	Acadia NP	mexico - canada
+CAN	Fundy NP	mexico - canada
+CAN	Kouchibouguac NP	mexico - canada
+CAN	Fundy NP	mexico - canada
+CAN	St. Andrews	mexico - canada
+USA	Acadia NP	mexico - canada
+USA	Brunswick	mexico - canada
+USA	Boston	mexico - canada
+USA	New York	mexico - canada
+ITA	Pisa	tuscany
+ITA	Firenze	tuscany
+SMR	San Marino	tuscany
+ITA	Rimini	tuscany
+ITA	Arezzo	tuscany
+ITA	Siena	tuscany
+ITA	San Gimignano	tuscany
+ITA	Firenze	tuscany
+ITA	Pisa	tuscany
+SAU	Riyadh	saudi arabia
+SAU	Jeddah	saudi arabia
+SAU	Taif	saudi arabia
+SAU	Abha	saudi arabia
+SAU	Yanbu	saudi arabia
+SAU	Medina	saudi arabia
+SAU	Yanbu	saudi arabia
+SAU	Al Ula	saudi arabia
+SAU	Tabuk	saudi arabia
+JOR	Aqaba	saudi arabia
+JOR	Wadi Rum	saudi arabia
+JOR	Aqaba	saudi arabia
+JOR	Amman	saudi arabia
+CHN	Xiamen	tasmania
+AUS	Sydney	tasmania
+AUS	Blue Mountains	tasmania
+AUS	Sydney	tasmania
+AUS	Hobart	tasmania
+AUS	Maria Island	tasmania
+AUS	Freycinet	tasmania
+AUS	Deloraine	tasmania
+AUS	Walls of Jerusalem NP	tasmania
+AUS	Cradle Moutain NP	tasmania
+AUS	Deloraine	tasmania
+AUS	Hobart	tasmania
+AUS	Bicheno	tasmania
+AUS	Bay of Fires NP	tasmania
+AUS	Launceston	tasmania
+AUS	Evandale	tasmania
+AUS	Great Ocean Road	tasmania
+AUS	Saint Kilda	tasmania
+AUS	Melbourne	tasmania
+FRA	Lourdes	pyrenees
+FRA	Gavarnie	pyrenees
+FRA	Pont dEspagne	pyrenees
+FRA	Cauterets	pyrenees
+FRA	Lourdes	pyrenees
+ESP	San Sebastian	pyrenees
+ESP	Hondarribia	pyrenees
+FRA	Bayonne	pyrenees
+FRA	Paris	pyrenees
+ROU	Cluj Napoca	romania hiking
+ROU	Sibiu	romania hiking
+ROU	Deva	romania hiking
+ROU	Retyezat NP	romania hiking
+ROU	Deva	romania hiking
+ROU	Timisoara	romania hiking
+ROU	Oradea	romania hiking
+ROU	Cluj Napoca	romania hiking
+ROU	Rodnei Mountains NP (Borsa)	romania hiking
+ROU	Cluj Napoca	romania hiking
+IND	Mumbai	himalayas
+IND	Goa	himalayas
+IND	Mumbai	himalayas
+IND	Arambol	himalayas
+IND	Goa	himalayas
+IND	Delhi	himalayas
+NPL	Bhimdatta	himalayas
+NPL	Bhardia NP	himalayas
+NPL	Tansen	himalayas
+NPL	Pokhara	himalayas
+NPL	Gorkha	himalayas
+NPL	Manaslu Circuit	himalayas
+NPL	Besisahar	himalayas
+NPL	Kathmandu	himalayas
+NPL	Patan	himalayas
+NPL	Kathmandu	himalayas
+NPL	Bhaktapur	himalayas
+NPL	Kathmandu	himalayas
+NPL	Sanauli	himalayas
+IND	Varanasi	himalayas
+IND	Agra (Taj Mahal)	himalayas
+IND	Udaipur	himalayas
+IND	Delhi	himalayas
+IND	Ahmedabad	himalayas
+IND	Diu	himalayas
+IND	Ahmedabad	himalayas
+IND	Vadodara	himalayas
+IND	Ahmedabad	himalayas
+IND	Delhi	himalayas
+ITA	Bari	puglia italy
+ITA	Napels	puglia italy
+ITA	Amalfi Coast	puglia italy
+ITA	Salerno	puglia italy
+ITA	Amalfi villages	puglia italy
+ITA	Salerno	puglia italy
+ITA	Matera	puglia italy
+ITA	Martina Franca	puglia italy
+ITA	Ostuni	puglia italy
+ITA	Lecce	puglia italy
+ITA	Otranto	puglia italy
+ITA	Santa Maria di Leuca	puglia italy
+ITA	Gallipoli	puglia italy
+ITA	Grotto Castellana	puglia italy
+ITA	Alberobello	puglia italy
+ITA	Polignano a Mare	puglia italy
+ITA	Bari	puglia italy
+ITA	Torre a Mare	puglia italy
+ITA	Bari	puglia italy
+ECU	Quito	amazones
+ECU	El Coca	amazones
+ECU	Nuevo Rocafuerte	amazones
+PER	Cabo Pantoja	amazones
+PER	Santa Clotilde	amazones
+PER	Iquitos	amazones
+PER	Caballococha	amazones
+COL	Puerto Nariño	amazones
+COL	Leticia	amazones
+BRA	Tabatinga	amazones
+BRA	Manaus	amazones
+BRA	Belém	amazones
+BRA	Sao Paolo	amazones
+BRA	Brasilia	amazones
+BRA	Palmeiras	amazones
+BRA	Caeté-Açu	amazones
+BRA	Chapada Diamantina	amazones
+BRA	Caeté-Açu	amazones
+BRA	Lençóis	amazones
+BRA	Salvador de Bahia	amazones
+KAZ	Almaty	mongolia - china
+CHN	Urumqi	mongolia - china
+CHN	Qinggil	mongolia - china
+MNG	Khovd	mongolia - china
+MNG	Olgii	mongolia - china
+MNG	Khoton Lake	mongolia - china
+MNG	Ranger Station	mongolia - china
+MNG	Tsengel	mongolia - china
+MNG	Olgii	mongolia - china
+MNG	Khovd	mongolia - china
+MNG	Ulaanbataar	mongolia - china
+MNG	Nomands world cultural festival	mongolia - china
+MNG	Terelje NP	mongolia - china
+MNG	Ulaanbataar	mongolia - china
+CHN	Hohhot	mongolia - china
+CHN	PingYao	mongolia - china
+CHN	Luoyang	mongolia - china
+CHN	Xi'An	mongolia - china
+CHN	Beijing	mongolia - china
+CHN	Great Wall HuangHua	mongolia - china
+CHN	Beijing	mongolia - china
+CHN	Hong Kong	new zealand
+NZL	Auckland Airport	new zealand
+NZL	Te Awamutu	new zealand
+NZL	New Plymouth	new zealand
+NZL	Pouakai Circuit Reflective Tarn	new zealand
+NZL	New Plymouth	new zealand
+NZL	Forgotten world highway	new zealand
+NZL	Tongariro Crossing	new zealand
+NZL	Taupō	new zealand
+NZL	Waiotapu	new zealand
+NZL	Rotorua	new zealand
+NZL	Tauranga	new zealand
+NZL	Hot Water Beach	new zealand
+NZL	Whitianga	new zealand
+NZL	Coromandel	new zealand
+NZL	Thames	new zealand
+NZL	Auckland Airport	new zealand
+NZL	Queenstown Airport	new zealand
+NZL	Queenstown	new zealand
+NZL	Wānaka	new zealand
+NZL	Rob Roy Glacier	new zealand
+NZL	Blue Pools	new zealand
+NZL	Haast	new zealand
+NZL	Ship Creek	new zealand
+NZL	Monro Beach	new zealand
+NZL	Otto/MacDonalds Camping Area	new zealand
+NZL	Hokitika	new zealand
+NZL	Punakaiki	new zealand
+NZL	Hokitika	new zealand
+NZL	Avalanche Peak	new zealand
+NZL	Castle Hill	new zealand
+NZL	Akaroa Harbour	new zealand
+NZL	Le Bons Bay	new zealand
+NZL	Oxford	new zealand
+NZL	Rakaia Gorge	new zealand
+NZL	Geraldine	new zealand
+NZL	Timaru	new zealand
+NZL	Oamaru	new zealand
+NZL	Timaru	new zealand
+NZL	Fairlie	new zealand
+NZL	Lake Tekapo	new zealand
+NZL	Mueller Hut	new zealand
+NZL	Duntroon	new zealand
+NZL	Oamaru	new zealand
+NZL	Dunedin	new zealand
+NZL	Port Chalmers	new zealand
+NZL	Dunedin	new zealand
+NZL	Sandfly Bay	new zealand
+NZL	Royal Albatross Centre	new zealand
+NZL	Dunedin	new zealand
+NZL	Tunnel Beach	new zealand
+NZL	Owaka	new zealand
+NZL	Curio Bay	new zealand
+NZL	Invercargill	new zealand
+NZL	Mossburn	new zealand
+NZL	Te Anau	new zealand
+NZL	Key Summit	new zealand
+NZL	Milford Sound	new zealand
+NZL	Key Summit	new zealand
+NZL	Mirror Lakes	new zealand
+NZL	Moturau Hut	new zealand
+NZL	Te Anau	new zealand
+NZL	Kingston	new zealand
+NZL	Queenstown	new zealand
+NZL	Glenorchy	new zealand
+NZL	Routeburn Falls	new zealand
+NZL	Lake Mackenzie	new zealand
+NZL	Glenorchy	new zealand
+NZL	Queenstown	new zealand
+NZL	Cromwell	new zealand
+NZL	Lindis Pass Historic Hotel	new zealand
+NZL	Omarama	new zealand
+NZL	Lindis Pass Historic Hotel	new zealand
+NZL	Wānaka	new zealand
+NZL	Rocky Peak Summit	new zealand
+NZL	Wānaka	new zealand
+NZL	Arrowtown	new zealand
+NZL	Queenstown	new zealand
+NZL	Queenstown Airport	new zealand
+NZL	Auckland Airport	new zealand
+NZL	Fitzgerald Road	new zealand
+NZL	CBD Auckland	new zealand
+DEU	Volkach	slovenia
+DEU	Passau	slovenia
+AUT	Vienna	slovenia
+SVN	Zgornje Jezersko	slovenia
+SVN	Kamnik	slovenia
+SVN	Ljubljana	slovenia
+SVN	Kamnik	slovenia
+SVN	Sorica	slovenia
+SVN	Bohinjska Bistrica	slovenia
+SVN	Seven Lakes Valley	slovenia
+SVN	Bohinjska Bistrica	slovenia
+SVN	Viševnik	slovenia
+SVN	Bled	slovenia
+SVN	Kranjska Gora	slovenia
+SVN	Vršič Pass	slovenia
+SVN	Soča	slovenia
+SVN	Bovec	slovenia
+SVN	Kobarid	slovenia
+SVN	Soča	slovenia
+SVN	Kranjska Gora	slovenia
+AUT	Grossglockner Gletscherbahn	slovenia
+AUT	Zell am See	slovenia
+AUT	Kufstein	slovenia
+DEU	Unterhaching	slovenia
+DEU	Munich	slovenia
+DEU	Augsburg	slovenia
+DEU	Kemnath	slovenia
+DEU	Stuttgart	slovenia
+DEU	Tübingen	slovenia
+DEU	Esslingen	slovenia
+GUF	Cayenne	guianas
+GUF	Remire Montjoly	guianas
+GUF	Cayenne	guianas
+GUF	Kourou	guianas
+GUF	Montagne des Singes	guianas
+GUF	Sinnamary	guianas
+GUF	Saint-Laurent-Du-Maroni	guianas
+SUR	Albina	guianas
+SUR	Paramaribo	guianas
+SUR	Brownsweg	guianas
+SUR	Brownsberg	guianas
+SUR	Brownsweg	guianas
+SUR	Paramaribo	guianas
+SUR	Nieuw Nickerie	guianas
+GUY	Moleson Creek	guianas
+GUY	Georgetown	guianas
+GUY	Annai	guianas
+GUY	Rupununi River	guianas
+GUY	Annai	guianas
+GUY	Lethem	guianas
+BRA	Boa Vista	guianas
+BRA	Manaus	guianas
+BRA	Santarém	guianas
+BRA	Jamaraquá	guianas
+BRA	Alter do Chão	guianas
+BRA	Santarém	guianas
+BRA	Belém	guianas
+BRA	Castanhal	guianas
+BRA	São Luís	guianas
+BRA	Santo Amaro do Maranhão	guianas
+BRA	Lençóis Maranhenses	guianas
+BRA	Santo Amaro do Maranhão	guianas
+BRA	Barreirinhas	guianas
+BRA	São Luís	guianas
+BRA	Castanhal	guianas
+BRA	Marudá	guianas
+BRA	Algodoal	guianas
+BRA	Marudá	guianas
+BRA	Castanhal	guianas
+BRA	Belém	guianas
+BRA	Macapá	guianas
+BRA	Oiapoque	guianas
+GUF	Coralie	guianas
+GUF	Cacao	guianas
+GUF	Remire Montjoly	guianas
+GUF	Cayenne	guianas

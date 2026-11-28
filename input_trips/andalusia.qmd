@@ -1,0 +1,17 @@
+---
+title: "Spain, Andalusia; a short visit with many tapas"
+rank: 38
+duration: 5
+categories: "< 10 days"
+time: "winter, 2015"
+description: "If you are in for a small trip in the winter sun, and the Al Hambra is on your way."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "andalusia"
+```
+
+{{< include _generate_trip_x.qmd >}}

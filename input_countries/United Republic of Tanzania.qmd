@@ -1,0 +1,17 @@
+---
+title: "United Republic of Tanzania"
+rank: 65
+duration: 14
+categories: "africa south/east"
+description: "Africa in its stereotype (JAN, 2011; 14 days; budget=12&euro;/day), a lot to offer but unfortunately it stopped being a backpackers country with its huge costs for safaris and only few other things to do."
+image: "_input_flags/United_Republic_of_Tanzania.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "United Republic of Tanzania"
+```
+
+{{< include _generate_country_x.qmd >}}

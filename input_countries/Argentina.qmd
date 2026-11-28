@@ -1,0 +1,17 @@
+---
+title: "Argentina"
+rank: 70
+duration: 28
+categories: "america south & caribbean"
+description: "The southern most country to visit with some tourist highlights (DEC-JAN, 2011-12; 28 days; rock bottom=24&euro;/day) is huge and transport was expensive at the time, cities were boring but the nature is brilliant in certain places. Sometimes people are great too. "
+image: "_input_flags/Argentina.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Argentina"
+```
+
+{{< include _generate_country_x.qmd >}}

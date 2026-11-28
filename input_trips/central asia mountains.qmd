@@ -1,0 +1,17 @@
+---
+title: "Central Asia, and Belarus; hiking Tajikistan"
+rank: 44
+duration: 28
+categories: "< 30 days"
+time: "summer, 2017"
+description: "Hiking in Central Asia with a stopover in Belarus"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "central asia mountains"
+```
+
+{{< include _generate_trip_x.qmd >}}

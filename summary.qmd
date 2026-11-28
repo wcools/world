@@ -1,0 +1,458 @@
+---
+title: Summary
+
+execute:
+  echo: FALSE
+  message: FALSE
+  warning: FALSE
+---
+
+```{r}
+#| label: p_funs_intermediate
+#| output: false
+#| echo: false
+pckgs <- c('tidyverse','kableExtra','rnaturalearth','rnaturalearthdata','lubridate','gt')
+donotshow <- purrr::map(pckgs, library, character.only=TRUE)
+```
+
+```{r}
+# shared fill scale (rank-style)
+scale_fill_world <- function(title = "Value",
+                             low = "#4d4d4d",
+                             high = "#fff3c4",
+                             na  = "#ffb347",
+                             ...) {
+  scale_fill_gradient(
+    name   = title,
+    low    = low,
+    high   = high,
+    na.value = na,
+    ...
+  )
+}
+
+# shared theme
+theme_world <- function() {
+  theme_minimal() +
+    theme(
+      plot.margin      = margin(0, 0, 0, 0, "pt"),
+      axis.text        = element_blank(),
+      axis.ticks       = element_blank(),
+      panel.grid       = element_blank(),
+      panel.border     = element_blank(),
+      legend.title     = element_text(color = "#998", face = "bold", size = 11),
+      legend.text      = element_text(color = "#998", face = "bold", size = 11),
+      plot.background  = element_rect(fill = "transparent", colour = "transparent"),
+      panel.background = element_rect(fill = "transparent", colour = "transparent")
+    )
+}
+```
+
+```{r}
+#| label: run_data
+load('updater.RData')
+```
+
+### Total
+
+```{r}
+#| label: prep_table_UN_countries
+ctr_un <- ctr |> left_join(lib_ctr |> select(ISO3,UN)) |> filter(!is.na(rank))
+```
+
+```{r}
+go_return <- trp_flght |>
+  mutate(
+    date_hour = as.POSIXct(paste(date, hour), format = "%Y-%m-%d %H:%M", tz = "Europe/Brussels")
+  ) |>
+  group_by(id) |>
+  mutate(rnk = 1:n(), slct = rnk %in% c(min(rnk), max(rnk))) |> filter(slct) |> 
+  mutate(rnk = 1:n(), rnk = case_when(rnk == 1 ~ 'go', rnk == 2 ~ 'return')) |>
+  filter(rnk %in% c('go', 'return')) |>
+  select(rnk, date_hour, lag) |>
+  pivot_wider(names_from = rnk, values_from = date_hour) |>
+  mutate(time = round(return - go,2))
+go_return <-go_return |> mutate(go=as.Date(go),return=as.Date(return))
+```
+
+```{r}
+#| label: extract_total
+.tot <- ctr_un |> pull(duration) |> sum(na.rm=TRUE) + 19 # london 3, lille 3, monschau 3, luxembourg 3, amsterdam 3 + 2, paris 2
+.prd <- as.period(interval(as.Date('2000-01-01'), as.Date('2000-01-01')+.tot))
+.prd <- (tot_duration <- sprintf("%d years, %d months and %d days", year(.prd), month(.prd), day(.prd)))
+
+.tot2 <- sum(go_return$time)
+.prd2 <- as.period(interval(as.Date('2000-01-01'), as.Date('2000-01-01')+.tot2))
+.prd2 <- (tot_duration <- sprintf("%d years, %d months and %d days", year(.prd2), month(.prd2), day(.prd2)))
+```
+
+Number of UN countries (including Kosovo): `r nrow(ctr_un)`.  
+Total duration (excluding home country Belgium): `r .tot` days (`r .prd`). 
+
+<!-- Counting from flying out to flying in this is `r .tot2` days (`r .prd2`). something is wrong here or in the manual count -->
+
+```{r}
+#| label: prep_world
+world <- ne_countries(scale = "medium", returnclass = "sf") |> 			
+	mutate(iso_a3_eh=case_when(
+		name_long=="Somaliland"~"SOL",
+		name_long=="Kosovo" ~"KOS",
+		name_long=="Northern Cyprus" ~"CYN", 
+		name_long=="Western Sahara" ~"ESH", 
+		TRUE~iso_a3_eh)
+	)
+```
+
+The world's visited places, and the time spent in each country:
+
+```{r}
+#| label: prep_visited
+map_visit <- world %>%
+	filter(name_long != "Antarctica") %>%
+	left_join(ctr |> rename(iso_a3_eh=ISO3), by = "iso_a3_eh") |>
+	mutate(duration=case_when(country=="Belgium"~99,TRUE~duration))  
+```
+
+```{r}
+#| label: show_map_visited
+#| fig-width: 7.1
+#| fig-height: 2.6
+#| fig-align: center
+#| crop: true
+ggplot(map_visit |> select(duration)) +
+  geom_sf(aes(fill = log(duration + 1)), color="#333331") +
+  coord_sf(expand = FALSE) + 
+  scale_fill_world(
+    title  = "Days",
+    breaks = log(c(4, 8, 16, 32, 64, 128)),
+    labels = c(4, 8, 16, 32, 64, 128)
+  ) +
+  theme_world()
+```
+
+```{r}
+#| eval: false
+(ctr |> left_join(lib_ctr |> select(ISO3,UN)) |> filter(is.na(rank)) |> pull(country), collapse=', ')`.
+```
+
+### Evolution
+
+To show the order... first time visits per country. Note that lower ranks or darker colors reflect countries visited earlier.
+
+```{r}
+#| label: show_map_visited_order
+#| fig-width: 7.1
+#| fig-height: 2.6
+#| fig-align: center
+#| crop: true
+ggplot(map_visit |> select(rank)) +
+  geom_sf(aes(fill = rank), color="#333331") +
+  coord_sf(expand = FALSE) + 
+  scale_fill_world(title = "Rank") +
+  theme_world()
+```
+
+```{r}
+yr_drtn <- trp |> separate(time,c('season','year','after')) |> select(trip_id,trip_name,year,duration)
+```
+
+```{r}
+#| eval: false
+#| label: show_bar
+#| fig-width: 7.1
+#| fig-align: center
+#| crop: true
+df <- yr_drtn |> mutate(year=as.numeric(year))
+ggplot(df, aes(x = year, y = duration)) +
+  geom_col(color = "black", position = "stack") + scale_x_continuous(breaks = sort(unique(df$year))) +
+  theme_minimal() + labs(y='days',x='year') + coord_flip()
+```
+
+### Time and money spent on getting there
+
+For the time spend traveling over the many years, and the price for getting there (and around when with planes).  
+
+```{r}
+trp_flght_prc <- trp_flght |>
+  group_by(id, lag) |> summarize(price=sum(price))
+go_return <- go_return |> full_join(trp_flght_prc)
+```
+
+`r trp_flght_prc  |> filter(price>1000)  |> nrow()` trips took more than 1000€, and the maximum so far was `r max(trp_flght_prc$price)`€. New Zealand was the most expensive to get to (920€), when higher it was due to local flights.
+
+```{r}
+start_month <- 8
+start_day <- 7
+travel_year <- function(d) {
+  y <- year(d)
+  this_start <- as.Date(paste0(y, "-", start_month, "-", start_day))
+  if_else(d >= this_start, y, y - 1)
+}
+flights_split <- go_return |>
+  mutate(
+    ty_start = travel_year(go),
+    ty_end = travel_year(return)
+  ) |>
+  rowwise() |>
+  mutate(ty = list(seq(ty_start, ty_end))) |>
+  unnest(ty) |>
+  mutate(
+    ty_start_date = as.Date(paste0(ty, "-", start_month, "-", start_day)),
+    ty_end_date = as.Date(paste0(ty + 1, "-", start_month, "-", start_day)) - 1,
+    seg_start = pmax(go, ty_start_date),
+    seg_end = pmin(return, ty_end_date)
+  ) |>
+  ungroup()
+flights_plot <- flights_split |>
+  mutate(
+    start_td = as.integer(seg_start - ty_start_date) + 1,
+    end_td = as.integer(seg_end - ty_start_date) + 1,
+    start = as.Date(start_td - 1, origin = "2000-08-07"),
+    end = as.Date(end_td - 1, origin = "2000-08-07")
+  )
+```
+
+```{r}
+#| label: show_gantt
+#| fig-width: 7.1
+#| fig-height: 5.2
+#| fig-align: center
+#| crop: true
+ggplot(
+  flights_plot,
+  aes(x = start, xend = end, y = factor(ty), yend = factor(ty), color=price)
+) +
+  geom_segment(linewidth = 3, lineend = "butt") +
+  scale_colour_gradient(
+    low  = "#FFEBCC",   # pale orange
+    high = "#FF6600",   # vibrant #F60
+    name = "Price"
+  ) + 
+  scale_x_date(
+    date_breaks = "1 month",
+    date_labels = "%b",
+    name = ""
+  ) +
+  labs(y = "August - July year", title = "") +
+  theme_minimal(base_family = "") +
+  theme(
+    plot.background  = element_rect(fill = "grey19", colour = NA),
+    panel.background = element_rect(fill = "grey19", colour = NA),
+    panel.grid.major = element_line(colour = "grey30"),
+    panel.grid.minor = element_line(colour = "grey25"),
+    axis.text        = element_text(colour = "grey90"),
+    axis.title       = element_text(colour = "grey95"),
+    plot.title       = element_text(colour = "grey98"),
+    legend.background = element_rect(fill = "grey19", colour = NA),
+    legend.text       = element_text(colour = "grey90"),
+    legend.title      = element_text(colour = "grey95")
+  )
+
+```
+
+### Regions and subregions
+
+```{r}
+#| tbl-subcap: ["By continent", "By region"]
+#| layout-ncol: 2
+#| echo: false
+
+rgn <- ctr_un |>
+  left_join(lib_ctr) |>
+  group_by(SET) |>
+  summarize(total = sum(duration, na.rm = TRUE), .groups = "drop") |>
+  separate(SET, c("side", "part2", "part"), fill = "left") |>
+  mutate(part = recode(part, "Caribbean" = "America")) |>
+  group_by(part) |>
+  summarize(days = sum(total), month = round(days / 30.5, 2), .groups = "drop") |>
+  arrange(desc(days))
+
+rgns <- ctr_un |>
+  left_join(lib_ctr) |>
+  group_by(SET) |>
+  summarize(total = sum(duration, na.rm = TRUE), .groups = "drop") |>
+  separate(SET, c("side", "part2", "part"), fill = "left") |>
+  unite("side", side, part2, sep = " ", na.rm = TRUE) |>
+  select(region = part, side, days = total) |>
+  arrange(desc(days))
+```
+
+::: {.columns}
+::: {.column width="48%"}
+```{r}
+# left table
+rgn |>
+  gt() |>
+  tab_header(title = "Days spent per continent")
+```
+:::
+
+::: {.column width="48%"}
+```{r}
+# right table
+rgns |>
+  gt() |>
+  tab_header(title = "Days spent per region")
+```
+:::
+:::
+
+
+```{r}
+#| eval: false
+#| label: show_planned_countries
+plnd <- pln_ctr |> left_join(ctr) |> mutate(expected=prob/100*days) |> 
+  arrange(desc(expected)) |> select(-c(rank,description)) |> select(country,prob,days,expected)
+```
+
+```{r}
+#| eval: false
+plnd |> filter(expected >= 3) |>
+  gt() |>
+  tab_header(
+title = "Expected future time to spend per country",
+	subtitle = "probability times duration >= 3"
+  )
+```
+
+```{r}
+#| eval: false
+#| label: prep_planned
+map_plan <- world %>%
+  filter(name_long != "Antarctica") %>%
+	left_join(pln_ctr |> rename(iso_a3_eh=ISO3), by = "iso_a3_eh") |> 
+	mutate(visited=iso_a3_eh %in% (map_visit |> filter(!is.na(rank)) |> pull(iso_a3_eh)))
+```
+
+```{r}
+#| eval: false
+#| label: show_map_planned
+#| fig-width: 7.1
+#| fig-height: 2.5
+#| fig-align: center
+#| crop: true
+ggplot(
+  data = map_plan |>
+    select(iso_a3_eh, visited, prob, days) |>
+    mutate(plan = case_when(visited ~ NA, !visited ~ prob * days / 100))
+) +
+  geom_sf(aes(fill = log(plan + 1)), color="#333331") +
+  coord_sf(expand = FALSE) + 
+  scale_fill_world(
+    title  = "Expected\nDays",
+    breaks = log(c(4, 8, 16, 32, 64, 128)),
+    labels = c(4, 8, 16, 32, 64, 128)
+  ) +
+  theme_world()
+```
+
+```{r}
+#| eval: false
+#| fig-width: 4.4
+#| fig-height: 3.8
+#| fig-align: center
+#| crop: true
+ggplot(
+  data = map_plan |>
+    filter(continent == "Europe") |>
+    select(prob, days)
+) +
+  geom_sf(aes(fill = prob * days / 100), color="#333331") +
+  coord_sf(xlim = c(-10, 40), ylim = c(35, 70), expand=FALSE) +
+  scale_fill_world(title = "Expected\nDays") +
+  theme_world()
+```
+
+```{r}
+#| eval: false
+#| fig-width: 7
+#| fig-height: 6.4
+#| fig-align: center
+#| crop: true
+ggplot(
+  data = map_plan |>
+    filter(continent == "Africa") |>
+    select(prob, days)
+) +
+  geom_sf(aes(fill = prob * days / 100), color="#333331") +
+  coord_sf(expand = FALSE) + 
+  scale_fill_world(title = "Expected\nDays") +
+  theme_world()
+```
+
+```{r}
+#| eval: false
+#| fig-width: 7
+#| fig-height: 5.7
+#| fig-align: center
+#| crop: true
+ggplot(
+  data = map_plan |>
+    filter(continent == "North America") |>
+    select(prob, days)
+) +
+  geom_sf(aes(fill = prob * days / 100), color="#333331") +
+  coord_sf(xlim = c(-170, -50), ylim = c(10, 85), expand=FALSE) +
+  scale_fill_world(title = "Expected\nDays") +
+  theme_world()
+```
+
+```{r}
+#| eval: false
+#| fig-width: 7.9
+#| fig-height: 6.7
+#| fig-align: center
+#| crop: true
+ggplot(
+  data = map_plan |>
+    filter(continent == "South America") |>
+    select(prob, days)
+) +
+  geom_sf(aes(fill = prob * days / 100), color="#333331") +
+  coord_sf(expand = FALSE) + 
+  scale_fill_world(title = "Expected\nDays") +
+  theme_world()
+```
+
+```{r}
+#| eval: false
+#| fig-width: 12
+#| fig-height: 6.7
+#| fig-align: center
+#| crop: true
+ggplot(
+  data = map_plan |>
+    filter(continent == "Asia") |>
+    select(prob, days)
+) +
+  geom_sf(aes(fill = prob * days / 100), color="#333331") +
+  coord_sf(expand = FALSE) + 
+  scale_fill_world(title = "Expected\nDays") +
+  theme_world()
+```
+
+```{r}
+#| eval: false
+#| fig-width: 7
+#| fig-height: 4.6
+#| fig-align: center
+#| crop: true
+ggplot(
+  data = map_plan |>
+    filter(continent == "Oceania") |>
+    select(prob, days)
+) +
+  geom_sf(aes(fill = prob * days / 100), color="#333331") +
+  coord_sf(xlim = c(110, 180), ylim = c(-50, 0), expand=FALSE) +
+  scale_fill_world(title = "Expected\nDays") +
+  theme_world()
+```
+
+<!-- end of the line -->
+
+```{r}
+#| label: save_all
+#| echo: false
+save.image(paste0('Γ_image_',strftime(Sys.time(), format = "%y-%m-%d"),'.RData'))
+```
+ 

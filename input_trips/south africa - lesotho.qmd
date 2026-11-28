@@ -1,0 +1,17 @@
+---
+title: "Southern Africa, again; including Lesotho and eSwatini"
+rank: 41
+duration: 22
+categories: "< 30 days"
+time: "autumn, 2016"
+description: "Filling in some gaps, covering the east of southern africa."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "south africa - lesotho"
+```
+
+{{< include _generate_trip_x.qmd >}}

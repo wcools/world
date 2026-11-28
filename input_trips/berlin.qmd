@@ -1,0 +1,17 @@
+---
+title: "Berlin, city trip"
+rank: 29
+duration: 5
+categories: "< 10 days"
+time: "summer, 2014"
+description: "Just a really great european city."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "berlin"
+```
+
+{{< include _generate_trip_x.qmd >}}

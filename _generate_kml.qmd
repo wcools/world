@@ -1,0 +1,81 @@
+
+```{r}
+#| echo: !expr params_kml$show_code
+#| output: !expr params_kml$show_output
+
+library(dplyr, warn.conflicts = FALSE)
+library(sf)
+library(stringr)
+library(glue)
+
+# Assuming add_coords from previous (or inline)
+add_coords <- function(df, crd, lon = "longitude", lat = "latitude") {
+  df |>
+    left_join(crd, by = intersect(names(df), names(crd))) |>
+    mutate(coordinates = str_glue("{lon},{lat},0")) |>
+    select(-all_of(c(lon, lat)))
+}
+
+# Process data as before (plc_x, trk_x, trp_x, dta, dts)
+# ... (same as refactored version up to dts)
+
+# Parse coordinates to WKT (Well-Known Text) for sf
+parse_coords_wkt <- function(coords_str, geom_type) {
+  pts_str <- str_replace_all(coords_str, " ", ",") # lon1,lat1,0 lon2,lat2,0 -> lon1,lat1,0,lon2,lat2,0
+  pts_str <- gsub("^,", "", pts_str) # trim leading comma if any
+  pts_str <- gsub(",$", "", pts_str) # trim trailing
+  wkt <- case_match(
+    geom_type,
+    "point" ~ str_glue("POINT({pts_str})"),
+    "linestring" ~ str_glue("LINESTRING({pts_str})"),
+    "polygon" ~ str_glue("POLYGON(({pts_str}))") # closed polygon
+  )
+  st_as_sfc(wkt, crs = 4326) # WGS84
+}
+
+# Add geometry column
+dts_sf <- dts |>
+  mutate(
+    geom_type = case_match(
+      type,
+      "place" ~ "point",
+      c("trek", "trip") ~ "linestring",
+      "area" ~ "polygon"
+    ),
+    geometry = map2(coordinates, geom_type, parse_coords_wkt)
+  ) |>
+  st_sf(crs = 4326) |> # promote to sf
+  select(-coordinates, -geom_type) # drop helpers
+
+# Preview
+print(dts_sf)
+
+# Write to KML - sf handles points/lines/polygons automatically!
+st_write(
+  dts_sf,
+  "_output/My World.sf.kml",
+  driver = "KML",
+  layer_options = "Name=place Description=description StyleURL=marker", # maps columns to KML fields
+  delete_dsn = TRUE
+)
+
+# For custom ExtendedData (time, id): sf supports basic, but for full control, add as properties
+dts_sf_ext <- dts_sf |>
+  mutate(
+    Name = place,
+    Description = description,
+    styleUrl = marker
+  )
+
+st_write(
+  dts_sf_ext,
+  "_output/My World.ext.kml",
+  driver = "KML",
+  layer_options = c(
+    "Name=Name",
+    "Description=Description",
+    "StyleURL=styleUrl"
+  ),
+  delete_dsn = TRUE
+)
+```

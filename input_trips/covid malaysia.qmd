@@ -1,0 +1,17 @@
+---
+title: "A big trip turned short, Covid-19"
+rank: 51
+duration: 18
+categories: "< 20 days"
+time: "spring, 2020"
+description: "To fill in some gaps, that did not get filled in."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "covid malaysia"
+```
+
+{{< include _generate_trip_x.qmd >}}

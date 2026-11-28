@@ -1,0 +1,17 @@
+---
+title: "Ecuador"
+rank: 56
+duration: 21
+categories: "america south & caribbean"
+description: "The first visit was just to get to the equator, the second to fill up the most important gaps, and the third to get down the El Napo river towards Iquitos/Manaus. (MAR, 2010; 6 days; budget=8&euro;/day, MAY, 2019; 12 days; budget=13&euro;/day, MAY, 2025; 3 days; budget=18&euro;/day). It gives a more indigenous feel, which was really nice. One day I will go back and include the Galapagos."
+image: "_input_flags/Ecuador.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Ecuador"
+```
+
+{{< include _generate_country_x.qmd >}}

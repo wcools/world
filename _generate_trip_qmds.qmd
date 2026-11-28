@@ -1,0 +1,70 @@
+---
+title: "Generating trip QMD's"
+format: html
+---
+
+```{r}
+library(purrr)
+library(glue)
+library(tidyverse)
+```
+
+```{r}
+load('updater.RData')
+```
+
+
+```{r}
+trp |>
+  mutate(
+    duration_category = cut(
+      duration,
+      breaks = c(-Inf, 9, 19, 29, 59, Inf),
+      labels = c(
+        '< 10 days',
+        '< 20 days',
+        '< 30 days',
+        '< 60 days',
+        '>= 60 days'
+      )
+    )
+  ) |>
+  # left_join(trp_lne) |>
+  purrr::pwalk(function(
+    trip_name,
+    trip,
+    trip_id,
+    time,
+    duration,
+    duration_category,
+    description,
+    ...
+  ) {
+    trip_ <- gsub('"', '\\"', trip)
+    time_ <- time
+    desc_ <- gsub('"', '\\"', description)
+    file_path <- file.path("input_trips", paste0(trip_name, ".qmd"))
+    qmd_text <- glue(
+      "
+        ---
+        title: \"{trip_}\"
+        rank: {trip_id}
+        duration: {duration}
+        categories: \"{duration_category}\"
+        time: \"{time_}\"
+        description: \"{desc_}\"
+        format:
+          html:
+            body-classes: no-title-block
+        ---
+
+        ```{{r}}
+        in_trip <- \"{trip_name}\"
+        ```
+
+        {{{{< include _generate_trip_x.qmd >}}}}
+        "
+    )
+    writeLines(qmd_text, file_path)
+  })
+```

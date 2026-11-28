@@ -1,0 +1,27 @@
+project:
+  type: website
+
+execute:
+  freeze: auto
+
+website:
+  title: "Tripn"
+  open-graph: true # https://quarto.org/docs/websites/website-tools.html#open-graph
+  page-footer: "Makes you wander"
+  navbar:
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Summary
+        href: summary.qmd
+      - text: Countries
+        href: country.qmd
+      - text: Trips
+        href: trip.qmd
+      
+format:
+  html:
+    mainfont: "Orbitron"
+    fontsize: 20px
+    theme: [cosmo, styles.scss] #[default, custom.scss] #[cosmo, styles.scss]
+

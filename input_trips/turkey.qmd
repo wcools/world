@@ -1,0 +1,17 @@
+---
+title: "West and Central Turkey, moving away from Europe"
+rank: 3
+duration: 28
+categories: "< 30 days"
+time: "autumn, 1995"
+description: "A first step towards the east and real traveling, I knew during this month that this was just the beginning when looking towards the east on mount Nimrod."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "turkey"
+```
+
+{{< include _generate_trip_x.qmd >}}

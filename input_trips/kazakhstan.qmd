@@ -1,0 +1,17 @@
+---
+title: "Kazakhstan, a short trip Almaty to Astana"
+rank: 40
+duration: 8
+categories: "< 10 days"
+time: "autumn, 2016"
+description: "Not a tourist country, but still interesting enough for a short visit."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "kazakhstan"
+```
+
+{{< include _generate_trip_x.qmd >}}

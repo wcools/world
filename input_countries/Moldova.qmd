@@ -1,0 +1,17 @@
+---
+title: "Moldova"
+rank: 58
+duration: 3
+categories: "europe south/east"
+description: "One of those strange countries, more money changers than shoe stores (JUN, 2010; 3 days; budget=18&euro;/day). The only reason to come here is because there is really nothing. Oh yeah... it includes autonomous Transnystria, you have to experience it to believe it. "
+image: "_input_flags/Moldova.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Moldova"
+```
+
+{{< include _generate_country_x.qmd >}}

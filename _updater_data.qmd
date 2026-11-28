@@ -1,0 +1,205 @@
+---
+title: my trips data update algorithm
+author: W. Cools
+date: last-modified
+
+execute:
+  echo: FALSE
+  message: FALSE
+  warning: FALSE
+
+params:
+  show_code: FALSE
+---
+
+```{r}
+#| output: false
+#| echo: false
+pckgs <- c('tidyverse', 'kableExtra')
+purrr::map(pckgs, library, character.only = TRUE)
+```
+
+## Data
+
+Data is stored as text files in the `_input` folder.
+
+The files used:
+
+```{r}
+#| echo: !expr params$show_code
+cat(paste(gsub('.txt', '', dir('_input/')), collapse = '\n'), '\n')
+```
+
+[place] is the main file, with info on all places visited, to show my appreciation.
+
+- the identifier: ISO3 - (country) - place
+- visit specifics: time - party
+- my appreciation: description
+
+```{r}
+#| echo: !expr params$show_code
+plc <- read_delim('_input/place.txt', delim = '\t')
+glimpse(plc)
+```
+
+[place_coord] is the support file, with info on coordinates of all places visited
+
+- the identifier: ISO3 - (country) - place
+- coordinates: latitude - longitude
+
+```{r}
+#| echo: !expr params$show_code
+plc_crd <- read_delim('_input/place_coord.txt', delim = '\t')
+glimpse(plc_crd)
+```
+
+[trek] is equivalent to [place] but for treks (with multiple coordinates)
+
+```{r}
+#| echo: !expr params$show_code
+trk <- read_delim('_input/trek.txt', delim = '\t')
+glimpse(trk)
+```
+
+[trek_coord] is equivalent to [place_coord] but with multiple coordinates
+
+```{r}
+#| echo: !expr params$show_code
+trk_crd <- read_delim('_input/trek_coord.txt', delim = '\t')
+glimpse(trk_crd)
+```
+
+[trip] with all trips listed in order
+
+- the identifier: trip_id - (trip_name) - (trip)
+- trip specifics: time - duration
+- my appreciation: description
+
+```{r}
+#| echo: !expr params$show_code
+trp <- read_delim('_input/trip.txt', delim = '\t')
+glimpse(trp)
+```
+
+[trip_line] with all places listed in order of visit, per individual trip
+
+- the identifier: trip_id - (trip) - (name) - place
+- place in trip specifics: party
+- r: add order - unique
+
+```{r}
+#| echo: !expr params$show_code
+trp_lne <- read_delim('_input/trip_line.txt', delim = '\t')
+glimpse(trp_lne)
+```
+
+[country] includes information on visited countries, independent of the time of visit
+
+- the identifier: ISO3 - country
+- country specifics: rank - duration
+- my appreciation: description
+
+```{r}
+#| echo: !expr params$show_code
+ctr <- read_delim('_input/country.txt', delim = '\t')
+glimpse(ctr)
+```
+
+[plan_country] includes information on all countries planned
+
+- the identifier: ISO3 - country
+- country specifics: prob - days - party
+
+```{r}
+#| echo: !expr params$show_code
+pln_ctr <- read_delim('_input/plan_country.txt', delim = '\t')
+glimpse(pln_ctr)
+```
+
+
+[flights] includes information on all flights (or car/bus/train)
+
+- the identifier: trip_name
+- flight specifics: date	company	price	from	to	party	layover
+
+```{r}
+#| echo: !expr params$show_code
+trp_flght <- read_delim('_input/trip_flights.txt', delim = '\t')
+glimpse(trp_flght)
+```
+
+[lib_country] includes information on all countries, independent of the time of visit
+
+- the identifier: ISO3 - country
+- country specifics: SET - UN - _population	_size _density ...
+
+```{r}
+#| echo: !expr params$show_code
+lib_ctr <- read_delim('_input/lib_country.txt', delim = '\t')
+glimpse(lib_ctr)
+```
+
+The data is stored in the `nms` object:
+
+```{r}
+#| echo: !expr params$show_code
+(nms <- tribble(
+  ~object     , ~data                             , ~file              ,
+  "plc"       , "places: info, time and party"    , "place.txt"        ,
+  "trk"       , "treks: info, time and party"     , "trek.txt"         ,
+  "ctr"       , "countries: info and description" , "country.txt"      ,
+  "trp"       , "trips: info, time and duration"  , "trip.txt"         ,
+  "trp_lne"   , "trajectories: place"             , "trip_line.txt"    ,
+  "trp_flght" , "trips: flights"                  , "trip_flights.txt" ,
+  "plc_crd"   , "point coordinates"               , "place_coord.txt"  ,
+  "trk_crd"   , "line coordinates"                , "line_coord.txt"   ,
+  "pln_ctr"   , "planned trips"                   , "plan_country.txt" ,
+  "lib_ctr"   , "country information"             , "lib_country.txt"
+))
+```
+
+The places and treks can be combined per row, stored in the `vsts` object.
+
+```{r}
+#| echo: !expr params$show_code
+vsts <- bind_rows(plc, trk, .id = "set")
+```
+
+Countries can be extended with the planned countries, stored in the `ctrs` object.
+
+```{r}
+#| echo: !expr params$show_code
+ctrs <- pln_ctr |>
+  full_join(ctr) |>
+  full_join(lib_ctr |> select(ISO3, country, SET, UN))
+```
+
+Trip information combines places visited in each country, and the order. The main use is to draw the lines on the map, for which coordinates must be included. All is stored in the `trps` object.
+
+```{r}
+#| echo: !expr params$show_code
+trps <- trp_lne |> right_join(plc_crd) |> full_join(trp)
+```
+
+The objects are saved for use in `updater.RData`
+
+```{r}
+#| echo: !expr params$show_code
+save(
+  nms,
+  plc,
+  trk,
+  ctr,
+  trp,
+  trp_lne,
+  trp_flght,
+  plc_crd,
+  trk_crd,
+  pln_ctr,
+  lib_ctr,
+  vsts,
+  ctrs,
+  trps,
+  file = 'updater.RData'
+)
+```

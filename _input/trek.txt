@@ -1,0 +1,29 @@
+ISO3	country	place	time	party	description
+ARG	Argentina	Fitz Roy Hike	2012-01	solo	For hiking, it is a beautiful spot, all over.
+ARG	Argentina	Hike / Hitchike north of Salta	2012-01	solo	Going north I walked a lot, the scenery was nice.
+ARG	Argentina	Iruya Hike	2012-01	solo	A hike back from Iruya was really nice, with very nice scenery around.
+BOL	Bolivia	Hike Choro trek	2011-11	duo	A very nice downhill trek of 2 days.
+BRA	Chapada Diamantina	2025-06	solo	The most recommended hiking area in Brazil, beautiful vistas, possible to do a through-hike for 5 days, I went up and down for only 2.
+BRA	Rota Fumaça por Baixo	2025-06	solo	Very technical hike through the jungle for at least 2 days, not to be done on your own, with small cascades and rivers, lots of up and down through jungle.
+CRI	Costa Rica	Hike corcovado NP	2010-03	solo	A very nice 2 day hike in and out of the jungle.
+ETH	Ethiopia	Simien mountains Hike	2005-12	solo	The Simien mountains took us 5 days to cover, really beautiful and interesting with our armed guide and donkey to carry our stuff. I loved it, only the days were a bit too short because of hiking only 5 hours a day.
+IDN	Indonesia	Flores villages Hike	2013-03	solo	From Bajawa a hike downhill took me a day, passing several villages and ending at a hot-spring.
+IDN	Indonesia	Hike Sulawesi Rantepao 1	2013-04	solo	through the hills Sad an Batututomonga ... it is very beautiful walking up and down here, with rice fields and traditional houses.
+IDN	Indonesia	Hike Timor Boti	2013-04	solo	From Oilasi a day hike went to Boti, no idea why I did.
+IDN	Indonesia	Kelimutu walk	2013-03	solo	NA
+IDN	Indonesia	Walk Sulawesi Rantepao 2	2013-04	solo	NA
+IDN	Indonesia	Walk Sulawesi Rantepao 3	2013-04	solo	Including a funeral, famous around here, a walk in this area is beautiful.
+IND	India	3 day camel ride	2002-10	solo	The desert is mostly rocks, with a small sandy exception. You see of few tiny villages along the way. Note that a guide will walk near you on your camel. It was ok.
+LKA	Sri Lanka	Tea Country Hike	2014-03	solo	A hike from up to the viewpoint (not really interesting) and further all the way to Bandarawella was very nice.
+MAR	Morocco	Walk Tafraoute	2007-12	solo	The walk in the beautiful area was nice.
+MLI	Mali	Hike Dogon Valley	2008-01	solo	A two day hike through the valley on my own ended up being really nice.
+OMN	Oman	Jebal Akhdar Hike	2014-02	solo	a nice hike down
+OMN	Oman	Misfat Downhill Hike	2014-02	solo	Half day hike from up of Balad Sayd to Misfat
+OMN	Oman	Wadi Ghul Downhill Hike	2014-02	solo	Half day hike down to Wadi Ghul
+PHL	Philippines	Banaue Ricefields Hike	2013-05	duo	A 2 day hike over Pula - Batad was simply brilliant.
+QAT	Qatar	Qatar Desert Trip	2014-03	solo	Couchsurfing brought me to do this desert trip with a bunch of locals, interesting for doing ones. At least I can say I saw half of the country, and it took me less than a day.
+UGA	Uganda	Bognyonyi Walk	2006-02	solo	A walk up to the lake was OK, just for doing something.
+UGA	Uganda	Mahingha Hike	2006-02	solo	It was a nice walk up to the Mahingha mountain.
+VNM	Vietnam	Downhill Hike	2001-11	solo	Instead of paying a tourist price I just walked down, quite interesting with various hill tribes people and villages on my way.
+MNG	Mongolia	Altai Tavan Bogd NP	2025-08	duo	Crossing the altai for 4.5 days, guarded by dogs in the middle of nowhere.
+GUF	French Guiana	Sentier Molokoi	2026-11	solo	Two day jungle crossing.

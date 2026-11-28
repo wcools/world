@@ -1,0 +1,17 @@
+---
+title: "Rockies, cutting through US and Canada"
+rank: 55
+duration: 30
+categories: "< 60 days"
+time: "spring, 2022"
+description: "Another road trip, focused primarily on the mountains, but also to include some authentic cross state driving."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "rockies"
+```
+
+{{< include _generate_trip_x.qmd >}}

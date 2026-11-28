@@ -1,0 +1,17 @@
+---
+title: "Balkan, east; from Budapest to Sofia"
+rank: 15
+duration: 25
+categories: "< 30 days"
+time: "autumn, 2008"
+description: "Just a quick trip in between jobs, these 3 weeks proved very nice."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "hungary - bulgaria"
+```
+
+{{< include _generate_trip_x.qmd >}}

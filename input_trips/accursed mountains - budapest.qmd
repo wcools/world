@@ -1,0 +1,17 @@
+---
+title: "Balkan, cross country hiking the accursed mountains"
+rank: 46
+duration: 15
+categories: "< 20 days"
+time: "summer, 2018"
+description: "A hike in the accursed mountains and a road trip in Serbia"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "accursed mountains - budapest"
+```
+
+{{< include _generate_trip_x.qmd >}}

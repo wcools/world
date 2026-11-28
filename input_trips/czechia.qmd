@@ -1,0 +1,17 @@
+---
+title: "Czech Republic, Praque, road trip, so little time"
+rank: 6
+duration: 3
+categories: "< 10 days"
+time: "autumn, 2000"
+description: "With a few friends to Prague, to spend some of my first earned money."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "czechia"
+```
+
+{{< include _generate_trip_x.qmd >}}

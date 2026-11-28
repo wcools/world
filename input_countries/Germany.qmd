@@ -1,0 +1,17 @@
+---
+title: "Germany"
+rank: 2
+duration: 22
+categories: "europe north/west"
+description: "Maybe not the country to love spontaneously, as a Belgian, but they are probably very similar. Berlin is just great, and cities like Leipzig/Dresden offer a bit the same, a bit of roughness, and many open spaces. Usually I just pass through or go there for hiking."
+image: "_input_flags/Germany.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Germany"
+```
+
+{{< include _generate_country_x.qmd >}}

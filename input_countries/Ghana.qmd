@@ -1,0 +1,17 @@
+---
+title: "Ghana"
+rank: 39
+duration: 18
+categories: "africa north/west/central"
+description: "A friendly lot... with a few national parks, beach and history to keep you busy (JAN, 2008; 17 days; budget=12&euro;/day), just hanging out. It is cheaper than its surrounding countries and has arguably more to offer, and is also just very nice. I saw it referred to as Africa for beginners, I understand."
+image: "_input_flags/Ghana.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Ghana"
+```
+
+{{< include _generate_country_x.qmd >}}

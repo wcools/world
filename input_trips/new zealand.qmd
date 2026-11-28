@@ -1,0 +1,17 @@
+---
+title: "Road trippin through New Zealand"
+rank: 68
+duration: 27
+categories: "< 30 days"
+time: "spring, 2026"
+description: "Covering both the northern and southern island, with a few hikes and a lot of driving through diverse scenery."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "new zealand"
+```
+
+{{< include _generate_trip_x.qmd >}}

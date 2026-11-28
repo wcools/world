@@ -1,0 +1,17 @@
+---
+title: "Turkey"
+rank: 11
+duration: 37
+categories: "asia west"
+description: "Europe and Asia, with marvelous Istanbul in between. I first visited the western and central part (SEP, 1995; 28 days; budget=15&euro;/day) with its historical sites, OK beaches and beautiful nature like amazing Cappadocia. The second time I just crossed it to the east on my way to Iran (SEP, 2002; 7 days; budget=10&euro;/day) with vast natural scenery and untouristed cities. On my way to Georgia I passed by the northern part as well  (MAY, 2012; 2 days). Turkey has a lot to offer for a diverse type of tourists, I enjoyed the vastness and scenery of the east most."
+image: "_input_flags/Turkey.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Turkey"
+```
+
+{{< include _generate_country_x.qmd >}}

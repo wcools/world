@@ -1,0 +1,17 @@
+---
+title: "San Marino"
+rank: 111
+duration: 1
+categories: "europe south/east"
+description: "To put it on my list, because it is near when visiting Firenze"
+image: "_input_flags/San_Marino.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "San Marino"
+```
+
+{{< include _generate_country_x.qmd >}}

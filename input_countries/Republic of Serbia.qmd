@@ -1,0 +1,17 @@
+---
+title: "Republic of Serbia"
+rank: 42
+duration: 9
+categories: "europe south/east"
+description: "Serbia has a little bit of a bad reputation but I enjoyed the vibe out there (OCT, 2008; 4 days; budget=20&euro;/day). The tourist information offices were the sweetest too. I did go back, for a road trip, east-west and south (AUG 2018; 5 days)"
+image: "_input_flags/Republic_of_Serbia.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Republic of Serbia"
+```
+
+{{< include _generate_country_x.qmd >}}

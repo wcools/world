@@ -1,0 +1,17 @@
+---
+title: "Georgia, a short trip, cheap flight, lovely place"
+rank: 22
+duration: 15
+categories: "< 20 days"
+time: "spring, 2012"
+description: "The Caucasus was the next to visit, but because the trip was cut short to two weeks only Georgia I went."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "georgia"
+```
+
+{{< include _generate_trip_x.qmd >}}

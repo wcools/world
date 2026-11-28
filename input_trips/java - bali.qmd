@@ -1,0 +1,17 @@
+---
+title: "Java and Bali, a cheap and exotic first trip far away"
+rank: 4
+duration: 28
+categories: "< 30 days"
+time: "autumn, 1998"
+description: "Now I have left Europe, this month was an eye opener. I was not always easy, and I did not like the Balinese attitude towards tourist but I was hooked."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "java - bali"
+```
+
+{{< include _generate_trip_x.qmd >}}

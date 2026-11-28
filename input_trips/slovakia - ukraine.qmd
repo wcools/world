@@ -1,0 +1,17 @@
+---
+title: "Eastern Europe, north; Bratislava to Kiev"
+rank: 18
+duration: 22
+categories: "< 30 days"
+time: "spring, 2010"
+description: "Why go very far, some countries nearby are really interesting too to spend a few weeks."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "slovakia - ukraine"
+```
+
+{{< include _generate_trip_x.qmd >}}

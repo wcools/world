@@ -1,0 +1,17 @@
+---
+title: "India"
+rank: 21
+duration: 75
+categories: "asia south/central"
+description: "Big and diverse, and it was said that you love it or hate it. At my first visit, in the northern part, I was a bit disappointed because it was not that special and at times simply annoying (OCT and NOV, 2002; 30 days; budget=5&euro;/day). My second visit, in the southern part, was an eye opener with much nicer people and despite boasting less tourist attractions (MAR, 2014; 21 days; budget=7&euro;/day). Third visit, again the north, nices interactions, but too many auto rickshaws. (OCT-NOV, 2024; 24 days; budget=10&euro;/day)."
+image: "_input_flags/India.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "India"
+```
+
+{{< include _generate_country_x.qmd >}}

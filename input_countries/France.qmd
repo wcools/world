@@ -1,0 +1,17 @@
+---
+title: "France"
+rank: 6
+duration: 41
+categories: "europe north/west"
+description: "The world nr 1 tourist country in terms of visitor numbers. I went to the south for my first trip as a 19 year old with my girlfriend (AUG, 1993; 14 days; 25&euro;/day). I went back several times for visiting friends, or hiking. The country has a lot to offer but do not count on too much friendliness if on the tourist track."
+image: "_input_flags/France.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "France"
+```
+
+{{< include _generate_country_x.qmd >}}

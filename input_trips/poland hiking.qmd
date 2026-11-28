@@ -1,0 +1,17 @@
+---
+title: "Poland; a few cities and hiking the tatras"
+rank: 26
+duration: 5
+categories: "< 10 days"
+time: "summer, 2013"
+description: "These days it is cheap traveling by plane, if you have only a long weekend."
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_trip <- "poland hiking"
+```
+
+{{< include _generate_trip_x.qmd >}}

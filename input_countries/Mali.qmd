@@ -1,0 +1,17 @@
+---
+title: "Mali"
+rank: 37
+duration: 14
+categories: "africa north/west/central"
+description: "Touristed as hell, but if you take the time and play the game it is a very nice country with real tourist attractions, even if some are only a name like Timbuktu (JAN, 2008; 14 days; budget=7&euro;/day). Travel can go really slow in these parts. I might cross it again one day."
+image: "_input_flags/Mali.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Mali"
+```
+
+{{< include _generate_country_x.qmd >}}

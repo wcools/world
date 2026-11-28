@@ -1,0 +1,17 @@
+---
+title: "Malawi"
+rank: 64
+duration: 5
+categories: "africa south/east"
+description: "Relax... that is what Malawi is for most tourists, and you typically do that at the lake (JAN, 2011; 5 days; budget=14&euro;/day). I celebrated the new year there, not much more."
+image: "_input_flags/Malawi.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Malawi"
+```
+
+{{< include _generate_country_x.qmd >}}

@@ -1,0 +1,17 @@
+---
+title: "Zambia"
+rank: 63
+duration: 10
+categories: "africa south/east"
+description: "The real Africa, nothing more and nothing less (DEC, 2010; 10 days; budget=12&euro;/day). For tourist there are very expensive game parks. But if waiting for transport and tourist-less small towns are your thing, Zambia is great. I just had the best time with the people, just waiting for the next ride to take off."
+image: "_input_flags/Zambia.PNG"
+format:
+  html:
+    body-classes: no-title-block
+---
+
+```{r}
+in_country <- "Zambia"
+```
+
+{{< include _generate_country_x.qmd >}}
