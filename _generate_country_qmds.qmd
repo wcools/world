@@ -63,7 +63,7 @@ ctr |>
         duration: {duration}
         categories: \"{region_}\"
         description: \"{desc_}\"
-        image: \"../input_flags/{flag_}.PNG\"
+        image: \"../input_flags/{flag_}.png\"
         format:
           html:
             body-classes: no-title-block
