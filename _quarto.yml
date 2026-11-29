@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - "input_flags/*"
 
 execute:
   freeze: auto
