@@ -4,14 +4,11 @@ rank: 46
 duration: 4
 categories: "europe south/east"
 description: "Kosovo is not even considered a country by some, but the borders are there. I just went in for a quick experience (OCT, 2008; 2 days). It felt a bit like visiting Africa, so much infrastructure is simply lacking. It seemed much improved the second time, when I enjoyed the north for hiking (AUG 2018; 2 days)."
-image: "../input_flags/Kosovo.PNG"
+image: "../input_flags/Kosovo.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Kosovo"
-```
 
 {{< include _generate_country_x.qmd >}}

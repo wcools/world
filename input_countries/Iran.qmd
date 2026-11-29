@@ -4,14 +4,11 @@ rank: 19
 duration: 20
 categories: "asia south/central"
 description: "The first time I crossed this country I did not like it too much (2002, SEP; 16 days; budget=6&euro;/day), interesting it was for its specific culture, historical sites, beautiful mosques, mausoleums and museums, but a bit grey and depressing too. The hospitality towards foreigners is amazing. My second visit was more relaxed and enjoyable (AUG, 2012; 4 days)."
-image: "../input_flags/Iran.PNG"
+image: "../input_flags/Iran.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Iran"
-```
 
 {{< include _generate_country_x.qmd >}}

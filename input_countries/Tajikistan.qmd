@@ -4,14 +4,11 @@ rank: 77
 duration: 28
 categories: "asia south/central"
 description: "A bit difficult for traveling on your own because it is rough and public transportation limited, although improving, but it is worth it (SEP, 2012; 14 days; budget=13&euro;/day and AUG, 2017; 14 days; budget=13&euro;/day). The Fann mountains and Pamir highway are amazingly beautiful and the people sometimes very nice. I loved my two day hike near Murgab."
-image: "../input_flags/Tajikistan.PNG"
+image: "../input_flags/Tajikistan.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Tajikistan"
-```
 
 {{< include _generate_country_x.qmd >}}

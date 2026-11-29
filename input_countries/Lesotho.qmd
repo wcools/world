@@ -4,14 +4,11 @@ rank: 101
 duration: 4
 categories: "africa south/east"
 description: "The kingdom in the mountains where you surprisingly never seem to be alone, if it is a road trip you want you are in the right place (OCT, 2016, 4 days)."
-image: "../input_flags/Lesotho.PNG"
+image: "../input_flags/Lesotho.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Lesotho"
-```
 
 {{< include _generate_country_x.qmd >}}

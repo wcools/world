@@ -4,14 +4,11 @@ rank: 113
 duration: 22
 categories: "oceania"
 description: "Still had not made it there, so I guessed I should. I did not do the Overland Trek that I originally planned for, but I did have some nice hikes, and I loved the vibe in the cities (MAR-APR, 2024; 39&euro;/day)."
-image: "../input_flags/Australia.PNG"
+image: "../input_flags/Australia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Australia"
-```
 
 {{< include _generate_country_x.qmd >}}

@@ -4,14 +4,11 @@ rank: 100
 duration: 12
 categories: "asia south/central"
 description: "It is not on many tourist itinerary, and that is quite normal. But still, you may enjoy some of the mountain scenery and the un-touristy atmosphere (SEP, 2016, 8 days, SEP, 2017, 2 days, AUG, 2025, 2 days)."
-image: "../input_flags/Kazakhstan.PNG"
+image: "../input_flags/Kazakhstan.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Kazakhstan"
-```
 
 {{< include _generate_country_x.qmd >}}

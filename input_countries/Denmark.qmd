@@ -4,14 +4,11 @@ rank: 92
 duration: 4
 categories: "europe north/west"
 description: "The visit of Copenhagen was very nice, but the rest was just ok to visit, and while the cities are OK, it is not a place to fully recommend, based on my short stay (SEP, 2014; 4 days; rock bottom road trip=20&euro;/day). "
-image: "../input_flags/Denmark.PNG"
+image: "../input_flags/Denmark.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Denmark"
-```
 
 {{< include _generate_country_x.qmd >}}

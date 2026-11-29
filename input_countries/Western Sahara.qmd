@@ -4,14 +4,11 @@ rank: NA
 duration: 1
 categories: "africa north/west/central"
 description: "Is it a country, I am sure that Morocco disagrees, and in reality where I have been clearly is a part of Morocco, so says the military."
-image: "../input_flags/Western_Sahara.PNG"
+image: "../input_flags/Western_Sahara.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Western Sahara"
-```
 
 {{< include _generate_country_x.qmd >}}

@@ -4,14 +4,11 @@ rank: 13
 duration: 13
 categories: "europe south/east"
 description: "Beautiful Prague was a city trip (SEP, 2001; 3 days) and I crossed the eastern part as part of another trip (JUN, 2010; 3 days; budget=15&euro;/days) and western part as part of a road trip (JUL,2021; 5 days). It was nice being there, although nothing was of particular interest. Well, the beer is cheap, camping is interesting and local."
-image: "../input_flags/Czech_Republic.PNG"
+image: "../input_flags/Czech_Republic.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Czech Republic"
-```
 
 {{< include _generate_country_x.qmd >}}

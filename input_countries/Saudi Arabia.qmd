@@ -4,14 +4,11 @@ rank: 112
 duration: 16
 categories: "asia west"
 description: "Having opened to non-muslims recently, it was maybe a good time to visit this country that is opening up to the west (NOV, 2023, 16 days, budget=30&euro;/day)."
-image: "../input_flags/Saudi_Arabia.PNG"
+image: "../input_flags/Saudi_Arabia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Saudi Arabia"
-```
 
 {{< include _generate_country_x.qmd >}}

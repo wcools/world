@@ -4,14 +4,11 @@ rank: 30
 duration: 21
 categories: "africa south/east"
 description: "I loved it, its roughness and liveliness (JAN, 2006; 21 days; budget=8&euro;/day). There is a castle even, and churches, temples, mountains, and tribes, and more. Travel is very slow. The food was very monotone and kinda awful and you will spent most of your time waiting. Also tourist attractions tend to be a bit pricey."
-image: "../input_flags/Ethiopia.PNG"
+image: "../input_flags/Ethiopia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Ethiopia"
-```
 
 {{< include _generate_country_x.qmd >}}

@@ -4,14 +4,11 @@ rank: 55
 duration: 22
 categories: "america south & caribbean"
 description: "Colombia is rapidly restarting its tourist industry while some parts are still off limits, a second visit brought me to the far south crossing amazones (MAR, 2010; 20 days; budget=14&euro;/day, MAR, 2025; 2 days; budget=18&euro;/day). It is not quite as adventurous as I hoped, but locals are very friendly, there is some history, jungle, beach, outdoor sports, partying and dirt cheap cocaine. Some of the outdoor activities are on a low budget."
-image: "../input_flags/Colombia.PNG"
+image: "../input_flags/Colombia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Colombia"
-```
 
 {{< include _generate_country_x.qmd >}}

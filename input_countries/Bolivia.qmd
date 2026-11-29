@@ -4,14 +4,11 @@ rank: 67
 duration: 27
 categories: "america south & caribbean"
 description: "Best country in south america to travel for most, it is great for many reasons, cheap, indigenous vibe, diverse natural beauty... (NOV-DEC/JAN, 2011-12; 27 days; budget=10&euro;/day). Tourist-wise this may arguably be the most rewarding country in the region. The Salar is one of a kind and the Choro trek is amazing too."
-image: "../input_flags/Bolivia.PNG"
+image: "../input_flags/Bolivia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Bolivia"
-```
 
 {{< include _generate_country_x.qmd >}}

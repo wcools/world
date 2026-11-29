@@ -4,14 +4,11 @@ rank: 3
 duration: 17
 categories: "europe north/west"
 description: "A beautiful country suited particularly well for families and old people, or youth camps, this is also how I got to know this very expensive country. The mountains are great for hiking but they are, like the country, a bit too polished."
-image: "../input_flags/Switzerland.PNG"
+image: "../input_flags/Switzerland.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Switzerland"
-```
 
 {{< include _generate_country_x.qmd >}}

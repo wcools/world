@@ -4,14 +4,11 @@ rank: 83
 duration: 47
 categories: "asia (south) east"
 description: "After a first short visit in transit (JUN, 2013; 2 days) I went back for a month (OCT 2014; 31 days; budget=21&euro;/day). It is a nice place to be, but the distances are huge, prices for tourist attractions are substantial and it is not easy to get around everywhere due to communication difficulties and challenging public transport. I also had a long layover in Xiamen (MAR, 2024; 1 day). After Mongolia we stayed as well (SEP, 2025; 13 days), and a long layover in Hong Kong (FEB, 2026, 1 day)."
-image: "../input_flags/China.PNG"
+image: "../input_flags/China.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "China"
-```
 
 {{< include _generate_country_x.qmd >}}

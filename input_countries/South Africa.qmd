@@ -4,14 +4,11 @@ rank: 60
 duration: 19
 categories: "africa south/east"
 description: "The African backpackers country, whatever your backpacking heart desires. I was happy to leave quickly the first time (NOV, 2010; 5 days; budget=20&euro;/day) because in the end it is all just a bit too smooth and quite boring. The second time it was much better (OCT, 2016; 14 days; budget=30&euro;/day), covering the eastern part with mountains and wildlife instead of just boring cities."
-image: "../input_flags/South_Africa.PNG"
+image: "../input_flags/South_Africa.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "South Africa"
-```
 
 {{< include _generate_country_x.qmd >}}

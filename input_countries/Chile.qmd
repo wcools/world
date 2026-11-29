@@ -4,14 +4,11 @@ rank: 68
 duration: 8
 categories: "america south & caribbean"
 description: "Here you can enjoy the downright amazing Torres del Paine (JAN, 2012; 8 days; rock bottom=23&euro;/day). It is a charming but expensive country, and surprisingly difficult to get around in the south."
-image: "../input_flags/Chile.PNG"
+image: "../input_flags/Chile.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Chile"
-```
 
 {{< include _generate_country_x.qmd >}}

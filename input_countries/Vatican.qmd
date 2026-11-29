@@ -4,14 +4,11 @@ rank: NA
 duration: 1
 categories: "europe south/east"
 description: "Is it a country, is it just a part of Rome ?"
-image: "../input_flags/Vatican.PNG"
+image: "../input_flags/Vatican.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Vatican"
-```
 
 {{< include _generate_country_x.qmd >}}

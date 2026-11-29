@@ -4,14 +4,11 @@ rank: 15
 duration: 19
 categories: "asia (south) east"
 description: "Overrun by tourists, for obvious reasons, cheap, easy, female friendly, superb food and offering a wide range of possibilities: beaches, jungle, cities, temples, ruins... and for being in the center of South East Asia. This country almost has it all if only it would be a bit more of an adventure. So, I personally would skip it for most, based on what I know from my visit (OCT, 2001; 14 days; budget=6&euro;/day). A short second visit on transit in the south I enjoyed again  (MAR, 2020; 5 days; budget=9&euro;/day)."
-image: "../input_flags/Thailand.PNG"
+image: "../input_flags/Thailand.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Thailand"
-```
 
 {{< include _generate_country_x.qmd >}}

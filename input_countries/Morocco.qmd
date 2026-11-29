@@ -4,14 +4,11 @@ rank: 34
 duration: 26
 categories: "africa north/west/central"
 description: "Surprisingly nice given the many negative comments that I heard, Morocco shows its rich history, natural beauty and great food. The first visit only lasted for two weeks (NOV, 2007; 14 days; budget=14&euro;/day) and I went back for another two (OCT, 2019; 13 days; budget=12&euro;/day) for hiking in the northern Rif mountains, the central high atlas and the southern anti-atlas. Rural Morocco is interesting in its own right."
-image: "../input_flags/Morocco.PNG"
+image: "../input_flags/Morocco.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Morocco"
-```
 
 {{< include _generate_country_x.qmd >}}

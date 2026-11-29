@@ -4,14 +4,11 @@ rank: 66
 duration: 47
 categories: "america south & caribbean"
 description: "Machu Pichu country, and much more. A first visit was focused on the south, where Machu Pichu is, a second on hiking north and central, a third on just passing trough the amazones (NOV, 2011; 14 days; budget=14&euro;/day, MAY-JUNE, 2019; 27 days; budget=15&euro;/day, MAY, 2025; 6 days; budget=18&euro;/day). Beautiful scenery, loved the Huayhuash and north."
-image: "../input_flags/Peru.PNG"
+image: "../input_flags/Peru.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Peru"
-```
 
 {{< include _generate_country_x.qmd >}}

@@ -4,14 +4,11 @@ rank: 94
 duration: 18
 categories: "europe north/west"
 description: "It is just beautiful out here, the perfect country for doing a road trip. Note, it is very expensive, so for us budget people it will be basic traveling (SEP, 2014 & AUG, 2015; 13 + 5 days; rock bottom road trip=30&euro;/day). "
-image: "../input_flags/Norway.PNG"
+image: "../input_flags/Norway.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Norway"
-```
 
 {{< include _generate_country_x.qmd >}}

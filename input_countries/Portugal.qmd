@@ -4,14 +4,11 @@ rank: 33
 duration: 12
 categories: "europe south/east"
 description: "The capital, Lisbon, I visited for work, nice atmosphere every evening (AUG, 2006; 7 days), the north from Porto east to north was very nice too (JUN, 2018; 5 days)."
-image: "../input_flags/Portugal.PNG"
+image: "../input_flags/Portugal.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Portugal"
-```
 
 {{< include _generate_country_x.qmd >}}

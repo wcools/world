@@ -4,14 +4,11 @@ rank: 76
 duration: 11
 categories: "asia south/central"
 description: "The Russian style desert police state has touristy Samarkand to lure the tourists (SEP, 2012; 11 days; budget=13&euro;/day). It offers only few things, most of them a bit out of the way and expensive."
-image: "../input_flags/Uzbekistan.PNG"
+image: "../input_flags/Uzbekistan.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Uzbekistan"
-```
 
 {{< include _generate_country_x.qmd >}}

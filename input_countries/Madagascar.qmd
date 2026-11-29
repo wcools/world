@@ -4,14 +4,11 @@ rank: 84
 duration: 29
 categories: "africa south/east"
 description: "One day I would visit this place, I knew, despite fairly high costs of getting there (SEP, 2013; 29 days; budget=9&euro;/day). It is difficult or expensive to get to most of the many national parks but it is a nice country to hang out too and some parts are possible to get to on a budget. Africa-wise it seems a bit more organized, but still..."
-image: "../input_flags/Madagascar.PNG"
+image: "../input_flags/Madagascar.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Madagascar"
-```
 
 {{< include _generate_country_x.qmd >}}

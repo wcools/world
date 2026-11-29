@@ -4,14 +4,11 @@ rank: 99
 duration: 1
 categories: "europe north/west"
 description: "Is it a country, I do not know, it is tiny. The main attraction might be the mountains, similar to neighboring countries. (JUL, 2015, 1/2 day)."
-image: "../input_flags/Liechtenstein.PNG"
+image: "../input_flags/Liechtenstein.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Liechtenstein"
-```
 
 {{< include _generate_country_x.qmd >}}

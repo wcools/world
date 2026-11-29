@@ -4,14 +4,11 @@ rank: 22
 duration: 30
 categories: "asia south/central"
 description: "Known for its easy access to high mountains, I did enjoy the capital, a bit of trekking in the east and the jungle. It is a relaxed place after visiting some Indian cities in the north.. I have not done any serious hikes during my first visit (OCT, 2002; 10 days; budget=5&euro;/day) but I did the Manaslu the second time (OCT, 2024; 20 days; budget=12&euro;/day, 65&euro;/day for the 12 day guided hike)"
-image: "../input_flags/Nepal.PNG"
+image: "../input_flags/Nepal.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Nepal"
-```
 
 {{< include _generate_country_x.qmd >}}

@@ -4,14 +4,11 @@ rank: 87
 duration: 11
 categories: "asia south/central"
 description: "Tourist industry has grown here, ridiculously boosting prices, but for those who are interested there is jungle, tea plantations and beach and even a bit of historical sites (MAR, 2014; 11 days; budget=9&euro;/day)."
-image: "../input_flags/Sri_Lanka.PNG"
+image: "../input_flags/Sri_Lanka.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Sri Lanka"
-```
 
 {{< include _generate_country_x.qmd >}}

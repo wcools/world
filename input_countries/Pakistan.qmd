@@ -4,14 +4,11 @@ rank: 20
 duration: 14
 categories: "asia south/central"
 description: "Really thrilling to cross this country (SEP-OCT, 2002; 14 days; budget=6&euro;/day), off-limits at the time according to the embassies because of fundamentalism and the recent 9/11 attack. I skipped dodgy Karachi but otherwise I did not see anything to be afraid off. The country is interesting and beautiful to explore, with its roughness and diversity, and great hospitality.  The mountains in the north are superb and easy to hike in."
-image: "../input_flags/Pakistan.PNG"
+image: "../input_flags/Pakistan.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Pakistan"
-```
 
 {{< include _generate_country_x.qmd >}}

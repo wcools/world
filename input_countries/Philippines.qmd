@@ -4,14 +4,11 @@ rank: 82
 duration: 21
 categories: "asia (south) east"
 description: "A country just fun to hang out in, with some beaches, mountains, beautiful rice terraces, and other stuff to do as well (MAY, 2013; 21 days; budget=15&euro;/day). It is easy to spend a lot of time here, with rough and slow transport. "
-image: "../input_flags/Philippines.PNG"
+image: "../input_flags/Philippines.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Philippines"
-```
 
 {{< include _generate_country_x.qmd >}}

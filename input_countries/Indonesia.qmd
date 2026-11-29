@@ -4,14 +4,11 @@ rank: 12
 duration: 72
 categories: "asia (south) east"
 description: "This big country has a lot to offer, it is huge and diverse in both culture and nature, with volcanoes, wildlife, jungle, beaches, historical sites. I first visit interesting Java and over-touristed Bali (SEP, 1998; 28 days; 3.5&euro/day), later mountainous Sumatra (SEP, 2001; 14 days; 5&euro;/day) and then the east (APR, 2013; 30 days; 9&euro/day) covering the islands of beautiful Sulawesi, almost tourist free Flores and Western Timor."
-image: "../input_flags/Indonesia.PNG"
+image: "../input_flags/Indonesia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Indonesia"
-```
 
 {{< include _generate_country_x.qmd >}}

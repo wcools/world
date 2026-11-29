@@ -4,14 +4,11 @@ rank: 72
 duration: 13
 categories: "asia west"
 description: "A quick visit proved simply just lovely (MAY, 2012; 13 days; budget=17&euro;/day), the people are so sweet and the food and wine are very nice."
-image: "../input_flags/Georgia.PNG"
+image: "../input_flags/Georgia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Georgia"
-```
 
 {{< include _generate_country_x.qmd >}}

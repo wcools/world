@@ -4,14 +4,11 @@ rank: 32
 duration: 14
 categories: "africa south/east"
 description: "Beautiful scenery with lots of opportunities like safaris, hikes, rafting... and this is certainly not all. Two weeks still did not seem to be sufficient (FEB, 2006; 14 days; budget=8&euro;/day). The north was off limits, and maybe will one day be a hot-spot for traveling."
-image: "../input_flags/Uganda.PNG"
+image: "../input_flags/Uganda.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Uganda"
-```
 
 {{< include _generate_country_x.qmd >}}

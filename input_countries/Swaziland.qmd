@@ -4,14 +4,11 @@ rank: 102
 duration: 4
 categories: "africa south/east"
 description: "If you are in the neighborhood, then it may be fun to visit this small country, now named eSwatini, just to see some little differences, little cities, little towns (OCT, 2016, 4 days)."
-image: "../input_flags/Swaziland.PNG"
+image: "../input_flags/Swaziland.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Swaziland"
-```
 
 {{< include _generate_country_x.qmd >}}

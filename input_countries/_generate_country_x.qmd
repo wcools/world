@@ -68,7 +68,7 @@ ctr_time_paste <- ifelse(
 flag_src <- paste0(
   "../input_flags/",
   gsub(' ', '_', ctr_smry$country),
-  ".PNG"
+  ".png"
 )
 prev_href <- gsub(" ", "%20", paste0(ctr_label_prev, ".html"))
 next_href <- gsub(" ", "%20", paste0(ctr_label_next, ".html"))

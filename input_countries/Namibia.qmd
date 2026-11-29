@@ -4,14 +4,11 @@ rank: 61
 duration: 14
 categories: "africa south/east"
 description: "Brilliant and dramatic scenery versus boring tiny cities (DEC, 2010; 14 days; budget=14&euro;/day). The first week I enjoyed the scenery in the south and the center and the second I enjoyed real Africa up north. It is expensive and you need a car or get very very lucky like me to find a free ride. "
-image: "../input_flags/Namibia.PNG"
+image: "../input_flags/Namibia.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Namibia"
-```
 
 {{< include _generate_country_x.qmd >}}

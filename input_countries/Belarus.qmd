@@ -4,14 +4,11 @@ rank: 105
 duration: 5
 categories: "europe south/east"
 description: "The least touristy country in Europe, largely understandable. But, you would still enjoy a small visit, especially in Minsk, I did (SEP, 2017, 5 days)."
-image: "../input_flags/Belarus.PNG"
+image: "../input_flags/Belarus.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Belarus"
-```
 
 {{< include _generate_country_x.qmd >}}

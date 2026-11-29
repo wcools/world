@@ -4,14 +4,11 @@ rank: 17
 duration: 25
 categories: "asia (south) east"
 description: "My kinda country (NOV-DEC, 2001; 25 days; budget=8&euro;/day). It was not always easy, with communist-like control over the tourist industry, constant lies to get some of your money but also sweet kind interactive and inquisitive people. Enjoy the natural beauty and get a glimpse of old and war history. Love it, or hate it... oh yeah, always stay calm with a smile, that will pay off big time."
-image: "../input_flags/Vietnam.PNG"
+image: "../input_flags/Vietnam.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Vietnam"
-```
 
 {{< include _generate_country_x.qmd >}}

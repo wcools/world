@@ -4813,11 +4813,95 @@
     "_freeze/summary/figure-html/show_map_visited_order-1.png": {
       "checksum": "ea321d430026425b81cb2433ac3b945b"
     },
+    "_generate_country_qmds.html": {
+      "checksum": "8dce9d371fdc45a486f4fe6ebb0e21a1"
+    },
     "_generate_country_qmds.qmd": {
-      "checksum": "7b053f0e97bb827f4513d734c8cca1c6"
+      "checksum": "edf0bf66cd5ca6c1999c25922751752e"
+    },
+    "_generate_country_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css": {
+      "checksum": "9e3ffae467580fdb927a41352e75a2e0"
+    },
+    "_generate_country_qmds_files/libs/bootstrap/bootstrap-icons.css": {
+      "checksum": "886da841d7421705f715f600c5ff11bb"
+    },
+    "_generate_country_qmds_files/libs/bootstrap/bootstrap-icons.woff": {
+      "checksum": "efe54401ef52214fd3b701e23ff88c5f"
+    },
+    "_generate_country_qmds_files/libs/bootstrap/bootstrap.min.js": {
+      "checksum": "e2b09c06f0e714b6144a6788a28e3950"
+    },
+    "_generate_country_qmds_files/libs/clipboard/clipboard.min.js": {
+      "checksum": "15f52a1ee547f2bdd46e56747332ca2d"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/anchor.min.js": {
+      "checksum": "91bcf6cd1fd88fec3f109811e5fc3546"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/axe/axe-check.js": {
+      "checksum": "b4f6a44157bfe20b68b69aabf2f8125d"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/popper.min.js": {
+      "checksum": "3a4a291ccf3f1ea0f82b641542fd3827"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css": {
+      "checksum": "7b89279ff1a6dce999919e0e67d4d9ec"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/quarto.js": {
+      "checksum": "a65a7780c10232b6515cdfb8beaaa221"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/tabsets/tabsets.js": {
+      "checksum": "e8d6a8862b33ccc461f8fd532e05b365"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/tippy.css": {
+      "checksum": "ebd6f8ce46a677e1a4f5f8a8317109a9"
+    },
+    "_generate_country_qmds_files/libs/quarto-html/tippy.umd.min.js": {
+      "checksum": "d828775275749701b48bd9d958814111"
+    },
+    "_generate_trip_qmds.html": {
+      "checksum": "42723962b25877f7ab2e6dcb5346c542"
     },
     "_generate_trip_qmds.qmd": {
       "checksum": "4ec90b3963c3f4e713e4203491a8949b"
+    },
+    "_generate_trip_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css": {
+      "checksum": "9e3ffae467580fdb927a41352e75a2e0"
+    },
+    "_generate_trip_qmds_files/libs/bootstrap/bootstrap-icons.css": {
+      "checksum": "886da841d7421705f715f600c5ff11bb"
+    },
+    "_generate_trip_qmds_files/libs/bootstrap/bootstrap-icons.woff": {
+      "checksum": "efe54401ef52214fd3b701e23ff88c5f"
+    },
+    "_generate_trip_qmds_files/libs/bootstrap/bootstrap.min.js": {
+      "checksum": "e2b09c06f0e714b6144a6788a28e3950"
+    },
+    "_generate_trip_qmds_files/libs/clipboard/clipboard.min.js": {
+      "checksum": "15f52a1ee547f2bdd46e56747332ca2d"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/anchor.min.js": {
+      "checksum": "91bcf6cd1fd88fec3f109811e5fc3546"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/axe/axe-check.js": {
+      "checksum": "b4f6a44157bfe20b68b69aabf2f8125d"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/popper.min.js": {
+      "checksum": "3a4a291ccf3f1ea0f82b641542fd3827"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/quarto-syntax-highlighting-7b89279ff1a6dce999919e0e67d4d9ec.css": {
+      "checksum": "7b89279ff1a6dce999919e0e67d4d9ec"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/quarto.js": {
+      "checksum": "a65a7780c10232b6515cdfb8beaaa221"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/tabsets/tabsets.js": {
+      "checksum": "e8d6a8862b33ccc461f8fd532e05b365"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/tippy.css": {
+      "checksum": "ebd6f8ce46a677e1a4f5f8a8317109a9"
+    },
+    "_generate_trip_qmds_files/libs/quarto-html/tippy.umd.min.js": {
+      "checksum": "d828775275749701b48bd9d958814111"
     },
     "_how_to.html": {
       "checksum": "481295ac3d3ff8649bbcb6a999feb37f"
@@ -5539,367 +5623,688 @@
     "_site/input_countries/Zimbabwe_files/figure-html/unnamed-chunk-4-1.png": {
       "checksum": "5d6344c28fdfd015d029700976c71c55"
     },
-    "_site/input_flags/Albania.PNG": {
+    "_site/input_flags/Afghanistan.png": {
+      "checksum": "828eb5297ad302a03d50ecf4ce6068dc"
+    },
+    "_site/input_flags/Albania.png": {
       "checksum": "040338ce773e92b9006c3742a3ccb98f"
     },
-    "_site/input_flags/Argentina.PNG": {
+    "_site/input_flags/Algeria.png": {
+      "checksum": "23e587cb89215d67431ea87ee5d4302a"
+    },
+    "_site/input_flags/American_Samoa.png": {
+      "checksum": "801f7cab5c8661c44ca78c67cfd83ff1"
+    },
+    "_site/input_flags/Andorra.png": {
+      "checksum": "2a9fe04c83aa4061c394a01e6633cd15"
+    },
+    "_site/input_flags/Angola.png": {
+      "checksum": "c9f382196f5b4babb0c1a4f174fccc8a"
+    },
+    "_site/input_flags/Anguilla.png": {
+      "checksum": "cd7b97862d84725efa9aea16dd45ee97"
+    },
+    "_site/input_flags/Antigua_and_Barbuda.png": {
+      "checksum": "899a9e1d6c47db8fcc225937d684f6a5"
+    },
+    "_site/input_flags/Argentina.png": {
       "checksum": "c868f7196019e32404eedd53af0d4e5b"
     },
-    "_site/input_flags/Australia.PNG": {
+    "_site/input_flags/Armenia.png": {
+      "checksum": "b9aa7ef01098ba087152366ea8d22beb"
+    },
+    "_site/input_flags/Aruba.png": {
+      "checksum": "4d8d0f59009ef4df9cdcfbc0d0c91513"
+    },
+    "_site/input_flags/Australia.png": {
       "checksum": "ec41aa796fb31215d35f1e25645e60a9"
     },
-    "_site/input_flags/Austria.PNG": {
+    "_site/input_flags/Austria.png": {
       "checksum": "97e4da4064073ccb666a3df8e9d5cc38"
     },
-    "_site/input_flags/Bangladesh.PNG": {
+    "_site/input_flags/Azerbaijan.png": {
+      "checksum": "09b255f3f2c0726656a95ef54e4bafeb"
+    },
+    "_site/input_flags/Bahrain.png": {
+      "checksum": "339d157bbbe1fa31ffbc48b3975f3d14"
+    },
+    "_site/input_flags/Bangladesh.png": {
       "checksum": "21805c6952dd935a5b7077104b1e3672"
     },
-    "_site/input_flags/Belarus.PNG": {
+    "_site/input_flags/Barbados.png": {
+      "checksum": "e382aad32610a92ea50728295956af1a"
+    },
+    "_site/input_flags/Belarus.png": {
       "checksum": "0ddc16576548089bd88069b655fbe80a"
     },
-    "_site/input_flags/Belgium.PNG": {
+    "_site/input_flags/Belgium.png": {
       "checksum": "57c0257fb33d8cbdb2e0ab473ad6732a"
     },
-    "_site/input_flags/Belize.PNG": {
+    "_site/input_flags/Belize.png": {
       "checksum": "bf2ce9710602ee6e5fa32f2255cec63f"
     },
-    "_site/input_flags/Benin.PNG": {
+    "_site/input_flags/Benin.png": {
       "checksum": "c4d244d44e96d07f107be0fdd6e24e75"
     },
-    "_site/input_flags/Bolivia.PNG": {
+    "_site/input_flags/Bermuda.png": {
+      "checksum": "9faf443ccf66f39961f2be531e14938f"
+    },
+    "_site/input_flags/Bhutan.png": {
+      "checksum": "ac23586f46f0f33f32e22ca7c0fc38b4"
+    },
+    "_site/input_flags/Bolivia.png": {
       "checksum": "6e408f78cea1368c7e3c203af1880cce"
     },
-    "_site/input_flags/Bosnia_and_Herzegovina.PNG": {
+    "_site/input_flags/Bosnia_and_Herzegovina.png": {
       "checksum": "5c8941a04bdf27f7ee60fb97a4f7fa18"
     },
-    "_site/input_flags/Brazil.PNG": {
+    "_site/input_flags/Botswana.png": {
+      "checksum": "29e24b3c838f2188d06633ecc9dc49d1"
+    },
+    "_site/input_flags/Brazil.png": {
       "checksum": "bc9ea57e32028ff261182fd5665a9f31"
     },
-    "_site/input_flags/Brunei.PNG": {
+    "_site/input_flags/British_Virgin_Islands.png": {
+      "checksum": "e2e56f8e0e0fa8c3d7c39a807d5a13d2"
+    },
+    "_site/input_flags/Brunei.png": {
       "checksum": "9711ed26c9e3c576b9ad94ba1af72f44"
     },
-    "_site/input_flags/Bulgaria.PNG": {
+    "_site/input_flags/Bulgaria.png": {
       "checksum": "a5ea79babbed48408bc9920f2fedbd06"
     },
-    "_site/input_flags/Burkina_Faso.PNG": {
+    "_site/input_flags/Burkina_Faso.png": {
       "checksum": "569e3e2ec689d4ec196e4b5e56c5d1f9"
     },
-    "_site/input_flags/Cambodia.PNG": {
+    "_site/input_flags/Burundi.png": {
+      "checksum": "af67103a4e3c112339902cd50c78722b"
+    },
+    "_site/input_flags/Cambodia.png": {
       "checksum": "98a517b8ec16792c3266f33284ea806b"
     },
-    "_site/input_flags/Canada.PNG": {
+    "_site/input_flags/Cameroon.png": {
+      "checksum": "3115f2ab0d761c2a4922116c0c41477b"
+    },
+    "_site/input_flags/Canada.png": {
       "checksum": "40c066c68a332ca9c4429c273b00e4e0"
     },
-    "_site/input_flags/Chile.PNG": {
+    "_site/input_flags/Cape_Verde.png": {
+      "checksum": "f4745caa457dd18f88537424e47bf0e7"
+    },
+    "_site/input_flags/Cayman_Islands.png": {
+      "checksum": "d1fdcf69fc9bfb9042be73fa51940226"
+    },
+    "_site/input_flags/Central_African_Republic.png": {
+      "checksum": "b1556a1016b6f9e207d0d5ed0169478e"
+    },
+    "_site/input_flags/Chad.png": {
+      "checksum": "69dbd3e06f1bded24d94280569ab4c5b"
+    },
+    "_site/input_flags/Chile.png": {
       "checksum": "df7cd63f9326a33caedaa7a01e6e689e"
     },
-    "_site/input_flags/China.PNG": {
+    "_site/input_flags/China.png": {
       "checksum": "4f2965a71920309b7f4f4c1536a73749"
     },
-    "_site/input_flags/Colombia.PNG": {
+    "_site/input_flags/Christmas_Island.png": {
+      "checksum": "ba5aebecc6cecaad5a88c25b7198a54c"
+    },
+    "_site/input_flags/Colombia.png": {
       "checksum": "6c5ac56c5895acb0de3fc3692f2a6af0"
     },
-    "_site/input_flags/Costa_Rica.PNG": {
+    "_site/input_flags/Comoros.png": {
+      "checksum": "80c99dbb096d0ca41e9caba2a3591ff3"
+    },
+    "_site/input_flags/Cook_Islands.png": {
+      "checksum": "4dd144862ecbc9f69250c51c6a9bcf14"
+    },
+    "_site/input_flags/Costa_Rica.png": {
       "checksum": "19ed7ea836a345b080fdfae0909f0fcd"
     },
-    "_site/input_flags/Croatia.PNG": {
+    "_site/input_flags/Croatia.png": {
       "checksum": "ba2bedf7b6db0434c854aa97c1681f19"
     },
-    "_site/input_flags/Cuba.PNG": {
+    "_site/input_flags/Cuba.png": {
       "checksum": "1ea33000e97a68d2ff0b50f89e786ef9"
     },
-    "_site/input_flags/Cyprus.PNG": {
+    "_site/input_flags/Cyprus.png": {
       "checksum": "10a6d88d6de542f516e47bc8504c28a5"
     },
-    "_site/input_flags/Czech_Republic.PNG": {
+    "_site/input_flags/Czech_Republic.png": {
       "checksum": "b7983921e590e75a1035732db1b3b416"
     },
-    "_site/input_flags/Denmark.PNG": {
+    "_site/input_flags/Democratic_Republic_of_the_Congo.png": {
+      "checksum": "168db86f1af38c4895365a9c94db7f58"
+    },
+    "_site/input_flags/Denmark.png": {
       "checksum": "2122d807a2b694a603202a1d78cc485b"
     },
-    "_site/input_flags/Ecuador.PNG": {
+    "_site/input_flags/Djibouti.png": {
+      "checksum": "5bfa39f37ed855bc66aaa09a32535391"
+    },
+    "_site/input_flags/Dominica.png": {
+      "checksum": "dc58460f46680c163bad5421e5c125e1"
+    },
+    "_site/input_flags/Dominican_Republic.png": {
+      "checksum": "553a8a7b17a5d7dcce0a084d52faddbe"
+    },
+    "_site/input_flags/East_Timor.png": {
+      "checksum": "05a56068d086b7c2e64d6d0e7a11b29e"
+    },
+    "_site/input_flags/Ecuador.png": {
       "checksum": "13eaba1993fe8d5720059f1a5dc64507"
     },
-    "_site/input_flags/Egypt.PNG": {
+    "_site/input_flags/Egypt.png": {
       "checksum": "87102eb4f03297ae16f0443803eeb828"
     },
-    "_site/input_flags/El_Salvador.PNG": {
+    "_site/input_flags/El_Salvador.png": {
       "checksum": "355b48c5993efa26da9e32954cabfa42"
     },
-    "_site/input_flags/Ethiopia.PNG": {
+    "_site/input_flags/Equatorial_Guinea.png": {
+      "checksum": "88f29b5d44e39be051e432214b5f8138"
+    },
+    "_site/input_flags/Eritrea.png": {
+      "checksum": "347b21fafbdd883e7f461e5fe1348292"
+    },
+    "_site/input_flags/Estonia.png": {
+      "checksum": "43d477d028e2e58f800c39ba0248df9c"
+    },
+    "_site/input_flags/Ethiopia.png": {
       "checksum": "e180820b8bfde31b91be792605281daf"
     },
-    "_site/input_flags/France.PNG": {
+    "_site/input_flags/Falkland_Islands.png": {
+      "checksum": "a72961016f1a60dbb0f0520521704e76"
+    },
+    "_site/input_flags/Faroe_Islands.png": {
+      "checksum": "0c3d782cc315050e8855859ee7fc5cd1"
+    },
+    "_site/input_flags/Fiji.png": {
+      "checksum": "f00d2995a3c67ed149fd10807fb4bc5a"
+    },
+    "_site/input_flags/Finland.png": {
+      "checksum": "62ec22d8c72a8f219f15270bc990c5d8"
+    },
+    "_site/input_flags/France.png": {
       "checksum": "1f6e9e2535ec1089df3ea898a304e110"
     },
-    "_site/input_flags/French_Guiana.PNG": {
+    "_site/input_flags/French_Guiana.png": {
       "checksum": "1f6e9e2535ec1089df3ea898a304e110"
     },
-    "_site/input_flags/Gambia.PNG": {
+    "_site/input_flags/French_Polynesia.png": {
+      "checksum": "4694f912b099a41c6e51ab1a29700567"
+    },
+    "_site/input_flags/Gabon.png": {
+      "checksum": "19c5f3023ce95af867c8b33ecf5efeac"
+    },
+    "_site/input_flags/Gambia.png": {
       "checksum": "1aef85cee06b26605de607c6aa2be285"
     },
-    "_site/input_flags/Georgia.PNG": {
+    "_site/input_flags/Georgia.png": {
       "checksum": "849d096b03944c5eebe4575fe2195e97"
     },
-    "_site/input_flags/Germany.PNG": {
+    "_site/input_flags/Germany.png": {
       "checksum": "7d842c185817f6e72395e02798baa6aa"
     },
-    "_site/input_flags/Ghana.PNG": {
+    "_site/input_flags/Ghana.png": {
       "checksum": "72190bf3ed11cd28c24afa01b3ed5373"
     },
-    "_site/input_flags/Greece.PNG": {
+    "_site/input_flags/Gibraltar.png": {
+      "checksum": "69a623c9f8115f5c737a30775792a9ef"
+    },
+    "_site/input_flags/Greece.png": {
       "checksum": "58ddcc6d2df17672e70c44b41f61a4a5"
     },
-    "_site/input_flags/Guatemala.PNG": {
+    "_site/input_flags/Greenland.png": {
+      "checksum": "c8b45770f9be3facf69920c0d2ec3aac"
+    },
+    "_site/input_flags/Grenada.png": {
+      "checksum": "3d3025ece82276c1e92475310c74cc74"
+    },
+    "_site/input_flags/Guam.png": {
+      "checksum": "54b02462834a0aa84c59fdea2bc71e1b"
+    },
+    "_site/input_flags/Guatemala.png": {
       "checksum": "e1b6d8ef7da8ae62c22d93aefa8e51d4"
     },
-    "_site/input_flags/Guyana.PNG": {
+    "_site/input_flags/Guinea.png": {
+      "checksum": "cc0ecf8fc30e757a111df2c1c72cebda"
+    },
+    "_site/input_flags/Guinea_Bissau.png": {
+      "checksum": "93d91cb1c3c594e497c99d6663d92545"
+    },
+    "_site/input_flags/Guyana.png": {
       "checksum": "60b0a8a5fcf54bb7e546c8e3fdd4d681"
     },
-    "_site/input_flags/Honduras.PNG": {
+    "_site/input_flags/Haiti.png": {
+      "checksum": "68546ec3cf86f723b7c85205d8befed8"
+    },
+    "_site/input_flags/Honduras.png": {
       "checksum": "60057d7fa56002b2ef9507d7dbf881c3"
     },
-    "_site/input_flags/Hungary.PNG": {
+    "_site/input_flags/Hong_Kong.png": {
+      "checksum": "cb67b119a0596d242454031e77bc7252"
+    },
+    "_site/input_flags/Hungary.png": {
       "checksum": "ad9b0a1fb2dd6a0690c896da5dda30c0"
     },
-    "_site/input_flags/Iceland.PNG": {
+    "_site/input_flags/Iceland.png": {
       "checksum": "6c74a42821fec02b62984200ac44aa7f"
     },
-    "_site/input_flags/India.PNG": {
+    "_site/input_flags/India.png": {
       "checksum": "0c271a99c6decd09e128b7416522ce8b"
     },
-    "_site/input_flags/Indonesia.PNG": {
+    "_site/input_flags/Indonesia.png": {
       "checksum": "c4f03437a0baad85a8fef8a41c6f35bd"
     },
-    "_site/input_flags/Iran.PNG": {
+    "_site/input_flags/Iran.png": {
       "checksum": "ccdd4510190d99f89f524337e6b08e11"
     },
-    "_site/input_flags/Ireland.PNG": {
+    "_site/input_flags/Iraq.png": {
+      "checksum": "76fe54080255c65570dbb98e77c1be01"
+    },
+    "_site/input_flags/Ireland.png": {
       "checksum": "eae8b673002f813cac1ae30ae99943bd"
     },
-    "_site/input_flags/Israel.PNG": {
+    "_site/input_flags/Israel.png": {
       "checksum": "a18d5acbda646a558f72b599bf835140"
     },
-    "_site/input_flags/Italy.PNG": {
+    "_site/input_flags/Italy.png": {
       "checksum": "aab2564c3e22dd2d35358943c1eab1ee"
     },
-    "_site/input_flags/Japan.PNG": {
+    "_site/input_flags/Ivory_Coast.png": {
+      "checksum": "373394f9631416e94f0d0a5ad3960c20"
+    },
+    "_site/input_flags/Jamaica.png": {
+      "checksum": "c954e1038c34bedc0b57ecda939807d5"
+    },
+    "_site/input_flags/Japan.png": {
       "checksum": "923256831b3af12d4efd66c7d6ce17ac"
     },
-    "_site/input_flags/Jordan.PNG": {
+    "_site/input_flags/Jordan.png": {
       "checksum": "52f080921c17b1008458084a51c82ab5"
     },
-    "_site/input_flags/Kazakhstan.PNG": {
+    "_site/input_flags/Kazakhstan.png": {
       "checksum": "0899baaa4450647d5ee2a9a51a33076a"
     },
-    "_site/input_flags/Kenya.PNG": {
+    "_site/input_flags/Kenya.png": {
       "checksum": "ad59c958c26c59096e66bd26706cecb9"
     },
-    "_site/input_flags/Kosovo.PNG": {
+    "_site/input_flags/Kiribati.png": {
+      "checksum": "960293e67873d84b387edd19692cda6b"
+    },
+    "_site/input_flags/Kosovo.png": {
       "checksum": "ce373b58f04757858b394029688b1b7a"
     },
-    "_site/input_flags/Kyrgyzstan.PNG": {
+    "_site/input_flags/Kuwait.png": {
+      "checksum": "b7dcfb54f443b497bc3402a7ce3c1522"
+    },
+    "_site/input_flags/Kyrgyzstan.png": {
       "checksum": "1d8d2f876aad8c7e5f5f392f5f270694"
     },
-    "_site/input_flags/Laos.PNG": {
+    "_site/input_flags/Laos.png": {
       "checksum": "23b88d5adf686bdf92dc4f847916c17d"
     },
-    "_site/input_flags/Lesotho.PNG": {
+    "_site/input_flags/Latvia.png": {
+      "checksum": "8d63cd98c41ff19fab7a89f89025f46e"
+    },
+    "_site/input_flags/Lebanon.png": {
+      "checksum": "5b85df90c505af60f2b20ba9d02510c2"
+    },
+    "_site/input_flags/Lesotho.png": {
       "checksum": "d3dc1b2e6c6998b717371ce156636bad"
     },
-    "_site/input_flags/Liechtenstein.PNG": {
+    "_site/input_flags/Liberia.png": {
+      "checksum": "2ae4ff13e32f5207628810af6fa18675"
+    },
+    "_site/input_flags/Libya.png": {
+      "checksum": "1197db424e41eb55ef27b58ec5cb7230"
+    },
+    "_site/input_flags/Liechtenstein.png": {
       "checksum": "c528a89acb478424014e7017bf286c64"
     },
-    "_site/input_flags/Luxembourg.PNG": {
+    "_site/input_flags/Lithuania.png": {
+      "checksum": "0caeee77e4354e0071751deca834803b"
+    },
+    "_site/input_flags/Luxembourg.png": {
       "checksum": "e127e2fd3e8e39a9f2a57d708b4cf2d9"
     },
-    "_site/input_flags/Macedonia.PNG": {
+    "_site/input_flags/Macau.png": {
+      "checksum": "d0a7afff87c792b3127f192db6ba0ffd"
+    },
+    "_site/input_flags/Macedonia.png": {
       "checksum": "3133b5890a786ed2fa2dd40cb166ac14"
     },
-    "_site/input_flags/Madagascar.PNG": {
+    "_site/input_flags/Madagascar.png": {
       "checksum": "635a70c62996b645916c2180c730f7f0"
     },
-    "_site/input_flags/Malawi.PNG": {
+    "_site/input_flags/Malawi.png": {
       "checksum": "c73df9ecbd980e562f3f1ac7628295a9"
     },
-    "_site/input_flags/Malaysia.PNG": {
+    "_site/input_flags/Malaysia.png": {
       "checksum": "a0ab6c175d9b5fd41e7e17d3f85f828e"
     },
-    "_site/input_flags/Mali.PNG": {
+    "_site/input_flags/Maldives.png": {
+      "checksum": "0ee59ba58b40f6605c78bad592c05c2d"
+    },
+    "_site/input_flags/Mali.png": {
       "checksum": "c37c6a391597b5b13c75b6c9b8a15f31"
     },
-    "_site/input_flags/Mauritania.PNG": {
+    "_site/input_flags/Malta.png": {
+      "checksum": "daf854501f4b38e2c73f0f2a0368fd7a"
+    },
+    "_site/input_flags/Marshall_Islands.png": {
+      "checksum": "c76b184d5ff90ec8c152d16f08134f6b"
+    },
+    "_site/input_flags/Martinique.png": {
+      "checksum": "1f6e9e2535ec1089df3ea898a304e110"
+    },
+    "_site/input_flags/Mauritania.png": {
       "checksum": "853c8a72804d67c9fc56ccb57722abeb"
     },
-    "_site/input_flags/Mexico.PNG": {
+    "_site/input_flags/Mauritius.png": {
+      "checksum": "d8da3ef13c88f42f9461f22c7e8778d1"
+    },
+    "_site/input_flags/Mexico.png": {
       "checksum": "8b52af7ff08994f6c145bf1c881c9960"
     },
-    "_site/input_flags/Moldova.PNG": {
+    "_site/input_flags/Micronesia.png": {
+      "checksum": "44a26234a649094abef51c3770a3c9c2"
+    },
+    "_site/input_flags/Moldova.png": {
       "checksum": "b39e0c80a1215b32c23cc5fa1ad10670"
     },
-    "_site/input_flags/Monaco.PNG": {
+    "_site/input_flags/Monaco.png": {
       "checksum": "254cc2260802994b6a67f20776f01da2"
     },
-    "_site/input_flags/Mongolia.PNG": {
+    "_site/input_flags/Mongolia.png": {
       "checksum": "1a1af4b4e21a8e6947897b84030c5bf4"
     },
-    "_site/input_flags/Montenegro.PNG": {
+    "_site/input_flags/Montenegro.png": {
       "checksum": "8d039e923f0dacada801898e167c932c"
     },
-    "_site/input_flags/Morocco.PNG": {
+    "_site/input_flags/Montserrat.png": {
+      "checksum": "9b7dad4a4a5321392f10984dfc84a530"
+    },
+    "_site/input_flags/Morocco.png": {
       "checksum": "62a7376637a3a35cf2b6eb96d2e4b314"
     },
-    "_site/input_flags/Myanmar.PNG": {
+    "_site/input_flags/Mozambique.png": {
+      "checksum": "e9d1e4da9a2e6622ace381dbccb6dc23"
+    },
+    "_site/input_flags/Myanmar.png": {
       "checksum": "874c77ceaba3437489c94a936a9769a4"
     },
-    "_site/input_flags/Namibia.PNG": {
+    "_site/input_flags/Namibia.png": {
       "checksum": "7b1e172e7705a1999a23edcc7ed978ab"
     },
-    "_site/input_flags/Nepal.PNG": {
+    "_site/input_flags/Nauru.png": {
+      "checksum": "6f0519b9cc4f793cab5c396db5cf64d7"
+    },
+    "_site/input_flags/Nepal.png": {
       "checksum": "0581182141683afdebe9ed642d5d0f8e"
     },
-    "_site/input_flags/Netherlands.PNG": {
+    "_site/input_flags/Netherlands.png": {
       "checksum": "a92da1c49d12924da9218ff404bfdd56"
     },
-    "_site/input_flags/New_Zealand.PNG": {
+    "_site/input_flags/Netherlands_Antilles.png": {
+      "checksum": "149b5aae0e1137c8647e580ac47e56a4"
+    },
+    "_site/input_flags/New_Zealand.png": {
       "checksum": "00bea178d0c96882aac2289f94e47f61"
     },
-    "_site/input_flags/Nicaragua.PNG": {
+    "_site/input_flags/Nicaragua.png": {
       "checksum": "40a771326d1fddaff8b3352bc091e8ca"
     },
-    "_site/input_flags/Norway.PNG": {
+    "_site/input_flags/Niger.png": {
+      "checksum": "8d1b843b43bb0212a0c8e6768d431049"
+    },
+    "_site/input_flags/Nigeria.png": {
+      "checksum": "0ab6abea33a76a8b3780762a6f586c83"
+    },
+    "_site/input_flags/Niue.png": {
+      "checksum": "15d76fd6fa96a6f574c1e203db1a8a5e"
+    },
+    "_site/input_flags/Norfolk_Island.png": {
+      "checksum": "50cc5032e1eecb99cd26281ed865ed55"
+    },
+    "_site/input_flags/North_Korea.png": {
+      "checksum": "78eb437e6a5c30a5092dc4c21ee12d18"
+    },
+    "_site/input_flags/Norway.png": {
       "checksum": "113b0a00b313bc4b08eb633b8665c640"
     },
-    "_site/input_flags/Oman.PNG": {
+    "_site/input_flags/Oman.png": {
       "checksum": "2b142b990bf399558799393d6c297152"
     },
-    "_site/input_flags/Pakistan.PNG": {
+    "_site/input_flags/Pakistan.png": {
       "checksum": "8f6cdd0ab348de0dac14407887565e8e"
     },
-    "_site/input_flags/Panama.PNG": {
+    "_site/input_flags/Palau.png": {
+      "checksum": "33106d808c2dca0e6128842d1e9a24a9"
+    },
+    "_site/input_flags/Panama.png": {
       "checksum": "22c5f0098021749f4d236c5c6dcb4c7d"
     },
-    "_site/input_flags/Paraguay.PNG": {
+    "_site/input_flags/Papua_New_Guinea.png": {
+      "checksum": "e6f496f71b119bcb57bbe05b78ce51e7"
+    },
+    "_site/input_flags/Paraguay.png": {
       "checksum": "6c1f6323569b4b73e5c78c062101ba07"
     },
-    "_site/input_flags/Peru.PNG": {
+    "_site/input_flags/Peru.png": {
       "checksum": "27e265af5b83b31ea1748cabe9cde640"
     },
-    "_site/input_flags/Philippines.PNG": {
+    "_site/input_flags/Philippines.png": {
       "checksum": "2fc0dcdfa1e376fc1ce751dd4793c3f0"
     },
-    "_site/input_flags/Poland.PNG": {
+    "_site/input_flags/Pitcairn_Islands.png": {
+      "checksum": "84815047d49815917dc379d3e8fa0484"
+    },
+    "_site/input_flags/Poland.png": {
       "checksum": "19f9c5bf910abee48f83264b9bbbaa0c"
     },
-    "_site/input_flags/Portugal.PNG": {
+    "_site/input_flags/Portugal.png": {
       "checksum": "3dc3c53c8950ee527f8fac025a6ac0f3"
     },
-    "_site/input_flags/Qatar.PNG": {
+    "_site/input_flags/Puerto_Rico.png": {
+      "checksum": "f4f8becf16845921f8841fc651378bb5"
+    },
+    "_site/input_flags/Qatar.png": {
       "checksum": "a6398b81fbbe2edf078ca688a0a0c2ae"
     },
-    "_site/input_flags/Republic_of_Serbia.PNG": {
+    "_site/input_flags/Republic_of_Serbia.png": {
       "checksum": "977ee5294c9a838ca35f798d8776945a"
     },
-    "_site/input_flags/Romania.PNG": {
+    "_site/input_flags/Republic_of_the_Congo.png": {
+      "checksum": "ca67a81babc50cb5bbc371f330ede9a3"
+    },
+    "_site/input_flags/Romania.png": {
       "checksum": "6c44acb6ae89c091290cc3c180ecb2ff"
     },
-    "_site/input_flags/Russia.PNG": {
+    "_site/input_flags/Russia.png": {
       "checksum": "920daf59e7e950c7d8caf64c4009602a"
     },
-    "_site/input_flags/San_Marino.PNG": {
+    "_site/input_flags/Rwanda.png": {
+      "checksum": "35c2af79d35d7a055dc2721e4e4b6a6c"
+    },
+    "_site/input_flags/Saint_Kitts_and_Nevis.png": {
+      "checksum": "458b3b41d3191029a3420a73f31433bc"
+    },
+    "_site/input_flags/Saint_Lucia.png": {
+      "checksum": "98059bd0b5028ca40498737bce056863"
+    },
+    "_site/input_flags/Saint_Pierre.png": {
+      "checksum": "a6daafa36d374db43a03ecf5fd9605fb"
+    },
+    "_site/input_flags/Saint_Vicent_and_the_Grenadines.png": {
+      "checksum": "a91c432d38e66b25faf3e1c58c6333bd"
+    },
+    "_site/input_flags/Samoa.png": {
+      "checksum": "4ea814ac8249bdaeba24a0f9dc96535c"
+    },
+    "_site/input_flags/San_Marino.png": {
       "checksum": "5258ca2a7fd5c50d8fc782d7ae3236e0"
     },
-    "_site/input_flags/Saudi_Arabia.PNG": {
+    "_site/input_flags/Sao_Tome_and_Príncipe.png": {
+      "checksum": "a0aa3825b535e23c0afd7e8128571434"
+    },
+    "_site/input_flags/Saudi_Arabia.png": {
       "checksum": "87e71de64e12433c2aef3489e1c50a92"
     },
-    "_site/input_flags/Senegal.PNG": {
+    "_site/input_flags/Senegal.png": {
       "checksum": "a58243695a1ccaacf5b7e816923e021a"
     },
-    "_site/input_flags/Singapore.PNG": {
+    "_site/input_flags/Serbia_and_Montenegro.png": {
+      "checksum": "8deb02a4461506d582b0a69cfa4da268"
+    },
+    "_site/input_flags/Seychelles.png": {
+      "checksum": "ee481fec28363ccc04c1972e872cffd8"
+    },
+    "_site/input_flags/Sierra_Leone.png": {
+      "checksum": "fa32eae370e9989e78a405812cbb43f5"
+    },
+    "_site/input_flags/Singapore.png": {
       "checksum": "7e53d096ecfdccf8d272429530b9ea7e"
     },
-    "_site/input_flags/Slovakia.PNG": {
+    "_site/input_flags/Slovakia.png": {
       "checksum": "6093bb717cdd6fb26163a3846e6ecdc4"
     },
-    "_site/input_flags/Slovenia.PNG": {
+    "_site/input_flags/Slovenia.png": {
       "checksum": "3ae57c2a279aa0675df3c131ed0922d2"
     },
-    "_site/input_flags/South_Africa.PNG": {
+    "_site/input_flags/Soloman_Islands.png": {
+      "checksum": "ef90d07b38510b5b92219a13289bd1cf"
+    },
+    "_site/input_flags/Somalia.png": {
+      "checksum": "39049deb1b3543434b34859214356396"
+    },
+    "_site/input_flags/South_Africa.png": {
       "checksum": "6c3f7132d00fafa301740255e9464a7d"
     },
-    "_site/input_flags/Spain.PNG": {
+    "_site/input_flags/South_Georgia_and_South_Sandwich_Islands.png": {
+      "checksum": "e671c673de64ff69210b3b9c84adc96c"
+    },
+    "_site/input_flags/South_Korea.png": {
+      "checksum": "7c4c768f8b102763b51b93a35ced1bdb"
+    },
+    "_site/input_flags/Soviet_Union.png": {
+      "checksum": "3b6954128c1ecfcc58389dd483b06178"
+    },
+    "_site/input_flags/Spain.png": {
       "checksum": "52460eba5c7504ee183fb257fdb555f3"
     },
-    "_site/input_flags/Sri_Lanka.PNG": {
+    "_site/input_flags/Sri_Lanka.png": {
       "checksum": "928eb56252f68fa370c3e4ac97545b1c"
     },
-    "_site/input_flags/Sudan.PNG": {
+    "_site/input_flags/Sudan.png": {
       "checksum": "05a284ffadf72999ac88af66da7af076"
     },
-    "_site/input_flags/Suriname.PNG": {
+    "_site/input_flags/Suriname.png": {
       "checksum": "57b988077c4fb501f3bf37c725fbce6f"
     },
-    "_site/input_flags/Swaziland.PNG": {
+    "_site/input_flags/Swaziland.png": {
       "checksum": "c5513071ad21098b3ebe3da29cbc74b7"
     },
-    "_site/input_flags/Sweden.PNG": {
+    "_site/input_flags/Sweden.png": {
       "checksum": "9192423f0c2f40ac5cb3f71940485ed2"
     },
-    "_site/input_flags/Switzerland.PNG": {
+    "_site/input_flags/Switzerland.png": {
       "checksum": "68bcc91b2665c5fa6ad0af6a24271d28"
     },
-    "_site/input_flags/Syria.PNG": {
+    "_site/input_flags/Syria.png": {
       "checksum": "35eeac4cef1f83a851976737d69175fb"
     },
-    "_site/input_flags/Tajikistan.PNG": {
+    "_site/input_flags/Taiwan.png": {
+      "checksum": "89d4054c39ebf39ae7b232b1655add4a"
+    },
+    "_site/input_flags/Tajikistan.png": {
       "checksum": "192aeb219044265f63b39652bd8bd910"
     },
-    "_site/input_flags/Thailand.PNG": {
+    "_site/input_flags/Thailand.png": {
       "checksum": "e328ae98d74d1fb7f6d015f5dd5bbef8"
     },
-    "_site/input_flags/Togo.PNG": {
+    "_site/input_flags/The_Bahamas.png": {
+      "checksum": "f1d13ba44fe0afbc5998f7857a6cb708"
+    },
+    "_site/input_flags/Tibet.png": {
+      "checksum": "58a168c01e468df43c1cf4fe534eea45"
+    },
+    "_site/input_flags/Togo.png": {
       "checksum": "fd9b1248eb0e8dba61024de7c9ea4752"
     },
-    "_site/input_flags/Turkey.PNG": {
+    "_site/input_flags/Tonga.png": {
+      "checksum": "fd7e0a81e4f2e2b1f43e6c4a33b0d634"
+    },
+    "_site/input_flags/Trinidad_and_Tobago.png": {
+      "checksum": "b6444bf6d5402fbe0dd94cfb81e3557b"
+    },
+    "_site/input_flags/Tunisia.png": {
+      "checksum": "417fa7531ff3e85c29abc9bd631afce3"
+    },
+    "_site/input_flags/Turkey.png": {
       "checksum": "3c542d7431990a5e051b94abfc123e68"
     },
-    "_site/input_flags/Turkmenistan.PNG": {
+    "_site/input_flags/Turkmenistan.png": {
       "checksum": "dd7b9e176ebb61665372d22619d3324f"
     },
-    "_site/input_flags/Uganda.PNG": {
+    "_site/input_flags/Turks_and_Caicos_Islands.png": {
+      "checksum": "30494c620f9357357fa1afdffede760a"
+    },
+    "_site/input_flags/Tuvalu.png": {
+      "checksum": "9f02cf40f6811add1faf8a7398f258bb"
+    },
+    "_site/input_flags/Uganda.png": {
       "checksum": "13b59f280e96f56ee7485051d6b260c3"
     },
-    "_site/input_flags/Ukraine.PNG": {
+    "_site/input_flags/Ukraine.png": {
       "checksum": "7aa8c301b463b678446858acd070f31b"
     },
-    "_site/input_flags/United_Arab_Emirates.PNG": {
+    "_site/input_flags/United_Arab_Emirates.png": {
       "checksum": "59d157d6ab680e2c69db5e9199c5e731"
     },
-    "_site/input_flags/United_Kingdom.PNG": {
+    "_site/input_flags/United_Kingdom.png": {
       "checksum": "394d38dd89cebe822cd1a4754d3125fd"
     },
-    "_site/input_flags/United_Republic_of_Tanzania.PNG": {
+    "_site/input_flags/United_Republic_of_Tanzania.png": {
       "checksum": "4aba51c66d854f43daec827037d8d265"
     },
-    "_site/input_flags/United_States_of_America.PNG": {
+    "_site/input_flags/United_States_of_America.png": {
       "checksum": "17d6e9652ace3f9a43d77b4df4bd945c"
     },
-    "_site/input_flags/Uzbekistan.PNG": {
+    "_site/input_flags/Uruguay.png": {
+      "checksum": "e7abe612e0b1729dc3d2fb659bf5d05f"
+    },
+    "_site/input_flags/US_Virgin_Islands.png": {
+      "checksum": "81aca6d54604efb7dec84e4964cc9783"
+    },
+    "_site/input_flags/Uzbekistan.png": {
       "checksum": "a537f9db5e8f0dc3600c754b7ef7aa2b"
     },
-    "_site/input_flags/Vatican.PNG": {
+    "_site/input_flags/Vanuatu.png": {
+      "checksum": "bf5a55aead538d2de4a35e3786da6c05"
+    },
+    "_site/input_flags/Vatican.png": {
       "checksum": "03410624b5a05ab739efcb89b044d8cc"
     },
-    "_site/input_flags/Vietnam.PNG": {
+    "_site/input_flags/Venezuela.png": {
+      "checksum": "997c27201cbaa49d93e1eb4e44930394"
+    },
+    "_site/input_flags/Vietnam.png": {
       "checksum": "beedad37cf3c98d71834a278ccb28da0"
     },
-    "_site/input_flags/Western_Sahara.PNG": {
+    "_site/input_flags/Wallis_and_Futuna.png": {
+      "checksum": "6f14b7034101c9cedd6b630bd56b1286"
+    },
+    "_site/input_flags/Western_Sahara.png": {
       "checksum": "cbd5a7ca80efa3a789e89efb6b08dcd1"
     },
-    "_site/input_flags/Zambia.PNG": {
+    "_site/input_flags/Yemen.png": {
+      "checksum": "248601d27743ec1f5ebd13adb9970352"
+    },
+    "_site/input_flags/Zambia.png": {
       "checksum": "eb627a04c50065540df62f63eba73ca9"
     },
-    "_site/input_flags/Zimbabwe.PNG": {
+    "_site/input_flags/Zimbabwe.png": {
       "checksum": "7549add8030a66989ae58a2be1b587bd"
     },
     "_site/input_trips/accursed mountains - budapest.html": {
@@ -6239,7 +6644,7 @@
       "checksum": "49b23a276edf8677e7bb779525d2be7d"
     },
     "_site/summary.html": {
-      "checksum": "d94d4458a49a2b8d34bb48ac65af81e7"
+      "checksum": "0a90b58d910af97c89fdb90f382e7aec"
     },
     "_site/summary_files/figure-html/show_gantt-1.png": {
       "checksum": "a6d6a77302379d995334057dc963fc89"
@@ -6251,7 +6656,7 @@
       "checksum": "ea321d430026425b81cb2433ac3b945b"
     },
     "_site/trip.html": {
-      "checksum": "01485b444317ef048f329ee5e3f5718c"
+      "checksum": "bfcfaba72975b798c5e3ea5c30b9931c"
     },
     "_updater_create_kml.qmd": {
       "checksum": "cd6b8cb3607b43d58ea5962c81b03a05"
@@ -6269,373 +6674,373 @@
       "checksum": "c4e502ba57632eb422742fdaba8f3665"
     },
     "input_countries/_generate_country_x.qmd": {
-      "checksum": "6facddeb13cf48cfb4ece8bdf4d82d28"
+      "checksum": "a24ab5e2861ed8f472bc1b6b3f499aeb"
     },
     "input_countries/_metadata.yml": {
       "checksum": "f008c3a0d640ba948317ed72cb14b2df"
     },
     "input_countries/Albania.qmd": {
-      "checksum": "928ece61dc65e066cceabe6e66737858"
+      "checksum": "d88cd6824ceac89542df3f857bb2cae0"
     },
     "input_countries/Argentina.qmd": {
-      "checksum": "d2fb0029ee602fa116bd3c8d471b0ff1"
+      "checksum": "547507928f0ab620ffc77eacfa7e6368"
     },
     "input_countries/Australia.qmd": {
-      "checksum": "d2f8771056618852782605e3deeb20fe"
+      "checksum": "2cc72e0f63cdf29dd5b07a6043f447f2"
     },
     "input_countries/Austria.qmd": {
-      "checksum": "713904bf8d7aae2a40f351c2e630cf87"
+      "checksum": "65c92a37b5db2d9536e3e52ed51004db"
     },
     "input_countries/Bangladesh.qmd": {
-      "checksum": "d38b5f6b9c1314e0e8516b4814f7c635"
+      "checksum": "228aefe7a3aad92cf9293bd68b492776"
     },
     "input_countries/Belarus.qmd": {
-      "checksum": "18cf0fd3b5bc77021a65e48f8da86556"
+      "checksum": "d7525b321da3e0a3306baccb2c24e992"
     },
     "input_countries/Belgium.qmd": {
-      "checksum": "d2d143abffe177392d43d409ecdf2460"
+      "checksum": "e299546ba1de1873c5fbfd454d24a850"
     },
     "input_countries/Belize.qmd": {
-      "checksum": "96d6a3c485264e2dcb73d26077a2066e"
+      "checksum": "ab8ea6aad4ef2f6a3907f31bc82ba9f8"
     },
     "input_countries/Benin.qmd": {
-      "checksum": "b2a0341e65ca5ed10f54cb5a145cce87"
+      "checksum": "985bb378911646fa8cbd3663da0c99a5"
     },
     "input_countries/Bolivia.qmd": {
-      "checksum": "8dbe22a5ab08f2449eaa20292b81480f"
+      "checksum": "b19fb6ab2b33f6615fe976d1f77242c4"
     },
     "input_countries/Bosnia and Herzegovina.qmd": {
-      "checksum": "dbbea088544d2d3e2609d81012bc78cd"
+      "checksum": "3fed8bf23deacb928cec71cb98872c5c"
     },
     "input_countries/Brazil.qmd": {
-      "checksum": "74f153856402582943abf23a31990439"
+      "checksum": "fed49cae596e5c3803158edba3011d3f"
     },
     "input_countries/Brunei.qmd": {
-      "checksum": "3b424ee0ab0a64b41ba1c401125e24ef"
+      "checksum": "4d83846232d84bdf5f5fbbf4524909be"
     },
     "input_countries/Bulgaria.qmd": {
-      "checksum": "d22403386440fa838ca064553bf87c9e"
+      "checksum": "ea0fa73da80b64695d9c3ec26bd0abbf"
     },
     "input_countries/Burkina Faso.qmd": {
-      "checksum": "783ed73c9863ee150565b141a935f92f"
+      "checksum": "acbb2a782a440548df617283f7b6e1e7"
     },
     "input_countries/Cambodia.qmd": {
-      "checksum": "3072aac2b21722c948393ec9613ca820"
+      "checksum": "6ee1e0ae67e8441515b931785cc891dd"
     },
     "input_countries/Canada.qmd": {
-      "checksum": "7fc3ba278ea149d53c8cb39a6433a543"
+      "checksum": "b291d2c649fe2a97e6f0de84c02394ef"
     },
     "input_countries/Chile.qmd": {
-      "checksum": "036307533a32b721934656333bfdfa23"
+      "checksum": "99db201e13b5c3eb1a850ff6d076e764"
     },
     "input_countries/China.qmd": {
-      "checksum": "988545eef44d296bae4b7d0e1f28f4a8"
+      "checksum": "b7b964908760fe8ecb22794b80ec466a"
     },
     "input_countries/Colombia.qmd": {
-      "checksum": "cd0ea586ed0cd7722543346c470915d6"
+      "checksum": "16577b136edc894e337cd54ad8358c2e"
     },
     "input_countries/Costa Rica.qmd": {
-      "checksum": "26c0ed231040b80ae91a9c37cde76501"
+      "checksum": "4b2f65bc5bee0f60a15905ece5170b8c"
     },
     "input_countries/Croatia.qmd": {
-      "checksum": "854dfce0c8935d560fdd8e99a8a0fc6f"
+      "checksum": "d8b4dc30008b40b421990ec27a7d88d0"
     },
     "input_countries/Cuba.qmd": {
-      "checksum": "09d0f357ba61f9d4505f7f24a264109c"
+      "checksum": "c84aabed90675a4b223bba61352ea346"
     },
     "input_countries/Cyprus.qmd": {
-      "checksum": "c4b7b23d6c7b5a53dee0e490063c67a7"
+      "checksum": "7565521205d872df1cbe7692fcfd3eea"
     },
     "input_countries/Czech Republic.qmd": {
-      "checksum": "815d3045fa9dfc2448b6b39e2ccc8062"
+      "checksum": "71dbe37dccc51780222aa13c41a1fdea"
     },
     "input_countries/Denmark.qmd": {
-      "checksum": "28a56be7df6b8ed1fad70cb5611ed8da"
+      "checksum": "90e4716441048309849be512711bd48c"
     },
     "input_countries/Ecuador.qmd": {
-      "checksum": "7d2d277b6f50801a909cd92cb37b182d"
+      "checksum": "7359304714f2b04419e2ac4103dbde7e"
     },
     "input_countries/Egypt.qmd": {
-      "checksum": "ecd296e17ca3ae690b14a1b75263daef"
+      "checksum": "cf1ad9a48702e40a487c9291cffa174e"
     },
     "input_countries/El Salvador.qmd": {
-      "checksum": "c9f311d5408c78ecf262e65a3f38cbb8"
+      "checksum": "76ee16ba4b27176fbe0f6708ff3952b7"
     },
     "input_countries/Ethiopia.qmd": {
-      "checksum": "d43de05de4473575844c6616416338d7"
+      "checksum": "8d74632de74961dc719cf0bf10c7635a"
     },
     "input_countries/France.qmd": {
-      "checksum": "621fd9fa12c956529d52585d01ac22ec"
+      "checksum": "0e331180032976b557fcc0a178914d4c"
     },
     "input_countries/French Guiana.qmd": {
-      "checksum": "4278e48b5dd39f674ae4d2812472009e"
+      "checksum": "e4aa80aa51be5a7ab93482925de77f0d"
     },
     "input_countries/Gambia.qmd": {
-      "checksum": "fdbb2548c1fad8f4412ed300237e12a8"
+      "checksum": "799046af7fcae3d4f0794803bc0552d6"
     },
     "input_countries/Georgia.qmd": {
-      "checksum": "43f028754fb47429d8da57f26d4e0ba5"
+      "checksum": "1e5c371e5d9ea26dbf70aad879d0c128"
     },
     "input_countries/Germany.qmd": {
-      "checksum": "7a21b41b0053258c027dbfefdc15a5cc"
+      "checksum": "218893077d6f644178e2a5165495384d"
     },
     "input_countries/Ghana.qmd": {
-      "checksum": "664be8f65c79470840c3bf629a3e6edc"
+      "checksum": "16f129860437d57ba984666425107f01"
     },
     "input_countries/Greece.qmd": {
-      "checksum": "e7c83466d5a7b05cae065cea3975b930"
+      "checksum": "fae7b4b360bee1ec95afa7515268d8a4"
     },
     "input_countries/Guatemala.qmd": {
-      "checksum": "fffb15c6c5926c0499fc81af744b4b37"
+      "checksum": "287dfa33ee341152d966d36826278c59"
     },
     "input_countries/Guyana.qmd": {
-      "checksum": "29bcf536e82ea2e1ef26664aaf751b9f"
+      "checksum": "0e4404573c85bc79190b9a4562540f7d"
     },
     "input_countries/Honduras.qmd": {
-      "checksum": "db8c236990878cca2e3b8c0ff244bf00"
+      "checksum": "dae777869653505dcb8272339cae8900"
     },
     "input_countries/Hungary.qmd": {
-      "checksum": "59bcf665faac1677e02931284d58b028"
+      "checksum": "42f3593e817b9dfad35b7e7a491f2a08"
     },
     "input_countries/Iceland.qmd": {
-      "checksum": "980af790f5182bcddf3b576b09c14b51"
+      "checksum": "b476e87f606e7fb03cb96f7094a5667c"
     },
     "input_countries/India.qmd": {
-      "checksum": "0dbb91fc9732f18ac5f76cd302647e04"
+      "checksum": "1602ab04e0be87bb0e5bac71cc561e65"
     },
     "input_countries/Indonesia.qmd": {
-      "checksum": "0c9631ba887710719c835af06dd71316"
+      "checksum": "23d2f7f6fc9bc838e565c8cb9bab6aad"
     },
     "input_countries/Iran.qmd": {
-      "checksum": "6c251f3465a963fbdebb64cc9058d2da"
+      "checksum": "3f29ca32dcf5aa9105dc5fd09739a82d"
     },
     "input_countries/Ireland.qmd": {
-      "checksum": "81cfe9272cb0c57acdb53464e0fbdda7"
+      "checksum": "3ecd001009a77d6f2933325fbe80a2ac"
     },
     "input_countries/Israel.qmd": {
-      "checksum": "8b1fb95f4db3d28e74ba289d2eae27af"
+      "checksum": "9e9a4f3448819fa19de9daa35305881b"
     },
     "input_countries/Italy.qmd": {
-      "checksum": "50a685d10385b800972bff079529f8e2"
+      "checksum": "b029c58da1b60ed2e4f5bf2f5f29c332"
     },
     "input_countries/Japan.qmd": {
-      "checksum": "04b6da39b19db3a6be33e123dc3541e1"
+      "checksum": "cb4189d92f428c792636aac0930beda4"
     },
     "input_countries/Jordan.qmd": {
-      "checksum": "9aaea71d6c56679ed4552344b43ae780"
+      "checksum": "5581c1387005f06091bdb6807887a779"
     },
     "input_countries/Kazakhstan.qmd": {
-      "checksum": "a5cef9e58c853703be709f92d8fefd29"
+      "checksum": "17fc9f50bc8ce6135061b9500d6fe1bc"
     },
     "input_countries/Kenya.qmd": {
-      "checksum": "051cd30a827cf06845cb1dc5e22aea04"
+      "checksum": "b49eb85fd6df502651097b4169442060"
     },
     "input_countries/Kosovo.qmd": {
-      "checksum": "eea4d4ebba20e475ad1272519c06f882"
+      "checksum": "db5f984951aafd44f8ab665db109990f"
     },
     "input_countries/Kyrgyzstan.qmd": {
-      "checksum": "6a2e67f0e37ffbe12152b3bf266f819e"
+      "checksum": "cd2ac1d0a1ca783b3105da2d50da2c55"
     },
     "input_countries/Laos.qmd": {
-      "checksum": "8bacda3636528d6c2936b0a36d637350"
+      "checksum": "33a53a5c617548b3fe3bdfa7c67adfd4"
     },
     "input_countries/Lesotho.qmd": {
-      "checksum": "74b5ebbb6bf6f97ed5010153786f158e"
+      "checksum": "089d253bb8dc627e48181395b5cb1080"
     },
     "input_countries/Liechtenstein.qmd": {
-      "checksum": "f745a50c6a3ac8ed1aa4877fe9bca5e6"
+      "checksum": "384ba514e59a1803bafda7773b8070da"
     },
     "input_countries/Luxembourg.qmd": {
-      "checksum": "3deaf66e4f6df9de4ebb6ebdc2a3357f"
+      "checksum": "a88bce8ac4d5ae2695aa472996bfc585"
     },
     "input_countries/Macedonia.qmd": {
-      "checksum": "cafc332494795c9843859446e465e348"
+      "checksum": "8e1ddd6fd405162f69c70b2e7f0b785c"
     },
     "input_countries/Madagascar.qmd": {
-      "checksum": "d79a5ea15ce9a156af2511103c31266a"
+      "checksum": "78f0b5b3e3bd5df33d2340fad8f51275"
     },
     "input_countries/Malawi.qmd": {
-      "checksum": "21e61aea7f73934d1b2ade9fd8078bb5"
+      "checksum": "ccdd9d90f96e60a0257f4ee936cc30f1"
     },
     "input_countries/Malaysia.qmd": {
-      "checksum": "2e6318747ff3f63d8350a0c95a5778ba"
+      "checksum": "a85c319a0bc45903fc516347eed2444b"
     },
     "input_countries/Mali.qmd": {
-      "checksum": "aa56e16549b149f0633cafce3e46292e"
+      "checksum": "9bb7ded695a424f820377dc1bf041e21"
     },
     "input_countries/Mauritania.qmd": {
-      "checksum": "0a899768953ae1cb42f0be42bc29957a"
+      "checksum": "d572118596e5e74f18347344bccead2e"
     },
     "input_countries/Mexico.qmd": {
-      "checksum": "62bfbf28c4db63bd0ca5e6e57e5124fd"
+      "checksum": "497337bf1089234799c0217df97a95c3"
     },
     "input_countries/Moldova.qmd": {
-      "checksum": "2a38328868b6ee6f77c5a87a2c558873"
+      "checksum": "8f90f74d74c1e60907c498800322c13a"
     },
     "input_countries/Monaco.qmd": {
-      "checksum": "34e2966103bbcadd6b4d101c627ecad4"
+      "checksum": "c4cf3a66f8fd5ea4b466724b8cf0416c"
     },
     "input_countries/Mongolia.qmd": {
-      "checksum": "c2545d7af73c10a89040d42fea55e096"
+      "checksum": "cd254abeaa8e3573cb851097f230c06b"
     },
     "input_countries/Montenegro.qmd": {
-      "checksum": "ea652adf60ef241922a2be24000c9641"
+      "checksum": "1a4db4844739b2486ef519423ee3d3cb"
     },
     "input_countries/Morocco.qmd": {
-      "checksum": "d065abe92e1260101b6151d434070ce2"
+      "checksum": "ac8958290133a202962c3df294987a72"
     },
     "input_countries/Myanmar.qmd": {
-      "checksum": "46784cac1ffcb4e0f2a0fe3fec976c00"
+      "checksum": "81a5e15602b513157f647caf8ae3c681"
     },
     "input_countries/Namibia.qmd": {
-      "checksum": "4a05056f9a008ab90effa04f54e71b2a"
+      "checksum": "1d44fdb169ad9ab9e478acb994bc82e6"
     },
     "input_countries/Nepal.qmd": {
-      "checksum": "aac5a38016302afffd0b9c40d55152a6"
+      "checksum": "07ca49b856da63f2c589ad9a6171b4a0"
     },
     "input_countries/Netherlands.qmd": {
-      "checksum": "31bd1224fe0f58356ce76543b1e8d4e9"
+      "checksum": "ba7d62228219e0b4f258b259d2c4275c"
     },
     "input_countries/New Zealand.qmd": {
-      "checksum": "6e5a2621a33ae3946802cf2b101f3191"
+      "checksum": "27f034de36d7e1a5f8c94c3c75440e91"
     },
     "input_countries/Nicaragua.qmd": {
-      "checksum": "76bfe6d458ffe0340ae834de71f1228c"
+      "checksum": "e982acc4952de31b7d13b7068f2a6c53"
     },
     "input_countries/Norway.qmd": {
-      "checksum": "6a74d03edebd2250a1ea5c8d675d564f"
+      "checksum": "1e2fa493ced8a03fd7455c70283a0fde"
     },
     "input_countries/Oman.qmd": {
-      "checksum": "b0df88679a7ca89dbb36125d54dfe3d3"
+      "checksum": "743d5c014752f02ba37315a6539a474d"
     },
     "input_countries/Pakistan.qmd": {
-      "checksum": "94753132c9a7f493ee4c9f773bfd53a8"
+      "checksum": "036e01f017519ff31ad462f714c95e55"
     },
     "input_countries/Panama.qmd": {
-      "checksum": "c497dd7f8bcd40bbb16b204e01c74535"
+      "checksum": "0a46afcb9adee904b10d90755e94c908"
     },
     "input_countries/Paraguay.qmd": {
-      "checksum": "acf8babd716afbea8b01108f1c11465f"
+      "checksum": "b86324baadaac23951d4897e17b36c40"
     },
     "input_countries/Peru.qmd": {
-      "checksum": "7c8f3e6a1aa7dfc0e8c9c99e54ffeeab"
+      "checksum": "2555a581afccbcf30159037da7e588d7"
     },
     "input_countries/Philippines.qmd": {
-      "checksum": "132bdd65627eb4c67250251b4ff7b437"
+      "checksum": "809f960704e9870920907b0d7f9c2ef3"
     },
     "input_countries/Poland.qmd": {
-      "checksum": "380ef5958e0129efa8e99d1008520606"
+      "checksum": "200c053a3bea89e8cd4ccf2344b68091"
     },
     "input_countries/Portugal.qmd": {
-      "checksum": "182a2ff1f0e1e7c6806ee28741a671b1"
+      "checksum": "444286fc019666cd27f7e927aeb4abe6"
     },
     "input_countries/Qatar.qmd": {
-      "checksum": "ab6807fe430bcd80a393b2336ed958de"
+      "checksum": "5163f6c9dc95f285ed810e96bd0f5afe"
     },
     "input_countries/Republic of Serbia.qmd": {
-      "checksum": "8014821926460e9eac62a1d35f77856f"
+      "checksum": "5ba791bc8b4274bb832712ff90678c38"
     },
     "input_countries/Romania.qmd": {
-      "checksum": "b80179dbff8da23d2abb140ebf6ec198"
+      "checksum": "b1207df0a7d6ca50bc073c01eb299474"
     },
     "input_countries/Russia.qmd": {
-      "checksum": "188277710eec57a3a50120a7536de8bd"
+      "checksum": "a234c48d40db0398f843977a212b8790"
     },
     "input_countries/San Marino.qmd": {
-      "checksum": "7a7f58610cfea015bdf7f614ebc3e876"
+      "checksum": "099e8369ac5e7df4032a6030011b90bc"
     },
     "input_countries/Saudi Arabia.qmd": {
-      "checksum": "9e9bd86b37fb8a68a02fbe36be905c7e"
+      "checksum": "c2c89ef15b84e699b9c9ac04a0500637"
     },
     "input_countries/Senegal.qmd": {
-      "checksum": "b0d6135ff994e5e157737ca62ff90856"
+      "checksum": "bf68954684fb0540a5006b7c8ba1dade"
     },
     "input_countries/Singapore.qmd": {
-      "checksum": "a5c1078fe46d3cbfecda2a0b4e70f20d"
+      "checksum": "f67dc6bfd05e7b340dd5b9b7914f103d"
     },
     "input_countries/Slovakia.qmd": {
-      "checksum": "059049af36ed2ddcb2a19b636cef3b18"
+      "checksum": "cc0cd870db18fa74f88d78e4f4c3eb51"
     },
     "input_countries/Slovenia.qmd": {
-      "checksum": "a569e32881c554656a41f28094b9ccc8"
+      "checksum": "c07aba31c288d6f32ac1df605a91f858"
     },
     "input_countries/South Africa.qmd": {
-      "checksum": "67e27812333a0dd235ab18c24db6db8c"
+      "checksum": "6ebd105393de632bbc48d4378cc8ba9d"
     },
     "input_countries/Spain.qmd": {
-      "checksum": "f8769249353a3f404bfadc8f30053dc8"
+      "checksum": "d6282d8ecab63d82dcf1ab01e6b89dd8"
     },
     "input_countries/Sri Lanka.qmd": {
-      "checksum": "03f0f81f4b4517bec099f0831d7f9072"
+      "checksum": "c0c7ab6b38e51b5de8c4c4e011461fc5"
     },
     "input_countries/Sudan.qmd": {
-      "checksum": "788f9147b17f1a5c50f86c1398bee8d1"
+      "checksum": "6946981e7ec49aafdf6df9c65344f422"
     },
     "input_countries/Suriname.qmd": {
-      "checksum": "314bb810dccb86e10480f8b50b27e6d0"
+      "checksum": "d0466901cdb7d3bb75a6cf051b6e53d7"
     },
     "input_countries/Swaziland.qmd": {
-      "checksum": "fc2a6300113a50eaf41938d65c72efd8"
+      "checksum": "fe07b69dd9b2c3dc116d1f10265a0817"
     },
     "input_countries/Sweden.qmd": {
-      "checksum": "eb312c151846fd5dcd28a6efc7686e4f"
+      "checksum": "6091d076dbd6698c1c6afefe352bb6ef"
     },
     "input_countries/Switzerland.qmd": {
-      "checksum": "2eda1c27ad4bbc52075f0e4e9aa7a84e"
+      "checksum": "2e4e5416695a979781ad31eae18768a1"
     },
     "input_countries/Syria.qmd": {
-      "checksum": "ec0dde2fbe60efc8b25728b6e58843d8"
+      "checksum": "56ca97f73d2cfe3a68796d4d2f9dc12e"
     },
     "input_countries/Tajikistan.qmd": {
-      "checksum": "14868358f9df9aed60faff1c1ea1a1ac"
+      "checksum": "9bc122c71b73350ed893699d28e65314"
     },
     "input_countries/Thailand.qmd": {
-      "checksum": "9d76b17437aefad6ace1a275d8874f8f"
+      "checksum": "280dd9a6c3f4f66a1c008fe23bef2820"
     },
     "input_countries/Togo.qmd": {
-      "checksum": "f1ce49f4ceb45185c4d6f511801e7ae4"
+      "checksum": "716eec4d39212797e742e19510ef9ca4"
     },
     "input_countries/Turkey.qmd": {
-      "checksum": "d191b2d94908d3c4b40ac9ea96c38be4"
+      "checksum": "4bde448a884d07240e10f903e5396fdc"
     },
     "input_countries/Turkmenistan.qmd": {
-      "checksum": "b19562c47b0a643429c0c29adbb8627c"
+      "checksum": "b0f6647b6407a22baf55375ad5f49c1c"
     },
     "input_countries/Uganda.qmd": {
-      "checksum": "016794901017df9f56b55df9d79d99c8"
+      "checksum": "ce4c1381a82c3af41c4620c278ff26a4"
     },
     "input_countries/Ukraine.qmd": {
-      "checksum": "9768c674e5693ae0e2d2c4b826e44fa9"
+      "checksum": "64aed6793e3268404261efd3f8f88c4f"
     },
     "input_countries/United Arab Emirates.qmd": {
-      "checksum": "fae2981f2f9f053c15761d5cf078b3ab"
+      "checksum": "f4365dbfb231740d347ca5c76b36d813"
     },
     "input_countries/United Kingdom.qmd": {
-      "checksum": "e23f4426feac9e7f8219934974e8e14c"
+      "checksum": "bdf03bb3cfe7674690f33af7da38d89d"
     },
     "input_countries/United Republic of Tanzania.qmd": {
-      "checksum": "e24ff52af2310acb1a7364ba75fbcc2d"
+      "checksum": "33b89ea214296434daa6c6d08ababb33"
     },
     "input_countries/United States of America.qmd": {
-      "checksum": "1ae3f62948683f13336b1d174bc2731e"
+      "checksum": "c38bf382184130068c9eaa3357d74dd7"
     },
     "input_countries/Uzbekistan.qmd": {
-      "checksum": "9b04b18705ab37a18db170af3797f231"
+      "checksum": "4242be3d1c7ef363c6fe69cfd5a52f37"
     },
     "input_countries/Vatican.qmd": {
-      "checksum": "5fca89fae13ad807560ba6a8af34a2dd"
+      "checksum": "088d2dc8fc42591431f3a10ac4262994"
     },
     "input_countries/Vietnam.qmd": {
-      "checksum": "c9f6900cb73ac8bdc656d0f006f69cca"
+      "checksum": "bde2bc64c01e8d489e96b353ca09d484"
     },
     "input_countries/Western Sahara.qmd": {
-      "checksum": "d33bbfbe3b96bd56ae63163261352f07"
+      "checksum": "30e29e84058002a33a1b9de3e79ac255"
     },
     "input_countries/Zambia.qmd": {
-      "checksum": "204aaba33f5fd86eb2b634e197422f4e"
+      "checksum": "92fe068edcd692d5285f2033174d660f"
     },
     "input_countries/Zimbabwe.qmd": {
-      "checksum": "6392485c19c764f7d0839fbb03b6dfda"
+      "checksum": "364937ef3a453422318576bf11d95282"
     },
     "input_flags/Afghanistan.png": {
       "checksum": "828eb5297ad302a03d50ecf4ce6068dc"

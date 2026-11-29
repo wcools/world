@@ -4,14 +4,11 @@ rank: 91
 duration: 10
 categories: "europe south/east"
 description: "Still not fully discovered by mass tourism, partly understandable, and that you will feel (JUN, 2014; 7 days; budget=12&euro;/day). Aside from the lovely people, there are some nice spots to discover, with some mountains, historical sites and relaxed cities. Happy to also hike the mountains in the north the second visit (AUG 2018; 3 days)"
-image: "../input_flags/Albania.PNG"
+image: "../input_flags/Albania.png"
 format:
   html:
     body-classes: no-title-block
 ---
 
-```{r}
-in_country <- "Albania"
-```
 
 {{< include _generate_country_x.qmd >}}
