@@ -12,7 +12,6 @@ execute:
 #| echo: false
 pckgs <- c(
   'tidyverse',
-  'kableExtra',
   'rnaturalearth',
   'rnaturalearthdata',
   'lubridate',

@@ -10,5 +10,8 @@ format:
     body-classes: no-title-block
 ---
 
+```{r}
+in_country <- "Portugal"
+```
 
 {{< include _generate_country_x.qmd >}}

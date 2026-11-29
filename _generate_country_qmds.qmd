@@ -70,7 +70,7 @@ ctr |>
         ---
 
         {fence}{{r}}
-        in_trip <- \"{trip_name}\"
+        in_country <- \"{country}\"
         {fence}
 
         {{{{< include _generate_country_x.qmd >}}}}
