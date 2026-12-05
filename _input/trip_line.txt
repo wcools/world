@@ -1240,34 +1240,34 @@ SRB	Lazarevac	accursed mountains - budapest
 SRB	Belgrade	accursed mountains - budapest
 SRB	Novi Sad	accursed mountains - budapest
 HUN	Budapest	accursed mountains - budapest
-SEN	Dakar	sanegal - gambia
-SEN	Kaolack	sanegal - gambia
-SEN	Toubakouta	sanegal - gambia
-GMB	Banjul	sanegal - gambia
-GMB	Sukuta	sanegal - gambia
-GMB	Abuko	sanegal - gambia
-GMB	Marakissa	sanegal - gambia
-GMB	Soma	sanegal - gambia
-GMB	Farafenni	sanegal - gambia
-SEN	Kaolack	sanegal - gambia
-SEN	Popenguine	sanegal - gambia
-SEN	Dakar	sanegal - gambia
-SEN	Ziguinchor	sanegal - gambia
-SEN	Oussouye	sanegal - gambia
-SEN	Cap Skirring	sanegal - gambia
-SEN	Diembereng	sanegal - gambia
-SEN	Kachiouane	sanegal - gambia
-SEN	Diembereng	sanegal - gambia
-SEN	Cap Skirring	sanegal - gambia
-SEN	Oussouye	sanegal - gambia
-SEN	Ziguinchor	sanegal - gambia
-GMB	Soma	sanegal - gambia
-GMB	Janjanbureh	sanegal - gambia
-GMB	Farafenni	sanegal - gambia
-SEN	Saly	sanegal - gambia
-SEN	Fadiouth	sanegal - gambia
-SEN	Saly	sanegal - gambia
-SEN	Lac Rose	sanegal - gambia
+SEN	Dakar	senegal - gambia
+SEN	Kaolack	senegal - gambia
+SEN	Toubakouta	senegal - gambia
+GMB	Banjul	senegal - gambia
+GMB	Sukuta	senegal - gambia
+GMB	Abuko	senegal - gambia
+GMB	Marakissa	senegal - gambia
+GMB	Soma	senegal - gambia
+GMB	Farafenni	senegal - gambia
+SEN	Kaolack	senegal - gambia
+SEN	Popenguine	senegal - gambia
+SEN	Dakar	senegal - gambia
+SEN	Ziguinchor	senegal - gambia
+SEN	Oussouye	senegal - gambia
+SEN	Cap Skirring	senegal - gambia
+SEN	Diembereng	senegal - gambia
+SEN	Kachiouane	senegal - gambia
+SEN	Diembereng	senegal - gambia
+SEN	Cap Skirring	senegal - gambia
+SEN	Oussouye	senegal - gambia
+SEN	Ziguinchor	senegal - gambia
+GMB	Soma	senegal - gambia
+GMB	Janjanbureh	senegal - gambia
+GMB	Farafenni	senegal - gambia
+SEN	Saly	senegal - gambia
+SEN	Fadiouth	senegal - gambia
+SEN	Saly	senegal - gambia
+SEN	Lac Rose	senegal - gambia
 ECU	Quito	ecuador - peru
 ECU	Latacunga	ecuador - peru
 ECU	Sigchos	ecuador - peru
@@ -1791,7 +1791,7 @@ AUT	Kufstein	slovenia
 DEU	Unterhaching	slovenia
 DEU	Munich	slovenia
 DEU	Augsburg	slovenia
-DEU	Kemnath	slovenia
+DEU	Kemnat	slovenia
 DEU	Stuttgart	slovenia
 DEU	Tübingen	slovenia
 DEU	Esslingen	slovenia

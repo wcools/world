@@ -64,7 +64,7 @@ theme_world <- function() {
 load('updater.RData')
 ```
 
-### Total
+### Time spent per Country
 
 ```{r}
 #| label: prep_table_UN_countries
@@ -115,13 +115,15 @@ go_return <- go_return |> mutate(go = as.Date(go), return = as.Date(return))
 ))
 ```
 
-Number of UN countries (including Kosovo and counting French Guiana): `r nrow(ctr_un)`.  
-Total duration (excluding home country Belgium): `r .tot` days (`r .prd`). 
+`r nrow(ctr_un)` countries visited (UN countries, including Kosovo and counting French Guiana).  
+`r .tot` days in total (excluding home country Belgium)  
+about `r .prd` 
 
 <!-- Counting from flying out to flying in this is `r .tot2` days (`r .prd2`). something is wrong here or in the manual count -->
 
 ```{r}
 #| label: prep_world
+#| eval: false
 world <- ne_countries(scale = "medium", returnclass = "sf") |>
 	mutate(
 		iso_a3_eh = case_when(
@@ -134,13 +136,52 @@ world <- ne_countries(scale = "medium", returnclass = "sf") |>
 	)
 ```
 
-The world's visited places, and the time spent in each country:
 
 ```{r}
-#| label: prep_visited
+#| label: prep_world_guiana
+world <- ne_countries(scale = "medium", type = "map_units", returnclass = "sf")
+
+split_parents <- c("France")
+
+world <- world |>
+	mutate(
+		iso_a3_eh = case_when(
+			name_long == "Somaliland" ~ "SOL",
+			name_long == "Kosovo" ~ "KOS",
+			name_long == "Northern Cyprus" ~ "CYN",
+			name_long == "Western Sahara" ~ "ESH",
+			TRUE ~ iso_a3_eh
+		),
+		key = if_else(
+			admin %in% split_parents & geounit != admin,
+			geounit,
+			iso_a3_eh
+		)
+	)
+
+# In ctr, give the split units their own key (and drop them from the parent's row)
+ctr2 <- ctr |>
+	mutate(
+		key = case_when(
+			country == "French Guiana" ~ "French Guiana",
+			TRUE ~ ISO3
+		)
+	)
+
+#map_visit <- world |>
+#	filter(name_long != "Antarctica") |>
+#	left_join(ctr2 |> select(key, country, duration), by = "key") |>
+#	mutate(duration = case_when(country == "Belgium" ~ 99, TRUE ~ duration))
+```
+
+
+The map shows those countries, and hints at the number of days spent in each (lighter is more, orange is not visited).
+
+```{r}
+#| label: prep_visited_ctr2_not_ctr
 map_visit <- world %>%
 	filter(name_long != "Antarctica") %>%
-	left_join(ctr |> rename(iso_a3_eh = ISO3), by = "iso_a3_eh") |>
+	left_join(ctr2 |> rename(iso_a3_eh = ISO3), by = "iso_a3_eh") |>
 	mutate(duration = case_when(country == "Belgium" ~ 99, TRUE ~ duration))
 ```
 
@@ -152,7 +193,8 @@ map_visit <- world %>%
 #| crop: true
 ggplot(map_visit |> select(duration)) +
   geom_sf(aes(fill = log(duration + 1)), color = "#333331") +
-  coord_sf(expand = FALSE) +
+  #coord_sf(expand = FALSE) +
+  coord_sf(crs = "+proj=eqearth", expand = FALSE) +
   scale_fill_world(
     title = "Days",
     breaks = log(c(4, 8, 16, 32, 64, 128)),
@@ -166,9 +208,9 @@ ggplot(map_visit |> select(duration)) +
 (ctr |> left_join(lib_ctr |> select(ISO3,UN)) |> filter(is.na(rank)) |> pull(country), collapse=', ')`.
 ```
 
-### Evolution
+### Sequence of countries
 
-To show the order... first time visits per country. Note that lower ranks or darker colors reflect countries visited earlier.
+The map shows those countries, and hints at the time these were visited for the first time (lighter is later, orange is not visited).
 
 ```{r}
 #| label: show_map_visited_order
@@ -178,7 +220,8 @@ To show the order... first time visits per country. Note that lower ranks or dar
 #| crop: true
 ggplot(map_visit |> select(rank)) +
   geom_sf(aes(fill = rank), color = "#333331") +
-  coord_sf(expand = FALSE) +
+  #coord_sf(expand = FALSE) +
+  coord_sf(crs = "+proj=eqearth", expand = FALSE) +
   scale_fill_world(title = "Rank") +
   theme_world()
 ```
@@ -204,9 +247,11 @@ ggplot(df, aes(x = year, y = duration)) +
   coord_flip()
 ```
 
-### Time and money spent on getting there
+After a few European countries nearby the focus was on South East Asia, along South Asia (darker), moving towards East and West Africa, and further, linking all countries, to eventually fill the gaps and visit more expensive countries (lighter).
 
-For the time spend traveling over the many years, and the price for getting there (and around when with planes).  
+### Time/Money spent per Trip (days / getting there)
+
+The periods of traveling, and the price for getting there (and around when with planes) is highlighted on this calendar (starting August each year).  
 
 ```{r}
 trp_flght_prc <- trp_flght |>
@@ -214,8 +259,6 @@ trp_flght_prc <- trp_flght |>
   summarize(price = sum(price))
 go_return <- go_return |> full_join(trp_flght_prc)
 ```
-
-`r trp_flght_prc  |> filter(price>1000)  |> nrow()` trips took more than 1000€, and the maximum so far was `r max(trp_flght_prc$price)`€. New Zealand was the most expensive to get to (920€), when higher it was due to local flights.
 
 ```{r}
 start_month <- 8
@@ -286,7 +329,11 @@ ggplot(
   )
 ```
 
+`r trp_flght_prc  |> filter(price>1000)  |> nrow()` trips took more than 1000€, and the maximum so far was `r max(trp_flght_prc$price)`€, mostly because of local flights and cheaper than New Zealand which was the most expensive to get to (920€).
+
 ### Regions and subregions
+
+A simple table highlights the days spent for each of the main regions, and their subregions.
 
 ```{r}
 #| tbl-subcap: ["By continent", "By region"]
@@ -502,7 +549,7 @@ ggplot(
 #| label: save_all
 #| echo: false
 save.image(paste0(
-  'Γ_image_',
+  '_image_',
   strftime(Sys.time(), format = "%y-%m-%d"),
   '.RData'
 ))

@@ -1,41 +1,16 @@
 # 🛡️ PromptShield Workspace Report
 
-**Date:** 11/29/2026, 11:53:03 AM
-**Total Threats:** 1327
-**Files Affected:** 239
+**Date:** 12/5/2026, 12:51:38 PM
+**Total Threats:** 3292
+**Files Affected:** 397
 
 ---
 
 ## 📄 [summary.qmd](file:///c:/Users/w_cools/Gondar/travel/website/summary.qmd)
 
-- **Line 505:**
-  - 🔴 **HOMOGLYPH** (CRITICAL): Mixed-script homoglyph detected: "Γ_image_" (Latin + Greek) (Hidden: `[Mixed-Script] Γ_image_`)
-- **Line 121:**
+- **Line 122:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 499:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_create_kml.qmd](file:///c:/Users/w_cools/Gondar/travel/website/_create_kml.qmd)
-
-- **Line 158:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_generate_country_qmds.html](file:///c:/Users/w_cools/Gondar/travel/website/_generate_country_qmds.html)
-
-- **Line 124:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 199:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 600:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_generate_trip_qmds.html](file:///c:/Users/w_cools/Gondar/travel/website/_generate_trip_qmds.html)
-
-- **Line 124:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 186:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 587:**
+- **Line 546:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
 ## 📄 [_how_to.html](file:///c:/Users/w_cools/Gondar/travel/website/_how_to.html)
@@ -54,13 +29,6 @@
 - **Line 47:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_updater_create_kml.html](file:///c:/Users/w_cools/Gondar/travel/website/_updater_create_kml.html)
-
-- **Line 93:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 494:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_updater_create_kml.qmd](file:///c:/Users/w_cools/Gondar/travel/website/_updater_create_kml.qmd)
 
 - **Line 87:**
@@ -74,166 +42,22 @@
 - **Line 156:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_updater_data.html](file:///c:/Users/w_cools/Gondar/travel/website/_updater_data.html)
+## 📄 [_updater_create_kml.rmarkdown](file:///c:/Users/w_cools/Gondar/travel/website/_updater_create_kml.rmarkdown)
 
-- **Line 109:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 110:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 111:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 112:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 113:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 114:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 126:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 127:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 128:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 129:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 137:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 138:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 139:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 140:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 141:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 142:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 150:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 151:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 152:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 153:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 166:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 167:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 168:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 169:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 170:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 171:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 184:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 185:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 186:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 199:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 200:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 201:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 202:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 203:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 204:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 216:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 217:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 218:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 219:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 220:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 232:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 233:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 234:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 235:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 236:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 237:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 238:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 239:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 240:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 241:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 242:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 248:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 254:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 255:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 256:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 257:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 258:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 259:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 260:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 261:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 262:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 263:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 264:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 265:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 266:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 267:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 268:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 269:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 270:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 271:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 272:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 273:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 274:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 275:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 276:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 304:**
+- **Line 87:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 705:**
+- **Line 104:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 121:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 156:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
 ## 📄 [input_countries/_generate_country_x.qmd](file:///c:/Users/w_cools/Gondar/travel/website/input_countries/_generate_country_x.qmd)
 
-- **Line 159:**
+- **Line 158:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
 - **Line 7:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -243,1994 +67,5864 @@
 - **Line 7:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/My World.kml](file:///c:/Users/w_cools/Gondar/travel/website/_output/My%20World.kml)
+## 📄 [_site/country.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/country.html)
 
-- **Line 7:**
+- **Line 187:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 265:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 284:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 303:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 474:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 512:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 550:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 569:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 683:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 702:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 1177:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1196:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1215:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1234:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1253:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1272:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1462:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1481:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1500:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 1519:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 1538:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 1557:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 1576:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 1595:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 1614:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20south%20%26%20caribbean...`)
+- **Line 1633:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: america%20north%2Fcentral...`)
+- **Line 1785:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 1804:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 1823:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 1842:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 1861:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 1880:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 2032:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 2545:**
+  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: africa%20north%2Fwest%2Fcentral...`)
+- **Line 175:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 24:**
+- **Line 178:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 41:**
+- **Line 181:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 58:**
+- **Line 183:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 76:**
+- **Line 184:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 188:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 2570:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 2971:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/updater_html_countries_carousel.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/updater_html_countries_carousel.html)
+## 📄 [_site/index.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/index.html)
 
-- **Line 2:**
+- **Line 146:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 114:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6:**
+- **Line 117:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 120:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 122:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 123:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 125:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 152:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 546:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/search.json](file:///c:/Users/w_cools/Gondar/travel/website/_site/search.json)
+
 - **Line 28:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 42:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 63:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 84:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 105:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 112:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 119:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 126:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 140:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 154:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 182:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 196:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 203:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 210:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 224:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 231:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 238:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 259:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 280:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 301:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 343:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 371:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 392:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 399:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 406:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 413:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 434:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 455:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 462:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 469:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 511:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 525:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 532:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 581:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 588:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 602:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 609:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 616:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 623:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 630:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 637:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 672:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 693:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 700:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 728:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 735:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 742:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 749:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 756:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 763:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 770:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 798:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 819:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 826:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 833:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 840:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 847:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 868:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 875:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 882:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 910:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 917:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 931:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 938:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 945:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 966:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 980:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 994:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1015:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1029:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1036:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1057:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1064:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1085:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1092:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1099:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1106:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1113:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1134:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1141:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1155:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1162:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1169:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1176:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1190:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1218:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1225:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1232:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1274:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1302:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1323:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1330:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1337:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1344:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1351:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 1358:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+
+## 📄 [_site/summary.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/summary.html)
+
+- **Line 115:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 30:**
+- **Line 118:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 52:**
+- **Line 121:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 54:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 76:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 78:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 100:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 102:**
+- **Line 123:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 124:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 126:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 148:**
+- **Line 153:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 150:**
+- **Line 1259:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 172:**
+- **Line 1264:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1665:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/trip.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/trip.html)
+
 - **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 196:**
+- **Line 177:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 198:**
+- **Line 180:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 220:**
+- **Line 182:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 183:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 187:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1600:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 2001:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/accursed mountains - budapest.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/accursed%20mountains%20-%20budapest.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 384:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 785:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/amazones.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/amazones.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 378:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 779:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/amsterdam.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/amsterdam.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 222:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 244:**
+- **Line 623:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 246:**
+
+## 📄 [_site/input_trips/andalusia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/andalusia.html)
+
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 268:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 270:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 292:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 294:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 316:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 318:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 340:**
+- **Line 241:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 342:**
+- **Line 642:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 364:**
+
+## 📄 [_site/input_trips/around iceland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/around%20iceland.html)
+
+- **Line 227:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 379:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 459:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 366:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 388:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 390:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 412:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 414:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 436:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 438:**
+- **Line 497:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 460:**
+- **Line 898:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 462:**
+
+## 📄 [_site/input_trips/asia islands.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/asia%20islands.html)
+
+- **Line 259:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 395:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 427:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 443:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 451:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 459:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 499:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 507:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 515:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 523:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 531:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 555:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 619:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 635:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 659:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 667:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 699:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 707:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 715:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 723:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 731:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 755:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 779:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 787:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 801:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 484:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 486:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 508:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 510:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 532:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 534:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 556:**
+- **Line 819:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 558:**
+- **Line 1220:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 580:**
+
+## 📄 [_site/input_trips/atlas mountains.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/atlas%20mountains.html)
+
+- **Line 235:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 582:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 604:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 606:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 628:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 630:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 652:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 654:**
+- **Line 337:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 676:**
+- **Line 738:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 678:**
+
+## 📄 [_site/input_trips/belize - costa rica.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/belize%20-%20costa%20rica.html)
+
+- **Line 467:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 700:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 702:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 724:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 726:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 748:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 750:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 772:**
+- **Line 555:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 774:**
+- **Line 956:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 796:**
+
+## 📄 [_site/input_trips/berlin.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/berlin.html)
+
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 798:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 820:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 822:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 844:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 846:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 868:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 870:**
+- **Line 222:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 892:**
+- **Line 623:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 894:**
+
+## 📄 [_site/input_trips/cairo - istanbul.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/cairo%20-%20istanbul.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 916:**
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 378:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 779:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/cairo - uganda.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/cairo%20-%20uganda.html)
+
+- **Line 339:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 363:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 403:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 511:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 517:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 918:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 940:**
+
+## 📄 [_site/input_trips/cambridge.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/cambridge.html)
+
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 942:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 964:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 966:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 988:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 990:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1012:**
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 222:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 623:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/cape town - zanzibar.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/cape%20town%20-%20zanzibar.html)
+
+- **Line 219:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 235:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 243:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 251:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 259:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 347:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 355:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 363:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 371:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 387:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 395:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 403:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 419:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 427:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 435:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 443:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 451:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 459:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 467:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 483:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 491:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 499:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 507:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 523:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 531:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 547:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 555:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 563:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 601:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 607:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 616:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1017:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/central asia mountains.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/central%20asia%20mountains.html)
+
+- **Line 219:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 243:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 251:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 363:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 371:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 387:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 395:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 466:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 867:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/central asia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/central%20asia.html)
+
+- **Line 227:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 243:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 251:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 259:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 323:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 379:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 387:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 403:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 411:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 419:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 427:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 435:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 443:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 451:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 467:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 504:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 905:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/china.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/china.html)
+
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 425:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 826:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/covid malaysia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/covid%20malaysia.html)
+
+- **Line 211:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 270:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 276:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 677:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/croatia - greece.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/croatia%20-%20greece.html)
+
+- **Line 227:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 536:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 937:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/cyprus.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/cyprus.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 313:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 714:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/czechia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/czechia.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 233:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 634:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/denmark - norway.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/denmark%20-%20norway.html)
+
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 383:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 784:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/dolomites.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/dolomites.html)
+
+- **Line 313:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 322:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 723:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/ecuador - peru.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/ecuador%20-%20peru.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 476:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 877:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/enschede.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/enschede.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 222:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 623:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/france.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/france.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 244:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 645:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/georgia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/georgia.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 316:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 717:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/greece.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/greece.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 305:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 706:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/guianas.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/guianas.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 498:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 899:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/gulf - sri lanka.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/gulf%20-%20sri%20lanka.html)
+
+- **Line 211:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 451:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 507:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 563:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 587:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 613:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 1014:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1036:**
+
+## 📄 [_site/input_trips/himalayas.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/himalayas.html)
+
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1038:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1060:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1062:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1084:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1086:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1108:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1110:**
+- **Line 388:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1132:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1134:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1156:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1158:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1180:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1182:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1204:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1206:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1228:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1230:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1252:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1254:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1276:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1278:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1300:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1302:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1324:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1326:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1348:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1350:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1372:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1374:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1396:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1398:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1420:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1422:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1444:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1446:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1468:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1470:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1492:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1494:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1516:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1518:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1540:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1542:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1564:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1566:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1588:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1590:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1612:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1614:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1636:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1638:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1660:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1662:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1684:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1686:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1708:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1710:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1732:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1734:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1756:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1758:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1780:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1782:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1804:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1806:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1828:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1830:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1852:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1854:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1876:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1878:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1900:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1902:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1924:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1926:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1948:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1950:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1972:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1974:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1996:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1998:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2020:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2022:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2044:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2046:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2068:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2070:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2092:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2094:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2116:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2118:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2140:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2142:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2164:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2166:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2188:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2190:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2212:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2214:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2236:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2238:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2260:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2262:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2284:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2286:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2308:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2310:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2332:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2334:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2356:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2358:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2380:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2382:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2404:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2406:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2428:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2430:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2452:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2454:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2476:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2478:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2500:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2502:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2524:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2526:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2548:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2550:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2572:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2574:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2596:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2598:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2620:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2622:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2644:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2646:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2668:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2670:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2692:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2694:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2716:**
+- **Line 789:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/updater_html_countries_carousel.txt](file:///c:/Users/w_cools/Gondar/travel/website/_output/updater_html_countries_carousel.txt)
+## 📄 [_site/input_trips/hungary - bulgaria.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/hungary%20-%20bulgaria.html)
 
-- **Line 2:**
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6:**
+- **Line 138:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 28:**
+- **Line 141:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 30:**
+- **Line 143:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 52:**
+- **Line 144:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 54:**
+- **Line 146:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 76:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 78:**
+- **Line 368:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 100:**
+- **Line 769:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 102:**
+
+## 📄 [_site/input_trips/ireland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/ireland.html)
+
+- **Line 135:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 385:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 786:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/israel - jordan hiking.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/israel%20-%20jordan%20hiking.html)
+
+- **Line 211:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 367:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 768:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/java - bali.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/java%20-%20bali.html)
+
+- **Line 323:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 385:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 786:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/kazakhstan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/kazakhstan.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 273:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 674:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/krakow.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/krakow.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 233:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 634:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/landmannalaugar iceland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/landmannalaugar%20iceland.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 345:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 746:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/lima - rio.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/lima%20-%20rio.html)
+
+- **Line 227:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 411:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 419:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 467:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 475:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 483:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 499:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 523:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 531:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 571:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 579:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 595:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 603:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 627:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 643:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 691:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 699:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 763:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 795:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 811:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 859:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 899:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 910:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 928:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1329:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/lisbon.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/lisbon.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 222:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 623:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/madagascar.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/madagascar.html)
+
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 337:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 738:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/malerweg czech.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/malerweg%20czech.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 348:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 749:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/mexico - canada.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/mexico%20-%20canada.html)
+
+- **Line 507:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 639:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1040:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/mexico - quito.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/mexico%20-%20quito.html)
+
+- **Line 251:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 523:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 547:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 563:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 571:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 635:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 731:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 739:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 835:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 843:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 867:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 948:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1349:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/mongolia - china.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/mongolia%20-%20china.html)
+
+- **Line 219:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 359:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 760:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/morocco - ghana.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/morocco%20-%20ghana.html)
+
+- **Line 211:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 219:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 227:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 235:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 347:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 363:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 395:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 427:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 435:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 451:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 483:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 491:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 499:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 523:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 531:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 563:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 571:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 590:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 602:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 608:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1009:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/new zealand.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/new%20zealand.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 732:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1133:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/oviedo.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/oviedo.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 222:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 623:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/poland hiking.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/poland%20hiking.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 241:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 642:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/porto douro.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/porto%20douro.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 273:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 674:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/puglia italy.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/puglia%20italy.html)
+
+- **Line 339:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 345:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 746:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/pyrenees.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/pyrenees.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 284:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 685:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/rockies.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/rockies.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 468:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 869:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/romania - crimea.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/romania%20-%20crimea.html)
+
+- **Line 318:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 327:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 728:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/romania hiking.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/romania%20hiking.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 273:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 674:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/rome.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/rome.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 222:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 623:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/saudi arabia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/saudi%20arabia.html)
+
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 308:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 709:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/scotland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/scotland.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 321:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 722:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/senegal - gambia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/senegal%20-%20gambia.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 222:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 623:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/slovakia - ukraine.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/slovakia%20-%20ukraine.html)
+
+- **Line 383:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 392:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 793:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/slovenia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/slovenia.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 439:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 840:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/south africa - lesotho.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/south%20africa%20-%20lesotho.html)
+
+- **Line 451:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 471:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 872:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/south asia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/south%20asia.html)
+
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 339:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 403:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 411:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 459:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 539:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 627:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 691:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1092:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/south east asia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/south%20east%20asia.html)
+
+- **Line 507:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 547:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 555:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 569:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 575:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 584:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 985:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/sweden - norway.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/sweden%20-%20norway.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 364:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 765:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/switzerland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/switzerland.html)
+
+- **Line 297:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 303:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 704:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/tasmania.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/tasmania.html)
+
+- **Line 211:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 219:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 348:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 749:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/togo - benin.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/togo%20-%20benin.html)
+
+- **Line 211:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 339:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 351:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 752:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/turkey.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/turkey.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 385:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 786:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/tuscany.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/tuscany.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 276:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 677:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_trips/wales.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_trips/wales.html)
+
+- **Line 135:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 138:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 141:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 143:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 144:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 146:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 321:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 722:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Albania.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Albania.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 349:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 750:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Argentina.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Argentina.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 411:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 419:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 435:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 483:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 490:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 891:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Australia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Australia.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 379:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 386:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 787:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Austria.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Austria.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 352:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 753:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Bangladesh.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Bangladesh.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 298:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Belarus.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Belarus.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 306:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 707:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Belgium.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Belgium.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 383:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 784:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Belize.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Belize.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Benin.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Benin.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 322:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 723:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Bolivia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Bolivia.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
 - **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 323:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 371:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 379:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 387:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 403:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 126:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 148:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 150:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 172:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 196:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 198:**
+- **Line 206:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 220:**
+- **Line 442:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 222:**
+- **Line 843:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 244:**
+
+## 📄 [_site/input_countries/Bosnia and Herzegovina.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Bosnia%20and%20Herzegovina.html)
+
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 246:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 268:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 270:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 292:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 294:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 316:**
+- **Line 206:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 333:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 734:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Brazil.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Brazil.html)
+
+- **Line 273:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 488:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 889:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Brunei.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Brunei.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 298:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Bulgaria.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Bulgaria.html)
+
 - **Line 318:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 326:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 340:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 342:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 364:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 366:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 388:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 390:**
+- **Line 206:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 412:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 414:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 436:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 438:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 460:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 462:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 484:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 486:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 508:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 510:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 532:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 534:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 556:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 558:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 580:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 582:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 604:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 606:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 628:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 630:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 652:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 654:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 676:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 678:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 700:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 702:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 724:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 726:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 748:**
+- **Line 349:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 750:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 772:**
+
+## 📄 [_site/input_countries/Burkina Faso.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Burkina%20Faso.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 774:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 796:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 314:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 715:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Cambodia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Cambodia.html)
+
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 306:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 707:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Canada.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Canada.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 397:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 798:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 820:**
+
+## 📄 [_site/input_countries/Chile.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Chile.html)
+
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 822:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 844:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 846:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 868:**
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 370:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 771:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/China.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/China.html)
+
+- **Line 375:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 383:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 527:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 574:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 975:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Colombia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Colombia.html)
+
+- **Line 294:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 302:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 349:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 750:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Costa Rica.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Costa%20Rica.html)
+
+- **Line 270:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 278:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 365:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 766:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Croatia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Croatia.html)
+
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 314:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 715:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Cuba.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Cuba.html)
+
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Cyprus.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Cyprus.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 362:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 763:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Czech Republic.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Czech%20Republic.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 360:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 761:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Denmark.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Denmark.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 314:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 715:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Ecuador.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Ecuador.html)
+
+- **Line 297:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 440:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 841:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Egypt.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Egypt.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 317:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 718:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/El Salvador.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/El%20Salvador.html)
+
+- **Line 286:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 294:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 381:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 782:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Ethiopia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Ethiopia.html)
+
+- **Line 339:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 362:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 763:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/France.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/France.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 416:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 817:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/French Guiana.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/French%20Guiana.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Gambia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Gambia.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 322:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 723:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Georgia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Georgia.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 354:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 755:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Germany.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Germany.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 464:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 865:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Ghana.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Ghana.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 270:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 278:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 286:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 310:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 318:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 334:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 350:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 390:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 397:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 798:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Greece.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Greece.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 381:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 782:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Guatemala.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Guatemala.html)
+
+- **Line 422:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 437:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 838:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Guyana.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Guyana.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 298:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Honduras.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Honduras.html)
+
+- **Line 294:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 318:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 326:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 389:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 790:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Hungary.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Hungary.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 309:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 710:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Iceland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Iceland.html)
+
+- **Line 294:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 486:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 542:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 677:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1078:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/India.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/India.html)
+
+- **Line 289:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 337:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 345:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 377:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 457:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 560:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 961:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Indonesia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Indonesia.html)
+
+- **Line 396:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 604:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 668:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1100:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Iran.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Iran.html)
+
+- **Line 302:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 358:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 374:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 389:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 790:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Ireland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Ireland.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 434:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 835:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Israel.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Israel.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 322:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 723:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Italy.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Italy.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 531:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 932:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Japan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Japan.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 323:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Jordan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Jordan.html)
+
+- **Line 273:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 281:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 289:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 408:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 809:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Kazakhstan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Kazakhstan.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 344:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 745:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Kenya.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Kenya.html)
+
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 338:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 739:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Kosovo.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Kosovo.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 309:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 710:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Kyrgyzstan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Kyrgyzstan.html)
+
+- **Line 270:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 278:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 302:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 310:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 318:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 326:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 334:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 342:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 350:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 373:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 774:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Laos.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Laos.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 346:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 747:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Lesotho.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Lesotho.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 306:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 707:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Liechtenstein.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Liechtenstein.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 282:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 683:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Luxembourg.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Luxembourg.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 287:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 688:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Macedonia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Macedonia.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 336:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 737:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Madagascar.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Madagascar.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 386:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 787:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Malawi.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Malawi.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 306:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 707:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Malaysia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Malaysia.html)
+
+- **Line 329:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 345:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 353:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 361:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 369:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 408:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 809:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Mali.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Mali.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Mauritania.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Mauritania.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 298:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Mexico.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Mexico.html)
+
+- **Line 334:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 469:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 - **Line 870:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 892:**
+
+## 📄 [_site/input_countries/Moldova.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Moldova.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 894:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 916:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 918:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 940:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 942:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 964:**
+- **Line 206:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 966:**
+- **Line 301:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 988:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 990:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1012:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1014:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1036:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1038:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1060:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1062:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1084:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1086:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1108:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1110:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1132:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1134:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1156:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1158:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1180:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1182:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1204:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1206:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1228:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1230:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1252:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1254:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1276:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1278:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1300:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1302:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1324:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1326:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1348:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1350:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1372:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1374:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1396:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1398:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1420:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1422:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1444:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1446:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1468:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1470:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1492:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1494:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1516:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1518:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1540:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1542:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1564:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1566:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1588:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1590:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1612:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1614:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1636:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1638:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1660:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1662:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1684:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1686:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1708:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1710:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1732:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1734:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1756:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1758:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1780:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1782:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1804:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1806:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1828:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1830:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1852:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1854:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1876:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1878:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1900:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1902:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1924:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1926:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1948:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1950:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1972:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1974:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1996:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 1998:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2020:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2022:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2044:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2046:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2068:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2070:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2092:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2094:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2116:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2118:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2140:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2142:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2164:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2166:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2188:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2190:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2212:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2214:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2236:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2238:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2260:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2262:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2284:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2286:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2308:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2310:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2332:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2334:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2356:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2358:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2380:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2382:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2404:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2406:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2428:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2430:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2452:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2454:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2476:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2478:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2500:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2502:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2524:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2526:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2548:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2550:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2572:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2574:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2596:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2598:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2620:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2622:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2644:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2646:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2668:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2670:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2692:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2694:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2716:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2718:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 2740:**
+- **Line 702:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/001 france.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/001%20france.html)
+## 📄 [_site/input_countries/Monaco.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Monaco.html)
 
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6356:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6757:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/002 greece.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/002%20greece.html)
-
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6417:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6818:**
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 274:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 675:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/003 turkey.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/003%20turkey.html)
+## 📄 [_site/input_countries/Mongolia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Mongolia.html)
 
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6497:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6898:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/004 java and bali.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/004%20java%20and%20bali.html)
-
-- **Line 6440:**
+- **Line 315:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6505:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6906:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/005 czechia.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/005%20czechia.html)
+## 📄 [_site/input_countries/Montenegro.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Montenegro.html)
 
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6345:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6746:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/006 south east asia.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/006%20south%20east%20asia.html)
-
-- **Line 6608:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6648:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6656:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6672:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6678:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6688:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7089:**
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 349:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 750:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/007 south asia.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/007%20south%20asia.html)
+## 📄 [_site/input_countries/Morocco.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Morocco.html)
 
-- **Line 6392:**
+- **Line 270:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6448:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6512:**
+- **Line 278:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6520:**
+- **Line 286:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6568:**
+- **Line 294:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6648:**
+- **Line 302:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6736:**
+- **Line 350:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 358:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 366:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 374:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6803:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7204:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/008 poland stolen car.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/008%20poland%20stolen%20car.html)
-
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6345:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6746:**
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 469:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 870:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/009 cairo to istanbul.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/009%20cairo%20to%20istanbul.html)
+## 📄 [_site/input_countries/Myanmar.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Myanmar.html)
 
-- **Line 6376:**
+- **Line 299:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6424:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6490:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6891:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 354:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 755:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/010 cairo to uganda.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/010%20cairo%20to%20uganda.html)
+## 📄 [_site/input_countries/Namibia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Namibia.html)
 
-- **Line 6448:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6472:**
+- **Line 275:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6512:**
+- **Line 283:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6622:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 323:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 347:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 371:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 387:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 395:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 403:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6629:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7030:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/011 morocco to ghana.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/011%20morocco%20to%20ghana.html)
-
-- **Line 6320:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6328:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6336:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6344:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6376:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6384:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6424:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6429:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6456:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6472:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6504:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6536:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6544:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6560:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6592:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6600:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6608:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6632:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6640:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6672:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6680:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6701:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6704:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6713:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6720:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7121:**
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 410:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 811:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/012 spain congress.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/012%20spain%20congress.html)
+## 📄 [_site/input_countries/Nepal.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Nepal.html)
 
-- **Line 6328:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6353:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6754:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 413:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 814:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/013 hungary to bulgaria.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/013%20hungary%20to%20bulgaria.html)
+## 📄 [_site/input_countries/Netherlands.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Netherlands.html)
 
-- **Line 6424:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6480:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6881:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 319:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 720:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/014 mexico to quito.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/014%20mexico%20to%20quito.html)
+## 📄 [_site/input_countries/New Zealand.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/New%20Zealand.html)
 
-- **Line 6360:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6376:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6392:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6400:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6440:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6632:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6656:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6672:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6680:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6744:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6840:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6848:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6944:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6952:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6976:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7068:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7469:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 770:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/015 slovakia to ukraine.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/015%20slovakia%20to%20ukraine.html)
+## 📄 [_site/input_countries/Nicaragua.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Nicaragua.html)
 
-- **Line 6477:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6496:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6897:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 389:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 790:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/016 cape town to zanzibar.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/016%20cape%20town%20to%20zanzibar.html)
+## 📄 [_site/input_countries/Norway.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Norway.html)
 
-- **Line 6328:**
+- **Line 342:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6344:**
+- **Line 358:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6352:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6360:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6368:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6376:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6392:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6400:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6416:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6440:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6456:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6464:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6472:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6480:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6496:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6504:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6512:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6528:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6536:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6544:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6552:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6560:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6568:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6576:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6592:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6600:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6608:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6616:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6632:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6640:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6656:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6664:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6672:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6712:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6718:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6728:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7129:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 453:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 854:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/017 southern south america.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/017%20southern%20south%20america.html)
+## 📄 [_site/input_countries/Oman.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Oman.html)
 
-- **Line 6336:**
+- **Line 323:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6424:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6520:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6528:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6576:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6584:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6592:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6608:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6632:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6640:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6680:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6688:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6704:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6712:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6736:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6752:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6800:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6808:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6872:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6904:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6920:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6968:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 7016:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 7029:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7048:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7449:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 402:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 803:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/018 georgia.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/018%20georgia.html)
+## 📄 [_site/input_countries/Pakistan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Pakistan.html)
 
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6428:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6829:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/019 romania to ukraine.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/019%20romania%20to%20ukraine.html)
-
-- **Line 6429:**
+- **Line 323:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6439:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6840:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/020 central asia.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/020%20central%20asia.html)
+## 📄 [_site/input_countries/Panama.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Panama.html)
 
-- **Line 6336:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6352:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6360:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6368:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6376:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6384:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6392:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6424:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6432:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6440:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6488:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6496:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6512:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6520:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6528:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6536:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6544:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6552:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6560:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6576:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6616:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7017:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 306:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 707:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/021 south east asia islands.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/021%20south%20east%20asia%20islands.html)
+## 📄 [_site/input_countries/Paraguay.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Paraguay.html)
 
-- **Line 6368:**
+- **Line 267:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6424:**
+- **Line 275:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6504:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6536:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6552:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6560:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6568:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6608:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6616:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6624:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6632:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6640:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6664:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6728:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6744:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6768:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6776:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6808:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6816:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6824:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6832:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6840:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6864:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6888:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6896:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6915:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6931:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7332:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 306:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 707:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/022 china.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/022%20china.html)
+## 📄 [_site/input_countries/Peru.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Peru.html)
 
-- **Line 6384:**
+- **Line 297:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6537:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6938:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/023 madagascar.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/023%20madagascar.html)
-
-- **Line 6442:**
+- **Line 377:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6449:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6850:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 592:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 993:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/024 gulf and southern asia.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/024%20gulf%20and%20southern%20asia.html)
+## 📄 [_site/input_countries/Philippines.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Philippines.html)
 
-- **Line 6320:**
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 339:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 355:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 379:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 387:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6400:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6560:**
+- **Line 419:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6616:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6672:**
+- **Line 427:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6696:**
+- **Line 435:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 443:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 483:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 491:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 499:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6725:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7126:**
+- **Line 171:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/025 croatia to greece.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/025%20croatia%20to%20greece.html)
-
-- **Line 6336:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 173:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6648:**
+- **Line 174:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7049:**
+- **Line 176:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_output/trips/026 denmark and norway.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/026%20denmark%20and%20norway.html)
-
-- **Line 6400:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6424:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 206:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6495:**
+- **Line 506:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6896:**
+- **Line 907:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/027 togo and benin.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/027%20togo%20and%20benin.html)
+## 📄 [_site/input_countries/Poland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Poland.html)
 
-- **Line 6320:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6450:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6463:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6864:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 336:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 737:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/028 around iceland.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/028%20around%20iceland.html)
+## 📄 [_site/input_countries/Portugal.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Portugal.html)
 
-- **Line 6336:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6488:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 6568:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6609:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 7010:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_output/trips/029 dolomites.html](file:///c:/Users/w_cools/Gondar/travel/website/_output/trips/029%20dolomites.html)
+## 📄 [_site/input_countries/Qatar.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Qatar.html)
 
-- **Line 6421:**
+- **Line 267:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-- **Line 33:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // tabsets/tabsets.js
-function init() {
-  window.a...`)
-- **Line 34:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-function init() {
-  window.addEventList...`)
-- **Line 35:**
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: // <stdin>
-var QuartoAxeReporter = class {
-  const...`)
-- **Line 6291:**
+- **Line 165:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6434:**
+- **Line 168:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-- **Line 6835:**
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 274:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 675:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_generate_country_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css](file:///c:/Users/w_cools/Gondar/travel/website/_generate_country_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css)
+## 📄 [_site/input_countries/Republic of Serbia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Republic%20of%20Serbia.html)
 
-- **Line 5:**
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 381:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 782:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Romania.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Romania.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 381:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 782:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Russia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Russia.html)
+
+- **Line 267:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: <svg width="16" height="6" xmlns="http://www.w3.or...`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 282:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 683:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/San Marino.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/San%20Marino.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 274:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 675:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Saudi Arabia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Saudi%20Arabia.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Senegal.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Senegal.html)
+
+- **Line 302:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 397:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 798:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Singapore.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Singapore.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 274:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 675:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Slovakia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Slovakia.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 314:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 715:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Slovenia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Slovenia.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 370:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 771:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/South Africa.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/South%20Africa.html)
+
+- **Line 278:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 438:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 445:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 846:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Spain.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Spain.html)
+
+- **Line 281:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 336:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 737:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Sri Lanka.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Sri%20Lanka.html)
+
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 339:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 354:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 755:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Sudan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Sudan.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 298:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Suriname.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Suriname.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 306:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 707:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Swaziland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Swaziland.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 314:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 715:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Sweden.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Sweden.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 341:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 742:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Switzerland.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Switzerland.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 338:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 739:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Syria.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Syria.html)
+
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Tajikistan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Tajikistan.html)
+
+- **Line 302:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 310:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 318:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 326:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 374:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 382:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 390:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 398:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 486:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 501:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 902:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Thailand.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Thailand.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 326:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 349:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 750:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Togo.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Togo.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Turkey.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Turkey.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 507:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 908:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Turkmenistan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Turkmenistan.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 290:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 691:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Uganda.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Uganda.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Ukraine.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Ukraine.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 349:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 750:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/United Arab Emirates.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/United%20Arab%20Emirates.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 298:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/United Kingdom.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/United%20Kingdom.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 501:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 902:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/United Republic of Tanzania.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/United%20Republic%20of%20Tanzania.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 275:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 330:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 731:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/United States of America.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/United%20States%20of%20America.html)
+
+- **Line 665:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 744:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 1145:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Uzbekistan.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Uzbekistan.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 322:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 723:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Vatican.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Vatican.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 271:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 672:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Vietnam.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Vietnam.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 346:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 747:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Western Sahara.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Western%20Sahara.html)
+
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 271:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 672:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Zambia.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Zambia.html)
+
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 299:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 307:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 315:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 323:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 331:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 347:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 354:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 755:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_site/input_countries/Zimbabwe.html](file:///c:/Users/w_cools/Gondar/travel/website/_site/input_countries/Zimbabwe.html)
+
+- **Line 9:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 124:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 189:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 267:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 283:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 291:**
+  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
+- **Line 165:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 168:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 171:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 173:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 174:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 176:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 206:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 298:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+- **Line 699:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
 ## 📄 [_freeze/summary/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/summary/execute-results/html.json)
 
@@ -2241,7 +5935,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_generate_trip_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css](file:///c:/Users/w_cools/Gondar/travel/website/_generate_trip_qmds_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css)
+## 📄 [_site/site_libs/bootstrap/bootstrap-e18a805943ccbfccc1b25da11c92b93f.min.css](file:///c:/Users/w_cools/Gondar/travel/website/_site/site_libs/bootstrap/bootstrap-e18a805943ccbfccc1b25da11c92b93f.min.css)
 
 - **Line 5:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
@@ -2249,21 +5943,10 @@ var QuartoAxeReporter = class {
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
   - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: <svg width="16" height="6" xmlns="http://www.w3.or...`)
 
-## 📄 [_updater_create_kml_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css](file:///c:/Users/w_cools/Gondar/travel/website/_updater_create_kml_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css)
+## 📄 [_site/site_libs/quarto-search/quarto-search.js](file:///c:/Users/w_cools/Gondar/travel/website/_site/site_libs/quarto-search/quarto-search.js)
 
-- **Line 5:**
+- **Line 1056:**
   - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: <svg width="16" height="6" xmlns="http://www.w3.or...`)
-
-## 📄 [_updater_data_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css](file:///c:/Users/w_cools/Gondar/travel/website/_updater_data_files/libs/bootstrap/bootstrap-9e3ffae467580fdb927a41352e75a2e0.min.css)
-
-- **Line 5:**
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟠 **NORMALIZATION** (HIGH): Text changes under Unicode NFKC normalization. This may cause ambiguity between displayed and interpreted content. (Hidden: `[NFKC_DIFF]`)
-  - 🟡 **SMUGGLING** (MEDIUM): Detected Base64 payload containing readable content. (Hidden: `[Base64]: <svg width="16" height="6" xmlns="http://www.w3.or...`)
 
 ## 📄 [_freeze/input_countries/Albania/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Albania/execute-results/html.json)
 
@@ -2271,7 +5954,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Bangladesh/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Bangladesh/execute-results/html.json)
+## 📄 [_freeze/input_countries/Argentina/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Argentina/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2283,7 +5966,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Argentina/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Argentina/execute-results/html.json)
+## 📄 [_freeze/input_countries/Bangladesh/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Bangladesh/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2301,6 +5984,12 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
+## 📄 [_freeze/input_countries/Belize/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Belize/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
 ## 📄 [_freeze/input_countries/Belarus/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Belarus/execute-results/html.json)
 
 - **Line 5:**
@@ -2313,25 +6002,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Belize/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Belize/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Brazil/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Brazil/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
 ## 📄 [_freeze/input_countries/Benin/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Benin/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Burkina Faso/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Burkina%20Faso/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2349,7 +6020,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Bulgaria/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Bulgaria/execute-results/html.json)
+## 📄 [_freeze/input_countries/Brazil/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Brazil/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2361,25 +6032,19 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Canada/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Canada/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
 ## 📄 [_freeze/input_countries/Chile/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Chile/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Colombia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Colombia/execute-results/html.json)
+## 📄 [_freeze/input_countries/Burkina Faso/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Burkina%20Faso/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Costa Rica/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Costa%20Rica/execute-results/html.json)
+## 📄 [_freeze/input_countries/Bulgaria/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Bulgaria/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2391,13 +6056,37 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Croatia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Croatia/execute-results/html.json)
+## 📄 [_freeze/input_countries/Costa Rica/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Costa%20Rica/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Colombia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Colombia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
 ## 📄 [_freeze/input_countries/Cuba/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Cuba/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Canada/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Canada/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Croatia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Croatia/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Cyprus/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Cyprus/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2415,7 +6104,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Cyprus/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Cyprus/execute-results/html.json)
+## 📄 [_freeze/input_countries/Egypt/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Egypt/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/El Salvador/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/El%20Salvador/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2427,13 +6122,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Egypt/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Egypt/execute-results/html.json)
+## 📄 [_freeze/input_countries/France/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/France/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/France/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/France/execute-results/html.json)
+## 📄 [_freeze/input_countries/French Guiana/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/French%20Guiana/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2451,12 +6146,6 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/El Salvador/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/El%20Salvador/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
 ## 📄 [_freeze/input_countries/Germany/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Germany/execute-results/html.json)
 
 - **Line 5:**
@@ -2469,13 +6158,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Greece/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Greece/execute-results/html.json)
+## 📄 [_freeze/input_countries/Ghana/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Ghana/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/French Guiana/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/French%20Guiana/execute-results/html.json)
+## 📄 [_freeze/input_countries/Greece/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Greece/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2499,18 +6188,6 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Hungary/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Hungary/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Ghana/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Ghana/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
 ## 📄 [_freeze/input_countries/Indonesia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Indonesia/execute-results/html.json)
 
 - **Line 5:**
@@ -2523,13 +6200,25 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Israel/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Israel/execute-results/html.json)
+## 📄 [_freeze/input_countries/Hungary/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Hungary/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
 ## 📄 [_freeze/input_countries/India/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/India/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Ireland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Ireland/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Israel/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Israel/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2547,13 +6236,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Ireland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Ireland/execute-results/html.json)
+## 📄 [_freeze/input_countries/Japan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Japan/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Japan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Japan/execute-results/html.json)
+## 📄 [_freeze/input_countries/Kazakhstan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Kazakhstan/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2571,7 +6260,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Kazakhstan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Kazakhstan/execute-results/html.json)
+## 📄 [_freeze/input_countries/Kyrgyzstan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Kyrgyzstan/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2583,25 +6272,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Laos/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Laos/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Kyrgyzstan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Kyrgyzstan/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
 ## 📄 [_freeze/input_countries/Liechtenstein/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Liechtenstein/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Luxembourg/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Luxembourg/execute-results/html.json)
+## 📄 [_freeze/input_countries/Laos/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Laos/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2613,7 +6290,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Malawi/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Malawi/execute-results/html.json)
+## 📄 [_freeze/input_countries/Macedonia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Macedonia/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Luxembourg/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Luxembourg/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2625,13 +6308,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Macedonia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Macedonia/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Mali/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Mali/execute-results/html.json)
+## 📄 [_freeze/input_countries/Malawi/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Malawi/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2643,19 +6320,31 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Moldova/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Moldova/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
 ## 📄 [_freeze/input_countries/Mauritania/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Mauritania/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
+## 📄 [_freeze/input_countries/Moldova/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Moldova/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Mali/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Mali/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
 ## 📄 [_freeze/input_countries/Mexico/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Mexico/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Mongolia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Mongolia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2668,12 +6357,6 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
 ## 📄 [_freeze/input_countries/Montenegro/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Montenegro/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Mongolia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Mongolia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2697,7 +6380,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Netherlands/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Netherlands/execute-results/html.json)
+## 📄 [_freeze/input_countries/New Zealand/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/New%20Zealand/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2709,7 +6392,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/New Zealand/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/New%20Zealand/execute-results/html.json)
+## 📄 [_freeze/input_countries/Netherlands/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Netherlands/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2727,7 +6410,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Oman/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Oman/execute-results/html.json)
+## 📄 [_freeze/input_countries/Pakistan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Pakistan/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2739,13 +6422,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Pakistan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Pakistan/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Paraguay/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Paraguay/execute-results/html.json)
+## 📄 [_freeze/input_countries/Oman/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Oman/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2757,13 +6434,19 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Poland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Poland/execute-results/html.json)
+## 📄 [_freeze/input_countries/Portugal/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Portugal/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Portugal/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Portugal/execute-results/html.json)
+## 📄 [_freeze/input_countries/Paraguay/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Paraguay/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Peru/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Peru/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2775,7 +6458,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Peru/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Peru/execute-results/html.json)
+## 📄 [_freeze/input_countries/Poland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Poland/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/Russia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Russia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2793,13 +6482,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Russia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Russia/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Senegal/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Senegal/execute-results/html.json)
+## 📄 [_freeze/input_countries/San Marino/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/San%20Marino/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2811,7 +6494,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/San Marino/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/San%20Marino/execute-results/html.json)
+## 📄 [_freeze/input_countries/Senegal/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Senegal/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2835,13 +6518,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Spain/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Spain/execute-results/html.json)
+## 📄 [_freeze/input_countries/South Africa/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/South%20Africa/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/South Africa/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/South%20Africa/execute-results/html.json)
+## 📄 [_freeze/input_countries/Spain/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Spain/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2853,7 +6536,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Sudan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Sudan/execute-results/html.json)
+## 📄 [_freeze/input_countries/Swaziland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Swaziland/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2865,19 +6548,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Swaziland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Swaziland/execute-results/html.json)
+## 📄 [_freeze/input_countries/Sudan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Sudan/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
 ## 📄 [_freeze/input_countries/Sweden/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Sweden/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/Switzerland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Switzerland/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2901,7 +6578,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Turkey/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Turkey/execute-results/html.json)
+## 📄 [_freeze/input_countries/Switzerland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Switzerland/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2913,13 +6590,13 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Turkmenistan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Turkmenistan/execute-results/html.json)
+## 📄 [_freeze/input_countries/Uganda/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Uganda/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Uganda/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Uganda/execute-results/html.json)
+## 📄 [_freeze/input_countries/Turkmenistan/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Turkmenistan/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2931,19 +6608,31 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/United States of America/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/United%20States%20of%20America/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
-## 📄 [_freeze/input_countries/United Kingdom/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/United%20Kingdom/execute-results/html.json)
+## 📄 [_freeze/input_countries/Turkey/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Turkey/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
 ## 📄 [_freeze/input_countries/United Arab Emirates/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/United%20Arab%20Emirates/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/United States of America/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/United%20States%20of%20America/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/United Republic of Tanzania/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/United%20Republic%20of%20Tanzania/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
+
+## 📄 [_freeze/input_countries/United Kingdom/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/United%20Kingdom/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2961,7 +6650,7 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/United Republic of Tanzania/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/United%20Republic%20of%20Tanzania/execute-results/html.json)
+## 📄 [_freeze/input_countries/Zambia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Zambia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -2985,12 +6674,6 @@ var QuartoAxeReporter = class {
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
   - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
 
-## 📄 [_freeze/input_countries/Zambia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_countries/Zambia/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-  - 🟡 **SMUGGLING** (LOW): Detected empty Markdown link (invisible in rendered output). (Hidden: `[Empty Link]`)
-
 ## 📄 [_freeze/input_trips/accursed mountains - budapest/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/accursed%20mountains%20-%20budapest/execute-results/html.json)
 
 - **Line 5:**
@@ -3001,17 +6684,7 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/around iceland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/around%20iceland/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_freeze/input_trips/amsterdam/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/amsterdam/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/atlas mountains/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/atlas%20mountains/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3021,12 +6694,17 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/asia islands/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/asia%20islands/execute-results/html.json)
+## 📄 [_freeze/input_trips/around iceland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/around%20iceland/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/belize - costa rica/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/belize%20-%20costa%20rica/execute-results/html.json)
+## 📄 [_freeze/input_trips/atlas mountains/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/atlas%20mountains/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/asia islands/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/asia%20islands/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3041,7 +6719,12 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/cairo - uganda/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/cairo%20-%20uganda/execute-results/html.json)
+## 📄 [_freeze/input_trips/cape town - zanzibar/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/cape%20town%20-%20zanzibar/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/belize - costa rica/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/belize%20-%20costa%20rica/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3051,22 +6734,22 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/central asia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/central%20asia/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_freeze/input_trips/central asia mountains/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/central%20asia%20mountains/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/china/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/china/execute-results/html.json)
+## 📄 [_freeze/input_trips/cairo - uganda/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/cairo%20-%20uganda/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/cape town - zanzibar/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/cape%20town%20-%20zanzibar/execute-results/html.json)
+## 📄 [_freeze/input_trips/cyprus/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/cyprus/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/central asia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/central%20asia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3081,12 +6764,17 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/cyprus/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/cyprus/execute-results/html.json)
+## 📄 [_freeze/input_trips/dolomites/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/dolomites/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/dolomites/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/dolomites/execute-results/html.json)
+## 📄 [_freeze/input_trips/china/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/china/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/enschede/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/enschede/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3101,7 +6789,7 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/enschede/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/enschede/execute-results/html.json)
+## 📄 [_freeze/input_trips/france/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/france/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3111,17 +6799,12 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/georgia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/georgia/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_freeze/input_trips/greece/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/greece/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/france/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/france/execute-results/html.json)
+## 📄 [_freeze/input_trips/georgia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/georgia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3131,22 +6814,7 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/himalayas/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/himalayas/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/ireland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/ireland/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_freeze/input_trips/hungary - bulgaria/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/hungary%20-%20bulgaria/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/java - bali/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/java%20-%20bali/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3161,12 +6829,17 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/landmannalaugar iceland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/landmannalaugar%20iceland/execute-results/html.json)
+## 📄 [_freeze/input_trips/himalayas/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/himalayas/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/gulf - sri lanka/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/gulf%20-%20sri%20lanka/execute-results/html.json)
+## 📄 [_freeze/input_trips/java - bali/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/java%20-%20bali/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/ireland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/ireland/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3176,7 +6849,7 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/madagascar/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/madagascar/execute-results/html.json)
+## 📄 [_freeze/input_trips/landmannalaugar iceland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/landmannalaugar%20iceland/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3196,17 +6869,12 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
+## 📄 [_freeze/input_trips/madagascar/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/madagascar/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
 ## 📄 [_freeze/input_trips/mexico - canada/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/mexico%20-%20canada/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/mexico - quito/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/mexico%20-%20quito/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/morocco - ghana/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/morocco%20-%20ghana/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3216,7 +6884,32 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
+## 📄 [_freeze/input_trips/gulf - sri lanka/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/gulf%20-%20sri%20lanka/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/mexico - quito/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/mexico%20-%20quito/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
 ## 📄 [_freeze/input_trips/oviedo/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/oviedo/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/porto douro/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/porto%20douro/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/poland hiking/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/poland%20hiking/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/morocco - ghana/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/morocco%20-%20ghana/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3236,27 +6929,7 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/poland hiking/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/poland%20hiking/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/romania - crimea/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/romania%20-%20crimea/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/porto douro/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/porto%20douro/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_freeze/input_trips/rockies/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/rockies/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/rome/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/rome/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3266,7 +6939,7 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/saudi arabia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/saudi%20arabia/execute-results/html.json)
+## 📄 [_freeze/input_trips/romania - crimea/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/romania%20-%20crimea/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3276,7 +6949,17 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
+## 📄 [_freeze/input_trips/saudi arabia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/saudi%20arabia/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
 ## 📄 [_freeze/input_trips/senegal - gambia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/senegal%20-%20gambia/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/rome/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/rome/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3286,22 +6969,12 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/sweden - norway/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/sweden%20-%20norway/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_freeze/input_trips/slovenia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/slovenia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/south africa - lesotho/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/south%20africa%20-%20lesotho/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
-## 📄 [_freeze/input_trips/south asia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/south%20asia/execute-results/html.json)
+## 📄 [_freeze/input_trips/sweden - norway/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/sweden%20-%20norway/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3311,17 +6984,12 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/togo - benin/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/togo%20-%20benin/execute-results/html.json)
-
-- **Line 5:**
-  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
-
 ## 📄 [_freeze/input_trips/switzerland/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/switzerland/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/turkey/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/turkey/execute-results/html.json)
+## 📄 [_freeze/input_trips/south africa - lesotho/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/south%20africa%20-%20lesotho/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
@@ -3331,12 +6999,27 @@ var QuartoAxeReporter = class {
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
-## 📄 [_freeze/input_trips/tuscany/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/tuscany/execute-results/html.json)
+## 📄 [_freeze/input_trips/togo - benin/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/togo%20-%20benin/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/turkey/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/turkey/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
 
 ## 📄 [_freeze/input_trips/wales/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/wales/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/tuscany/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/tuscany/execute-results/html.json)
+
+- **Line 5:**
+  - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)
+
+## 📄 [_freeze/input_trips/south asia/execute-results/html.json](file:///c:/Users/w_cools/Gondar/travel/website/_freeze/input_trips/south%20asia/execute-results/html.json)
 
 - **Line 5:**
   - 🟡 **SMUGGLING** (LOW): Detected hidden Markdown comment. (Hidden: `[Hidden Comment]`)

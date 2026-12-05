@@ -1,8 +1,11 @@
 ISO3	country	prob	days	party
 BEL	Belgium	100	NA	solo
-PRT	Portugal	95	5	duo
+PRT	Portugal	99	5	duo
 NLD	Netherlands	99	10	duo
 FRA	France	99	10	duo
+JPN	Japan	95	16	duo
+CPV	Cape Verde	90	5	duo
+KOR	South Korea	90	8	solo
 DEU	Germany	90	5	duo
 ITA	Italy	90	7	duo
 EST	Estonia	90	7	duo
@@ -10,43 +13,39 @@ GBR	United Kingdom	90	6	duo
 LTU	Lithuania	90	5	duo
 LVA	Latvia	90	5	duo
 POL	Poland	90	4	duo
+NIC	Nicaragua	90	14	duo
+HND	Honduras	85	14	solo
+COL	Colombia	85	14	duo
 ESP	Spain	85	7	duo
 AUS	Australia	85	30	duo
 SWE	Sweden	80	14	solo
+TWN	Taiwan	75	8	solo
 GEO	Georgia	75	10	solo
 AZE	Azerbaijan	75	6	solo
-JPN	Japan	75	16	duo
-TWN	Taiwan	65	8	solo
-KOR	South Korea	65	8	solo
 ARM	Armenia	60	6	solo
 USA	United States of America	60	14	duo
 CAN	Canada	60	14	duo
 TUN	Tunisia	60	10	solo
 AND	Andorra	60	2	duo
-ZAF	South Africa	60	3	solo
 AGO	Angola	60	21	solo
+ZAF	South Africa	60	3	solo
 MOZ	Mozambique	40	14	solo
-IDN	Indonesia	40	30	solo
 ZMB	Zambia	40	5	solo
-NAM	Namibia	20	5	solo
 BWA	Botswana	30	10	solo
 ZWE	Zimbabwe	30	5	solo
+IDN	Indonesia	30	30	solo
 DNK	Denmark	30	4	duo
 RUS	Russia	30	14	solo
 MLT	Malta	20	4	duo
-NIC	Nicaragua	70	14	duo
-HND	Honduras	70	14	solo
-COL	Colombia	60	14	solo
-CPV	Cape Verde	60	5	solo
 CMR	Cameroon	25	16	solo
 NGA	Nigeria	25	16	solo
 GRL	Greenland	20	14	solo
 HRV	Croatia	20	5	duo
 COG	Republic of the Congo	10	14	solo
 CRI	Costa Rica	20	10	duo
-CHL	Chile	20	14	solo
-DZA	Algeria	20	14	solo
+CHL	Chile	20	14	duo
 ARG	Argentina	20	10	duo
+DZA	Algeria	20	14	solo
 SLE	Sierra Leone	20	7	solo
 LBR	Liberia	20	7	solo
 GIN	Guinea	20	7	solo
@@ -57,6 +56,7 @@ TKM	Turkmenistan	20	5	solo
 UKR	Ukraine	20	5	solo
 BLR	Belarus	20	5	solo
 TTO	Trinidad and Tobago	20	5	solo
+NAM	Namibia	10	5	solo
 LCA	Saint Lucia	20	5	not
 DMA	Dominica	20	5	solo
 GRD	Grenada	20	5	solo
@@ -92,7 +92,7 @@ BRA	Brazil	0	0	not
 GUY	Guyana	0	0	not
 SUR	Suriname	0	0	not
 GUF	French Guiana	0	0	not
-NZL	New Zealand	0	0	duo
+NZL	New Zealand	0	0	not
 HKG	Hong Kong S.A.R.	0	0	not
 AUT	Austria	0	0	not
 SVK	Slovakia	0	0	not

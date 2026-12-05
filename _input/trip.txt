@@ -51,8 +51,8 @@ trip_id	trip_name	trip	time	duration	description
 50	atlas mountains	Morocco, for hiking the McGoun	autumn, 2019	13	Make up for missed hiking opportunities.
 51	covid malaysia	A big trip turned short, Covid-19	spring, 2020	18	To fill in some gaps, that did not get filled in.
 52	switzerland	Switzerland, hikes and road trip	summer, 2020	7	A short hiking trip and a bit of road trip just to be out and go where I was as a child. 
-53	malerweg czech	Czechia and East Germany Mahlerweg	summer, 2021	12	A bit of road tripn, primarily in Czechia, and former eastern Germany, but also to do our version of the Malerweg hike.
-54	landmannalaugar iceland	Iceland again, now about hiking	summer, 2020	12	Just for hiking, we returned to iceland once more to complement the road trip we did before.
+53	landmannalaugar iceland	Iceland again, now about hiking	summer, 2020	12	Just for hiking, we returned to iceland once more to complement the road trip we did before.
+54	malerweg czech	Czechia and East Germany Mahlerweg	summer, 2021	12	A bit of road tripn, primarily in Czechia, and former eastern Germany, but also to do our version of the Malerweg hike.
 55	rockies	Rockies, cutting through US and Canada	spring, 2022	30	Another road trip, focused primarily on the mountains, but also to include some authentic cross state driving.
 56	israel - jordan hiking	Israel, a hike in Jordan and one in Bulgaria	summer, 2022	22	In between hikes, in the mountains and desert, I got to visit Jerusalem.
 57	cyprus	Cyprus, checking out north and south	autumn, 2022	6	A quick and short trip, just like taking a break

@@ -127,10 +127,10 @@ id	date	hour	company	price	ways	from	to	lag	party	layover
 51	2020-03-26	14:00	qatar airways	0	return	kuala lumpur	paris	covid malaysia	solo	
 52	2020-06-22	10:00	CAR	100	return	leuven	mulhouse	switzerland	duo	
 52	2020-06-29	18:00	CAR	100	return	colmar	leuven	switzerland	duo	
-53	2020-07-20	10:00	CAR	100	return	leuven	rotenburg-am-tauber	mahlerweg	duo	
-53	2020-08-02	17:00	CAR	100	return	leipzig	leuven	mahlerweg	duo	
-54	2020-08-16	11:50	sas	110	return	brussel	reykjavik	landmannalaugar iceland	duo	
-54	2020-08-29	9:50	sas	110	return	reykjavik	brussel	landmannalaugar iceland	duo	
+53	2020-08-16	11:50	sas	110	return	brussel	reykjavik	landmannalaugar iceland	duo	
+53	2020-08-29	9:50	sas	110	return	reykjavik	brussel	landmannalaugar iceland	duo	
+54	2020-07-20	10:00	CAR	100	return	leuven	rotenburg-am-tauber	mahlerweg	duo	
+54	2020-08-02	17:00	CAR	100	return	leipzig	leuven	mahlerweg	duo	
 55	2022-06-15	15:15	westjet	216	return	paris	calgary	rockies	duo	
 55	2022-06-15	2:45	flix	10	oneway	brussel	paris	rockies	duo	
 55	2022-07-15	12:30	westjet	216	return	calgary	paris	rockies	duo	
